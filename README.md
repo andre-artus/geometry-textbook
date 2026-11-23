@@ -1,0 +1,50 @@
+# Geometry: from first ideas to proof
+
+A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
+
+**Current edition: foundations, angles and the first congruence chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04 and C01–C03 are complete: thirteen chapters with matching solutions and thirty-eight SVG diagrams. The remaining chapters are planned.
+
+## Start here
+
+- [Topic roadmap](CURRICULUM.md): the learning sequence, prerequisites and proof progression.
+- [Project plan](PROJECT-PLAN.md): scope, staged delivery and completion standards.
+- [Sample: points, lines, segments and rays](chapters/foundations/01-points-lines-segments-rays.md).
+- [Sample solutions](solutions/foundations/01-points-lines-segments-rays.md): complete answers and reasons.
+- [F02: angles and directions](chapters/foundations/02-angles-and-directions.md): angle notation, turns, protractor use and line relationships.
+- [F03: figures and classification](chapters/foundations/03-figures-and-classification.md): polygons, triangle types, inclusive quadrilateral families and circle vocabulary.
+- [F04: mathematical statements and reasoning](chapters/foundations/04-mathematical-statements-and-reasoning.md): implication, converse, counterexamples and direct proof.
+- [F05: length and perimeter](chapters/foundations/05-length-and-perimeter.md): ruler readings, units, precision, formulas and composite boundaries.
+- [F06: area and square units](chapters/foundations/06-area-and-square-units.md): grid arguments, area conversions, composite regions and area versus perimeter.
+- [A01: angles at a point and on a line](chapters/angles/01-angles-at-a-point-and-on-a-line.md): straight/full-turn sums, vertically opposite angles, equations and short proofs.
+- [A02: parallel lines and transversals](chapters/angles/02-parallel-lines-and-transversals.md): pair positions, explicit Euclidean foundations, derived angle rules and converse tests.
+- [A03: triangle angle theorems](chapters/angles/03-triangle-angle-theorems.md): a justified parallel construction, exterior angles, right-triangle consequences and connected deductions.
+- [A04: quadrilateral and polygon angles](chapters/angles/04-quadrilateral-and-polygon-angles.md): convex fan proofs, the scoped concave extension, exterior turns and regular-polygon calculations.
+- [C01: congruence and correspondence](chapters/congruence/01-congruence-and-correspondence.md): rigid motions, invariants, midpoints and ordered vertex matching.
+- [C02: triangle congruence criteria](chapters/congruence/02-triangle-congruence-criteria.md): explicit SAS foundation, justified SSS/ASA/AAS/RHS, and exact AAA/SSA counterexamples.
+- [C03: triangle and quadrilateral proofs](chapters/congruence/03-triangle-and-quadrilateral-proofs.md): isosceles converses, parallelogram properties and tests, and rectangle/rhombus/kite/square diagonal results.
+- [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
+- [Definitions index](reference/definitions.md): links to the actual explanations.
+- [Notation guide](reference/notation.md): symbols already introduced and how to read them.
+- [Theorem register](reference/theorems.md): proved results and their dependencies.
+- [CAPS cross-reference](reference/caps-cross-reference.md): sourced curriculum notes, separate from the book's structure.
+
+## How to study
+
+1. Use the diagnostic at the start of a chapter to decide whether you need its full explanation or a quick review. Check notation even when the underlying idea is familiar.
+2. Follow prerequisite links when you encounter a gap. The book assumes an older reader, not an uninterrupted school mathematics background.
+3. Try each worked example before reading its solution. Pay attention to why each step is allowed.
+4. Complete exercises on paper, with reasons, units and labelled diagrams where appropriate.
+5. Check your method against the separate solutions and retry questions you could not explain.
+6. Attempt the exit check without notes before moving on.
+
+The main route runs from foundations through angles, congruence and constructions, measurement, similarity, transformations, coordinates, circles, trigonometry and synthesis. The roadmap also shows branches: for example, right-triangle trigonometry can begin once similarity and Pythagoras are secure.
+
+## What the files need
+
+Use a Markdown reader that supports relative links, SVG images, HTML anchors and LaTeX mathematics between `$...$` and `$$...$$`. New notation also receives a plain-language explanation. Some basic previews show mathematical source instead of typesetting it.
+
+Keep the folder together when copying it. Chapters, solutions and diagrams use matching topic folders and relative links. SVGs are separate editable files with accessible titles and descriptions. The [editorial conventions](AUTHORING.md) explain the format.
+
+## Suggested next instalment
+
+Continue Part III with C04–C05: straightedge-and-compass constructions, their justifications and loci. These will use the completed congruence results to distinguish a reliable procedure from a picture that merely looks right, and to examine existence and uniqueness. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

@@ -1,0 +1,107 @@
+# Project plan
+
+[Home](README.md) · [Chapter roadmap](CURRICULUM.md)
+
+## Purpose and agreed direction
+
+Build a connected geometry textbook as Markdown files with original SVG diagrams for an older student working independently. Its scope broadly covers the geometry associated with Grades 5–12, with earlier foundations supplied where needed. Use explicit explanations, full worked examples and reasoned solutions, written in a mature, direct voice.
+
+The book should answer three questions repeatedly: **What does this mean? Why is it true? When may I use it?** Organise chapters and folders by topics and mathematical dependencies. Record CAPS first-introduction grades as supplementary, sourced information for individual concepts. Grade labels do not prescribe the reader's route, age or pace.
+
+## Scope
+
+The main route includes plane and solid geometry, measurement, constructions and loci, transformations, coordinates, congruence, similarity, circles, trigonometry and increasingly demanding proofs. A short bridge supplies arithmetic and algebra when geometry first needs them. This is a geometry textbook, not a replacement for a complete mathematics course.
+
+Include metric units, exact and approximate answers, estimation and dimensional checks. Introduce real-world tasks alongside abstract problems. Teach a three-dimensional object through several views and nets, so perspective drawings do not carry the explanation alone.
+
+Optional extensions, clearly separated from the main route, may include vectors, Euler's formula for convex polyhedra, alternative geometries and additional construction problems. No required lesson may depend on an optional extension.
+
+## Organising principles
+
+- **One connected route.** Every required prerequisite must already have been taught or be supplied in a linked bridge. Consolidate repeated school-year treatments into a coherent development of each topic.
+- **An older reader.** Begin foundations concisely, explain notation precisely and provide diagnostic routes through familiar material. Assume maturity, while checking the mathematics actually needed. Use arithmetic refreshers when required.
+- **CAPS as reference information.** Distinguish first recognition, explicit definition, criteria, applications and formal proofs. Verify introduction grades against the official statements; leave uncertain dates unassigned. Keep a source location for each confirmed note.
+- **Definitions have a home.** Give each term a highlighted definition or, for a primitive idea, an honest introductory description with a stable anchor. Link important uses back to that explanation. The index points to these locations rather than duplicating competing definitions.
+- **Notation is taught.** Explain a symbol when it first appears, read it aloud in words, show an example and add it to the notation index. Distinguish an object from its measurement.
+- **Reasons begin early.** Start with explaining classifications, listing all possibilities and finding counterexamples. Develop deduction, theorem use and formal proof gradually.
+- **Exploration and proof have different jobs.** Measurement, folding and software can suggest a result. A general theorem needs a valid argument from the stated foundations.
+- **Practice supports independence.** Move from direct practice to mixed problems, error analysis, explanations and challenges. Supply solutions that expose the reasoning rather than just final values.
+
+## File structure
+
+```text
+geometry-textbook/
+  README.md
+  PROJECT-PLAN.md
+  CURRICULUM.md
+  AUTHORING.md
+  reference/
+    definitions.md
+    notation.md
+    reasoning-and-proof.md
+    caps-cross-reference.md
+    theorems.md
+  chapters/foundations/01-points-lines-segments-rays.md
+  solutions/foundations/01-points-lines-segments-rays.md
+  diagrams/foundations/01-line-segment-ray.svg
+  diagrams/foundations/01-three-points.svg
+  chapters/angles/01-angles-at-a-point-and-on-a-line.md
+  solutions/angles/01-angles-at-a-point-and-on-a-line.md
+  diagrams/angles/01-intersecting-lines.svg
+  templates/chapter-template.md
+```
+
+Other topics follow the same matching-folder pattern: `congruence`, `measurement`, `similarity`, `transformations`, `coordinates`, `circles`, `trigonometry` and `synthesis`. Use topic identifiers such as F01 and A01. The first plan's grade identifiers have been replaced throughout. If a chapter grows too long, split it into short linked lessons while preserving its identifier in the catalogue. The theorem register tracks proved results and accepted starting facts separately. Add a bridge directory when its content is first written; avoid empty reference files that look complete.
+
+## Staged delivery
+
+These are manageable review batches, not estimates of calendar time. A chapter can contain several study sessions; its final length follows the content rather than a fixed word count.
+
+| Instalment | Deliverable | Completion test |
+| --- | --- | --- |
+| 0 — complete | Revised topic roadmap, conventions, reference pages, CAPS starter notes, sample chapter, solutions and two SVGs | The structure and older-reader voice are reviewable; all local links resolve. |
+| 1 — complete | F02–F04: angles, classification and explicit reasoning | Definitions and notation support short, justified arguments. |
+| 2A — complete | F05–F06: length, perimeter and area | Formulas have explicit measurement assumptions; composite boundaries and covered regions are distinguished. |
+| 2B — complete | A01–A02: angles at a point/on a line and parallel lines | Basic deductive angle relationships and the Euclidean parallel-line foundation are secure. |
+| 3A — complete | A03–A04: triangle, quadrilateral and polygon angle theorems | Direct convex proofs, the stated concave-supporting fact and consistent exterior-turn conventions are distinguished. |
+| 3B — complete | C01–C03: congruence, criteria and geometric proofs | Correspondence and justified triangle criteria support triangle and quadrilateral side/angle/diagonal results. |
+| 4 | C04–C05 and M01–M03, in two batches | Constructions have justifications; area, Pythagoras and circle measurement are connected. |
+| 5 | M04–M05 and S01–S04, in two or three batches | Solids, similarity, proportionality and scale laws form a coherent development. |
+| 6 | X01–X04 and K01–K05, in batches of two or three chapters | Geometric transformations and analytic methods are related explicitly. |
+| 7 | O01–O06, in two or three batches | Circle theorems and their converses have a sound dependency structure. |
+| 8 | T01–T05, in two batches | Trigonometric ratios and general-triangle rules connect to similarity and spatial applications. T01 may be written earlier once its prerequisites exist. |
+| 9 | P01–P04, then a whole-book review | Integrated proofs, design problems and cumulative assessments have full solutions; reference notes and navigation are consistent. |
+
+At the end of each batch, review mathematical accuracy, reader difficulty and visual clarity before expanding the next batch. Keep the roadmap's completion status truthful.
+
+## Chapter delivery standard
+
+Each finished chapter contains:
+
+1. Its topic identifier, goals, prerequisites and a short diagnostic with answers and a suggested route for a confident reader.
+2. Motivation, carefully introduced definitions and notation, and labelled SVG diagrams.
+3. Worked examples showing why each main step is allowed; at least one misconception or error to analyse.
+4. Guided practice, independent exercises, a reasoning task and a clearly marked optional challenge.
+5. A brief recap, an exit check, links for revision and a separate complete solution file. Add a concise CAPS note when its concept-level mapping has been verified.
+
+Normal chapters should include several worked examples and enough varied practice to support the objectives, usually 12–20 exercises. A short introductory lesson can use fewer. Quantity is not a substitute for covering distinct ideas. Diagrams need captions, text alternatives and explicit information about scale.
+
+## Mathematical quality checks
+
+- Check every numerical result independently, including units, rounding and alternative valid answers.
+- For each proof, list the facts it uses and confirm that they were established earlier or explicitly accepted as foundations. Do not justify a theorem using its own converse.
+- Label an activity as an investigation when it supplies evidence rather than a general proof.
+- Test definitions with borderline cases: a tilted square, an equilateral isosceles triangle, a square as a rectangle, and a trapezium under the book's stated convention.
+- Make all hidden geometric conditions explicit: non-collinearity, positive lengths, distinct points, non-zero denominators and domain restrictions where needed.
+- Check that diagram labels, equality marks, angle arcs and coordinates match the prose. Use markings or stated data, not appearance, as premises.
+- Check every exercise against its solution, all local links and anchors, SVG validity and diagram readability at normal reading size and in monochrome.
+
+## Decisions deliberately left open
+
+The agreed defaults are English, metric units, topic organisation, an older independent reader, full solutions and supplementary CAPS information. Use a decimal point and state that some schools use a decimal comma. Use inclusive shape classifications, with local vocabulary alternatives explained.
+
+Useful feedback after the sample: whether the pace feels right, whether solutions should offer hints before the full answer, and whether diagrams need larger labels. These choices do not block the foundation work. A printable edition or an interactive website would be a separate later output; the Markdown and SVG source remains the primary book.
+
+## Current status
+
+The book is organised by topics for an older independent student. Instalment 3B completes C01–C03, beginning Part III after the completed foundation and angle parts: thirteen chapters, thirteen solution files and thirty-eight SVG diagrams in total. The new batch supplies 52 exercises with full solutions and twelve exit-check answers. SAS and movement/placement foundations are explicit; a SAS-based lemma precedes SSS, RHS avoids Pythagoras, and quadrilateral properties are separated from sufficient tests. Earlier deferred isosceles and rectangle facts now link to their proofs. Shared definitions, notation, reasoning, theorem entries and CAPS notes are updated; the CAPS cross-reference remains explicitly partial. The next batch is C04–C05, constructions, their justifications and loci. Every chapter beyond C03 remains planned content. Status: 23 November 2026.

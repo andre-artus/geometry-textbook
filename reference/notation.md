@@ -1,0 +1,149 @@
+# Notation guide
+
+[Home](../README.md) · [Definitions](definitions.md)
+
+Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04 and C01–C03.
+
+<a id="point-labels"></a>
+## Point labels
+
+A capital letter such as $A$ names a **[point](../chapters/foundations/01-points-lines-segments-rays.md#point)**. The letter is a label, not a distance or a size. Two different labels in our introductory diagrams name different points unless the text explicitly says they coincide.
+
+<a id="line-objects"></a>
+## Lines, segments and rays
+
+In the following notation, $A$ and $B$ are distinct points.
+
+| Symbol | Read it as | Meaning |
+| --- | --- | --- |
+| $\overline{AB}$ | “segment A B” | The [segment](../chapters/foundations/01-points-lines-segments-rays.md#segment) with endpoints A and B. |
+| $\overleftrightarrow{AB}$ | “line A B” | The [line](../chapters/foundations/01-points-lines-segments-rays.md#line) through A and B, continuing both ways. |
+| $\overrightarrow{AB}$ | “ray A B” | The [ray](../chapters/foundations/01-points-lines-segments-rays.md#ray) starting at A and passing through B. The first letter gives the endpoint. |
+| $AB$ | “the length of A B” | The distance between A and B, written with a unit when measured. |
+| $=$ | “equals” | The quantities have the same value, or the objects are the same object, depending on what is being compared. |
+
+For example, $AB = 4\text{ cm}$ says that the segment's length is 4 centimetres. It does not say that a line has a finite length.
+
+The two names $\overline{AB}$ and $\overline{BA}$ describe the same segment. The two names $\overleftrightarrow{AB}$ and $\overleftrightarrow{BA}$ describe the same line. The rays $\overrightarrow{AB}$ and $\overrightarrow{BA}$ are different because their endpoints differ.
+
+Some textbooks use $AB$ for the segment as well as its length. This book uses the bar when the distinction matters. Arrowheads drawn on a line or ray mean that it continues; they do not mark extra endpoints.
+
+<a id="units"></a>
+## Length units
+
+The abbreviations **mm**, **cm**, **m** and **km** mean millimetres, centimetres, metres and kilometres. [F05](../chapters/foundations/05-length-and-perimeter.md#metric-length) explains the conversions, ruler readings and numerical precision. Its practical exercise asks for an actual paper measurement; other examples supply data or an internally labelled scale.
+
+Do not measure a screen picture unless the activity supplies a usable scale. Resizing an image changes its displayed length without changing the numerical length stated in the problem.
+
+<a id="optional-algebra"></a>
+## Algebra in the optional generalisation
+
+In [F01, Exercise 12](../chapters/foundations/01-points-lines-segments-rays.md), $n$ stands for the number of distinct points, with $n$ at least 2. A letter used this way represents a number; it is not a point label.
+
+The expression $n(n-1)/2$ means “multiply $n$ by one less than $n$, then divide by 2.” Adjacent factors indicate multiplication; the symbol $\times$ also means multiplication. This algebra is needed only for the optional generalisation, whose solution explains the counting argument.
+
+<a id="angles"></a>
+## Angles and measures
+
+| Symbol | Read it as | Meaning |
+| --- | --- | --- |
+| $\angle ABC$ | “angle A B C” | An angle with vertex B and arms along BA and BC. |
+| $m\angle ABC$ | “the measure of angle A B C” | The size of the intended turn. |
+| $70^\circ$ | “seventy degrees” | A turn measured in degrees, with 360° in a full turn. |
+| $a<b$; $a>b$ | “a is less than b”; “a is greater than b” | Strict inequalities: equality is excluded. |
+| $0^\circ<a<90^\circ$ | “a is between zero and ninety degrees, excluding the endpoints” | Both inequalities hold; this is the acute-angle range. |
+
+See [F02's naming explanation](../chapters/foundations/02-angles-and-directions.md#angle-notation) and its [smaller-turn convention](../chapters/foundations/02-angles-and-directions.md#angle-convention). Reflex, interior and directed turns need their intended meaning made clear. A school text may abbreviate an angle-measure equation as $\angle ABC=70^\circ$; this book normally keeps the $m$.
+
+<a id="line-relations"></a>
+## Relations between lines
+
+$\ell\parallel k$ means “line ell is parallel to line k”; $p\perp q$ means “line p is perpendicular to line q”. Lower-case letters here label lines. The letter $\ell$ is a written form of lower-case L. Follow the links to the [parallel](../chapters/foundations/02-angles-and-directions.md#parallel) and [perpendicular](../chapters/foundations/02-angles-and-directions.md#perpendicular) definitions.
+
+<a id="figures"></a>
+## Figures and length variables
+
+$\triangle ABC$ means “triangle A B C”. Polygon names list their vertices in boundary order; for quadrilateral ABCD, AC and BD are diagonal lengths when written without bars. A bar, as in $\overline{AC}$, identifies the diagonal segment itself.
+
+In the [circle vocabulary](../chapters/foundations/03-figures-and-classification.md#circle-parts), $r$ represents a radius length and $d$ a diameter length. Thus $d=2r$ says the diameter length is twice the radius length. The same letter may serve different purposes in different contexts, so check its stated meaning.
+
+Matching side ticks state equal lengths; matching angle arcs state equal measures; matching interior arrow marks state parallelism. Different tick patterns do not assert that groups have unequal lengths. A right-angle square states 90°. See [F03's marking conventions](../chapters/foundations/03-figures-and-classification.md).
+
+<a id="logic"></a>
+## Implication and equivalence
+
+| Symbol | Read it as | Meaning |
+| --- | --- | --- |
+| $P\Rightarrow Q$ | “P implies Q” | Whenever statement P holds, statement Q holds, in the stated domain. |
+| $P\Leftrightarrow Q$ | “P if and only if Q” | Both implications hold: P implies Q and Q implies P. |
+
+Here P and Q stand for statements, not point labels. A [converse](../chapters/foundations/04-mathematical-statements-and-reasoning.md#converse) reverses the implication and needs its own justification. [F04](../chapters/foundations/04-mathematical-statements-and-reasoning.md#necessary-sufficient) explains necessary and sufficient conditions.
+
+<a id="measurement-formulas"></a>
+## Measurement formulas and approximations
+
+| Notation | Read it as | Meaning in its stated context |
+| --- | --- | --- |
+| $\approx$ | “approximately equals” | A measurement or rounded approximation rather than an asserted exact equality. |
+| $P$ | “perimeter” | Boundary length in F05–F06; in F04 the same letter can stand for a statement instead. |
+| $A$ | “area” | Covered area in F06; elsewhere A may label a point. |
+| $l,w,s$ | “length, width, side” | Positive lengths, with lower-case L used for $l$. |
+| $P=2(l+w)$ | “perimeter equals twice length plus width, grouped” | Add the adjacent lengths first, then multiply by 2. Equivalently $P=2l+2w$. |
+| $A=lw$ | “area equals length times width” | Adjacent factors mean multiplication; both lengths must use compatible units. |
+| $s^2$ | “s squared” | $s\times s$, not $2s$. |
+| $\text{cm}^2$ | “square centimetres” | The area unit from $\text{cm}\times\text{cm}$, not a length unit. |
+
+The [perimeter derivation](../chapters/foundations/05-length-and-perimeter.md#rectangle-perimeter) and [area grid proof](../chapters/foundations/06-area-and-square-units.md#rectangle-area-proof) state their dependencies and scope. Units are part of a quantity: $1\text{ m}=100\text{ cm}$, while $1\text{ m}^2=10\,000\text{ cm}^2$.
+
+The decimal comma 1,25 and decimal point 1.25 can represent the same value in different conventions. This book uses the point and separates large-number groups with spaces. See the [decimal refresher](../chapters/foundations/05-length-and-perimeter.md#decimal-notation).
+
+<a id="angle-equations"></a>
+## Numbered angles and equation variables
+
+$\angle1$ means the angle labelled 1 in the stated diagram; $m\angle1$ is its measure. The label 1 is not a point name or a claim that the angle measures 1°. Numbering belongs to the individual diagram: follow the chapter's caption and ray positions.
+
+In [A01's equation refresher](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher), $x$ is a numerical parameter and $(2x+15)^\circ$ is an angle measure. If $x=25$, that label gives 65°, not 25°. The parameter need not equal the whole measure; check the complete expression and the positivity of the actual sectors.
+
+The readings $a,b,c,d$ in A01's crossing diagram are numerical values in degrees, so $a+b=180$ represents a 180° linear-pair sum. In a full quantity equation, write $m\angle1+m\angle2=180^\circ$.
+
+The letters $\ell,k,t$ label lines in A02; P and Q label their intersection points. **E-P1** and **E-P2** identify accepted [Euclidean starting rules](../chapters/angles/02-parallel-lines-and-transversals.md#parallel-foundations). Identifiers such as **T-A01-03** locate proved results in the [theorem register](theorems.md); a label is a reference aid rather than a new operation.
+
+<a id="triangle-polygon-symbols"></a>
+## Triangle and polygon angle symbols
+
+| Symbol | Read it as | Meaning in the stated chapter |
+| --- | --- | --- |
+| $\alpha,\beta,\gamma$ | “alpha, beta, gamma” | Greek letters used for numerical angle readings in degrees in A03's proof. They are not point names. |
+| $e$ | “exterior reading” | A numerical exterior-angle reading in A03, so $e=\alpha+\beta$ is an equation between numerical readings. |
+| $n$ | “number of sides” | A whole number at least 3 in A04. |
+| $S_n$ | “S sub n” | The total interior-angle measure of an n-sided polygon. The subscript labels the side count. |
+| $I_n,E_n$ | “I sub n; E sub n” | One interior angle and one chosen exterior turn in a convex equiangular n-gon. |
+| $t,d$ | “number of triangles; number of diagonals” | Whole-number counts in the vertex-triangulation proof, with $t=d+1$ and $3t=n+2d$. These meanings differ from line t or diameter length d elsewhere. |
+
+In [A03](../chapters/angles/03-triangle-angle-theorems.md#triangle-angle-sum), $\alpha+\beta+\gamma=180$ uses numerical readings; the equivalent full quantity statement has a 180° total. In [A04](../chapters/angles/04-quadrilateral-and-polygon-angles.md#convex-angle-sum), $S_n=(n-2)\times180^\circ$ already represents an angle quantity.
+
+Dividing an interior sum equally, or using $E_n=360^\circ/n$ for an individual turn, requires the equal-angle condition. A general polygon's sum does not make all of its angles equal. **E-TR1** identifies the explicitly [accepted triangulation-existence fact](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation-existence) used for the general concave extension.
+
+<a id="congruence-symbols"></a>
+## Congruence and correspondence
+
+| Notation | Read it as | Meaning |
+| --- | --- | --- |
+| $F\cong G$ | “F is congruent to G” | An exact whole-figure match under the allowed [rigid motions](../chapters/congruence/01-congruence-and-correspondence.md#congruence). |
+| $\triangle ABC\cong\triangle PQR$ | “triangle A B C is congruent to triangle P Q R” | A matches P, B matches Q, C matches R. Order records the correspondence. |
+| $A\leftrightarrow P$ | “A corresponds to P” | A matching pair of points in C01–C03. The logical symbol $\Leftrightarrow$ instead joins statements and means “if and only if”. |
+| $P'$ or P′ | “P prime” | The image of point P under the specified movement. |
+
+After the triangle congruence is justified, matching parts give $AB=PQ$ for lengths and $m\angle ABC=m\angle PQR$ for angle measures. Congruence of figures, equality of lengths and equality of angle measures are different statements. [C01](../chapters/congruence/01-congruence-and-correspondence.md#correspondence) works through unfamiliar vertex orders.
+
+| Criterion name | Information required under one consistent correspondence |
+| --- | --- |
+| SAS | Two side pairs and the [included angle](../chapters/congruence/02-triangle-congruence-criteria.md#included-information); accepted foundation E-C1. |
+| SSS | Three corresponding side pairs; [T-C02-01](../chapters/congruence/02-triangle-congruence-criteria.md#sss). |
+| ASA | Two angle pairs and their included side; [T-C02-02](../chapters/congruence/02-triangle-congruence-criteria.md#asa). |
+| AAS, also SAA | Two angle pairs and a corresponding non-included side; [T-C02-03](../chapters/congruence/02-triangle-congruence-criteria.md#aas). |
+| RHS, also HL | Both triangles right, equal hypotenuses and one equal corresponding leg; [T-C02-04](../chapters/congruence/02-triangle-congruence-criteria.md#rhs). |
+
+These criteria concern existing non-degenerate triangles. **AAA and general SSA are insufficient**; [C02's counterexamples](../chapters/congruence/02-triangle-congruence-criteria.md#insufficient-data) explain why. AAS and SSA encode different data, despite using the same letters.
+
+**E-R1** identifies C01's [accepted movement facts](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion-foundation); its [placement facts](../chapters/congruence/01-congruence-and-correspondence.md#placement-facts) are also explicitly accepted. **L-C02-01** names a supporting lemma proved from SAS before SSS, not another accepted axiom. In C03, “diagonals bisect one another” means both midpoint equalities, AO = CO and BO = DO; it does not mean the complete diagonals have equal lengths.

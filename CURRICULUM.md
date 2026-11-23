@@ -1,0 +1,167 @@
+# Topic roadmap
+
+[Home](README.md) · [Project plan](PROJECT-PLAN.md) · [CAPS reference notes](reference/caps-cross-reference.md)
+
+This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
+
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04 and C01–C03 are complete: Parts I and II and the first three chapters of Part III, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+
+Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
+
+## Part I — Language, objects and reasoning
+
+Folder: `foundations`. Entry knowledge: ordinary arithmetic and willingness to read mathematical notation. Supply short refreshers for any arithmetic a particular chapter requires.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| F01 | **[Points, lines, segments and rays](chapters/foundations/01-points-lines-segments-rays.md)** — distinguish objects from drawings and measurements; interpret names; justify a complete list of endpoint pairs. | None |
+| F02 | **[Angles and directions](chapters/foundations/02-angles-and-directions.md)** — rays and vertices, angle notation and measures, turns and degrees, angle types, protractor use, parallel and perpendicular lines. | F01 |
+| F03 | **[Figures and classification](chapters/foundations/03-figures-and-classification.md)** — closed figures, polygons, circles and basic circle vocabulary; triangles, quadrilateral families and inclusive definitions. Separate definitions from unproved properties. | F01, F02 |
+| F04 | **[Mathematical statements and reasoning](chapters/foundations/04-mathematical-statements-and-reasoning.md)** — definitions, primitive objects, accepted foundations, claims, examples, counterexamples, implication, converse, necessary/sufficient conditions and a first direct proof. | F01, F02, F03 |
+| F05 | **[Length and perimeter](chapters/foundations/05-length-and-perimeter.md)** — measurement, metric units, precision, exact versus measured data, boundary lengths and composite figures. | F01, F03, F04 |
+| F06 | **[Area and square units](chapters/foundations/06-area-and-square-units.md)** — covering, rectangles, squares and composite regions; why equal areas need not give equal perimeters. | F03, F05 |
+
+The early material is concise and precise, with diagnostic questions that let a confident reader move quickly. An elementary concept does not imply a young audience. Introduce a rigorous distinction when it helps, then explain it fully.
+
+## Part II — Angle relationships and deduction
+
+Folder: `angles`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| A01 | **[Angles at a point and on a line](chapters/angles/01-angles-at-a-point-and-on-a-line.md)** — straight-line and full-turn sums, vertically opposite angles and missing-angle arguments. | F02, F04; equation refresher |
+| A02 | **[Parallel lines and transversals](chapters/angles/02-parallel-lines-and-transversals.md)** — corresponding, alternate and co-interior angles, their converses and an explicit Euclidean parallel-line foundation. | A01 |
+| A03 | **[Triangle angle theorems](chapters/angles/03-triangle-angle-theorems.md)** — prove the interior-angle sum using a parallel through a vertex; exterior angles and multi-step deductions. | A02, F03 |
+| A04 | **[Quadrilateral and polygon angles](chapters/angles/04-quadrilateral-and-polygon-angles.md)** — triangulation, interior/exterior sums and algebraic deductions; distinguish convex cases from extensions using the explicit accepted triangulation fact. | A03, F03 |
+
+Reasoning focus: hypotheses, conclusions, linked reasons and the difference between measurement evidence and a general proof.
+
+## Part III — Congruence, constructions and geometric proof
+
+Folder: `congruence`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| C01 | **[Congruence and correspondence](chapters/congruence/01-congruence-and-correspondence.md)** — matching vertices, rigid motions described geometrically, and invariants of congruent figures. | F03, F04, A03 |
+| C02 | **[Triangle congruence criteria](chapters/congruence/02-triangle-congruence-criteria.md)** — state SAS as an accepted foundation; establish/use SSS, ASA/AAS and RHS with their conditions; explain the failure of AAA and general SSA as congruence tests. | C01 |
+| C03 | **[Triangle and quadrilateral proofs](chapters/congruence/03-triangle-and-quadrilateral-proofs.md)** — isosceles results and converses, parallelogram properties and tests, and special quadrilaterals. | C02, A04 |
+| C04 | Straightedge-and-compass constructions — circles, perpendicular and angle bisectors, perpendiculars, specified angles, triangles and quadrilaterals; state what each procedure achieves. | C03, F03, F05 |
+| C05 | Why constructions work; loci — justify procedures using congruence and equal-distance arguments; distinguish existence from uniqueness. | C04, C02, F04 |
+
+Reasoning focus: proof planning, auxiliary lines, paragraph and statement–reason arguments, theorem/converse distinctions and avoiding circular proofs. Circle terminology appears in F03; circle theorems are developed later.
+
+## Part IV — Measurement in the plane and in space
+
+Folder: `measurement`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| M01 | Area by rearrangement — triangle, parallelogram and trapezium formulas, perpendicular height, composite areas and formula justification. | F06, A03, C03 |
+| M02 | Pythagoras and its converse — a dissection proof, tests for right triangles, exact roots and length/area applications. | M01, A03; squares-and-roots bridge |
+| M03 | Measuring circles — circumference, π, disk area, arcs and sectors; explain the limiting idea without calling it a formal limit proof. | F03, M01; fraction/ratio bridge |
+| M04 | Solids, nets and prisms — faces, edges, vertices, curved surfaces, views, Platonic solids, surface area, cubic units, volume and capacity. | F03, F05, M01; unit bridge |
+| M05 | Cylinders, pyramids, cones and spheres — surface area, volume and composite solids; derive accessible formulas and identify formulas accepted without proof. | M03, M04 |
+
+Reasoning focus: units, dimensional checks, exact and approximate values, explaining formulas and the limitations of perspective drawings. Area/volume scale laws are proved in S04 after similarity.
+
+## Part V — Similarity and proportional geometry
+
+Folder: `similarity`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| S01 | Similarity and enlargement — ratios, correspondence, positive scale factors, dilations and AA similarity, with a justification grounded in the Euclidean foundations. | A03, C02; ratio/proportion bridge |
+| S02 | Similarity criteria and parallel division — SAS/SSS similarity, proportional division, side-splitter theorem and converses; make proof dependencies explicit. | S01, A02 |
+| S03 | Midpoints, medians and right triangles — midpoint theorem, centroid ratios and geometric-mean relationships from similarity. | S02, M02 |
+| S04 | Length, area and volume scale — derive k, k² and k³ for positive k; scale drawings, similar solids and indirect measurement. | S02, M01, M04, M05; powers bridge |
+
+Reasoning focus: proportion as a geometric relationship, deriving rather than memorising scale laws, and distinguishing similarity from congruence.
+
+## Part VI — Transformations and symmetry
+
+Folder: `transformations`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| X01 | Isometries — precise geometric descriptions of translations, reflections and rotations; distance and angle invariants. | C01, C05, F02 |
+| X02 | Composing transformations — order, inverse transformations, fixed points and further invariants. | X01 |
+| X03 | Similarity transformations — dilations and combinations with isometries; correspondence and scale. | X02, S01, S04 |
+| X04 | Symmetry, patterns and tessellations — line/rotational symmetry and geometric pattern arguments. | X02, A04, F03 |
+
+This part develops the elementary rigid motions used in C01. Coordinate rules are supplied in K05 after coordinates have been introduced.
+
+## Part VII — Coordinates and analytic geometry
+
+Folder: `coordinates`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| K01 | The Cartesian plane — ordered pairs, axes, signed coordinates, quadrants and interpreting drawings. | F01, F05; signed-number bridge |
+| K02 | Distance and midpoint — derive distance from Pythagoras and midpoint from averaging; exact and approximate answers. | K01, M02 |
+| K03 | Slope, straight lines and intersections — equations, parallelism, perpendicularity and vertical/horizontal exceptions. | K02, S01; linear-equation bridge |
+| K04 | Circle equations — derive equations from distance, solve intersections and interpret the admissible solutions. | K03, M03; quadratic-equation bridge |
+| K05 | Coordinate proofs and transformation rules — choose coordinates efficiently; express earlier transformations algebraically; compare synthetic and analytic arguments. | K04, X03, C03, S02 |
+
+Reasoning focus: turning a geometric condition into an equation, keeping exceptional cases visible and choosing coordinates without assuming the desired result.
+
+## Part VIII — Circle geometry
+
+Folder: `circles`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| O01 | Chords and the centre — perpendiculars, chord bisectors, equal chords and centre-to-chord distances, with valid converses. | F03, C02, C03, C05 |
+| O02 | Angles subtended by arcs and chords — centre/circumference theorem with positional cases, same-segment results, angle in a semicircle and valid converses. | O01, A03, C03 |
+| O03 | Cyclic quadrilaterals — opposite-angle theorem, exterior-angle result and tests for concyclicity. | O02, A04, F04 |
+| O04 | Tangents — radius–tangent perpendicularity and converse, equal tangents, tangent–chord theorem and its converse with precise angle conventions. | O03, C02, F04 |
+| O05 | Intersecting chords, secants and power of a point — derive product relations by similarity and state inside/outside conditions. | O04, S02, M02 |
+| O06 | Circle proof workshop — mixed problems, auxiliary constructions, converse reasoning and theorem dependency maps. | O05, C05, S03 |
+
+The proofs use congruence and similarity already established. Circle equations in K04 provide another approach, but this part's core synthetic proofs do not require analytic geometry.
+
+## Part IX — Trigonometry and geometric applications
+
+Folder: `trigonometry`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| T01 | Right-triangle trigonometry — derive sine, cosine and tangent from similarity; inverse functions, calculator use and applications. | S01, M02; calculator bridge |
+| T02 | Unit-circle definitions — directed angles, reference angles, signs and extending the ratios beyond acute angles. | T01, K04 |
+| T03 | Exact values and identities — special angles, sin²θ + cos²θ = 1, reduction relationships, compound/double-angle identities and domain conditions. | T02; radical/algebra bridge |
+| T04 | General triangle rules — derive the sine, cosine and area rules; handle ambiguous SSA cases and choose an appropriate rule. | T03, M01 |
+| T05 | Bearings, heights and spatial geometry — identify useful plane sections, apply general/right-triangle methods and assess measurement uncertainty. | T04, M05, K03 |
+
+T01 can be studied immediately after S01 and M02; finishing the circle-proof part is not a prerequisite for beginning trigonometry.
+
+## Part X — Synthesis, modelling and further proof
+
+Folder: `synthesis`.
+
+| ID | Topic and intended outcome | Main prerequisites |
+| --- | --- | --- |
+| P01 | Further proof methods — contradiction, contrapositive, cases, existence and uniqueness; audit the foundations used in earlier results. | F04, C05, S03, O04 |
+| P02 | Integrated proof workshop — unfamiliar diagrams, working backwards to plan a forward proof, error analysis and alternative solutions. | P01, K05, O06, T04 |
+| P03 | Loci, construction, design and modelling — combine geometric conditions, constraints, scale and spatial reasoning; justify and evaluate a design. | P02, S04, T05 |
+| P04 | Cumulative assessments and onward study — diagnostics, full solutions, projects and optional introductions to vectors, Euler's formula and other geometries. | P03 |
+
+Further proof methods build on the direct arguments used throughout the book. Optional extensions are not prerequisites for the main route.
+
+## Prerequisite bridges
+
+Write each short refresher before, or within, the first chapter that needs it. Refresh existing arithmetic where necessary without treating the reader as a young child.
+
+| Bridge | First needed | Required content |
+| --- | --- | --- |
+| Equations | [A01, Section 2](chapters/angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher) | Variables, equality, substitution and simple linear equations. |
+| Fractions and ratios | M03, extended in S01 | Fractions of a quantity, equivalent ratios, scale and solving proportions. |
+| Squares, roots and exact values | M02 | Square roots, irrational lengths and justified approximations. |
+| Units and dimensions | M04 | Square/cubic conversions, dimensions and volume/capacity units. |
+| Powers and formulas | S04 | Powers, proportionality and rearranging formulas. |
+| Signed numbers | K01 | Negative coordinates and signed differences. |
+| Lines and quadratics | K03, K04 | Simultaneous linear equations, quadratics and admissible solutions. |
+| Calculators and rounding | T01 | Degree mode, inverse functions, guard digits and final rounding. |
+| Radical and trig algebra | T03, T04 | Exact values, identities, rearrangement and domain restrictions. |
+
+## CAPS information
+
+Use concept-level notes linked to the [CAPS cross-reference](reference/caps-cross-reference.md). State which version of a concept is being dated: informal recognition, explicit definition, a criterion, application or formal proof. Do not attach one school grade to a whole topic that develops over several years. Unverified first-introduction grades remain unassigned until checked.

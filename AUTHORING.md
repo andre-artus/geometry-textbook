@@ -1,0 +1,60 @@
+# Writing and diagram conventions
+
+[Home](README.md) · [Roadmap](CURRICULUM.md) · [Chapter template](templates/chapter-template.md)
+
+## Language and lesson structure
+
+Write for an older student studying independently. Address the reader directly in plain English, with a mature tone and concise introductions to familiar material. Explain an idea before compressing it into symbols. Do not infer mathematical fluency from age: supply targeted refreshers, full worked examples and complete solutions. Use metric units, a decimal point, and spaces between values and units: 5 cm, 12 cm². Explain decimal commas as an alternative notation when decimals first appear.
+
+Organise chapters, solutions and diagrams by topic, using identifiers from the roadmap. Use the chapter template as a guide, adjusting section length to the chapter. Put substantial answers in a matching file under `solutions/`. Include a short diagnostic and its answers, plus directions for moving quickly through familiar material. Number exercises consistently; give multi-part answers the same labels as their questions.
+
+## CAPS reference notes
+
+Keep curriculum information subordinate to the topic sequence. Follow the [CAPS cross-reference](reference/caps-cross-reference.md): use the first introduction of the specific concept or skill, with its level of treatment and an official source location. Distinguish recognition or application from formal proof. A chapter spanning several concepts may need several notes. Do not infer a first-introduction grade from its position in this book, a later revision entry or a textbook's year label. Until checked, say that a mapping is unverified or omit its grade. Mark enrichment separately where appropriate.
+
+An exercise labelled **Explain** requires a reason. An exercise labelled **Prove** requires an argument valid for all the stated cases. Challenges may stretch the learner, but their solutions may not secretly require untaught theorems.
+
+## Definitions and links
+
+Assign a stable, lower-case anchor at the first full explanation:
+
+```markdown
+<a id="segment"></a>
+> **Definition — line segment.** The part of a line between two endpoints,
+> including both endpoints, is a line segment.
+```
+
+Highlight an important later occurrence as `**[line segment](relative-path.md#segment)**`. Link the first substantial occurrence in a section, then avoid making every sentence visually busy. Add the term to the definitions index with a link to its home. Do not move its home without updating incoming links.
+
+Points, lines and planes are primitive objects in the eventual axiomatic treatment. Describe them intuitively at first and mark that distinction honestly. A glossary must not pretend that all mathematical objects can be defined using earlier ones.
+
+Choose inclusive classifications: a square is a rectangle and a rhombus; an equilateral triangle is isosceles. When introduced, define a kite using two pairs of equal adjacent sides, allowing rhombi as special cases. Use **trapezium** for a quadrilateral with at least one pair of parallel sides and explain the alternative name **trapezoid** and the competing exactly-one-pair convention. Keep those choices consistent in exercises and answers.
+
+## Notation
+
+Use `$...$` for inline mathematics and `$$...$$` for displayed mathematics. Read new notation in words. Use $\overline{AB}$ for the segment and $AB$ for its length; use $\overrightarrow{AB}$ and $\overleftrightarrow{AB}$ when the object matters. Explain common school alternatives, such as using AB for either a segment or its length when context is clear.
+
+Introduce point labels before angle notation; state the vertex of $\angle ABC$. Explain the distinction between an angle and its measure before relying on abbreviated angle equations. Define congruence, similarity and implication symbols at first use rather than assuming the learner knows them. Update the notation guide only for symbols already taught.
+
+## Reasoning and proof
+
+Keep a visible distinction between **definition**, **accepted foundation**, **investigation**, **conjecture**, **theorem**, **proof** and **counterexample**. Establish the terms as the reader needs them. Use short, precise arguments from the beginning; introduce formal language progressively and explain what it contributes.
+
+Record dependencies before writing a proof. State the accepted Euclidean parallel-line and congruence foundations before their first use, even though the later foundations chapter revisits them more formally. Where a proof is deferred, name that fact explicitly and do not describe the result as already proved. Mark advanced formulas accepted without proof.
+
+Give theorem statements their hypotheses, conclusions, stable anchors and links to proofs. Add a theorem register when the first theorem chapter is written. When using a theorem later, link to its statement and check that its hypotheses hold. Theorem and converse need separate justifications.
+
+## SVG diagrams
+
+- Store each SVG separately under the chapter's topic directory in `diagrams/`. Use meaningful numbered filenames.
+- Set a `viewBox`, an explicit white background, `role="img"`, and linked `title` and `desc` elements. Include useful Markdown alt text and a caption.
+- Use readable labels, clear line weights, high contrast and generous space. Colour may reinforce meaning; line patterns, labels or marks must carry it without colour.
+- Match mathematical symbols to the chapter text: use the actual character ℓ for `$\ell$`, and α, β, γ for the corresponding Greek letters. SVG text does not interpret LaTeX. Keep spoken names such as “ell” in pronunciation explanations or accessible descriptions, rather than substituting them for visible symbol labels. Check the rendered glyphs in the diagram font.
+- Use arrowheads for continuation of lines/rays, dots for specified points, matching ticks for equal lengths, matching arrow marks for parallelism, a square for a right angle and arcs for specified angles. Explain each convention when first introduced.
+- State whether the drawing is to scale. Even a scale drawing gives measurement evidence rather than a theorem proof. If measurement is required, supply a scale bar or grid and account for display/print resizing.
+- Check that every claimed equality or right angle is stated or marked. Perspective does not establish a length or angle in a solid.
+- Keep the SVG self-contained, without scripts, remote fonts or external images. Prefer standard fonts and basic SVG shapes.
+
+## Review before delivery
+
+Check the mathematics, prerequisites, solution coverage, links, anchors and diagram labels. Inspect rendered diagrams at reading size. Read the chapter as a learner who has only the stated prerequisites. Update the roadmap status only when the chapter and its answers meet the project standard.

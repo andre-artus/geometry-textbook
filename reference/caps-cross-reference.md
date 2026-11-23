@@ -1,0 +1,110 @@
+# CAPS cross-reference
+
+[Home](../README.md) · [Topic roadmap](../CURRICULUM.md)
+
+CAPS notes provide background information about where a concept or skill enters the South African school sequence. They do not determine this book's chapter order, the reader's age or the depth of an explanation.
+
+**Status, 23 November 2026:** this is a verified starter reference for selected treatments, not a complete audit of every geometry concept. Entries refer to the official CAPS documents linked below, rather than a particular year's teaching plan or examination scope. Unchecked first-introduction grades remain unassigned.
+
+## How to interpret a grade
+
+Name the treatment being dated. Informal recognition, an explicit definition, a computational application, a sufficient criterion and a formal proof may enter at different stages. A later proof grade must not be reported as the first time the learner encounters the underlying idea.
+
+For each new chapter, check the earliest relevant CAPS statement and the earlier phases before assigning an absolute first-introduction grade. If only a specified level of treatment is verified, state that scope explicitly. Earlier informal exposure to familiar shapes, lines and measures is not fully mapped here.
+
+<a id="angles-and-shape-vocabulary"></a>
+## Angle and shape vocabulary
+
+Source: [DBE, CAPS Mathematics Grades 4–6](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20IP%20%20MATHEMATICS%20GR%204-6%20web.pdf?ver=2015-01-27-161430-553), §3.1, printed p. 22. These are specified treatments, not a completed audit of first informal exposure in earlier phases.
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Compare angles in figures with a right angle | 5 | [F02](../chapters/foundations/02-angles-and-directions.md) |
+| Name acute, right, obtuse, straight, reflex and revolution angles | 6 | [F02](../chapters/foundations/02-angles-and-directions.md) |
+
+F03's polygon names and inclusive classifications do not receive a single introduction-grade label. Shape recognition predates formal definitions, and some vocabulary conventions vary. The later explicit-definition placement is recorded below, without presenting it as the first encounter with the shapes.
+
+<a id="length-perimeter-area"></a>
+## Length, perimeter and area
+
+Source: [DBE, CAPS Mathematics Grades 4–6](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20IP%20%20MATHEMATICS%20GR%204-6%20web.pdf?ver=2015-01-27-161430-553), especially printed pp. 73, 114 and 282. The Grade 3 entries below are identified retrospectively in the Grade 4 clarification; they do not claim a complete audit of earlier informal experience.
+
+| Specific treatment | CAPS grade | Source location | Book chapter |
+| --- | --- | --- | --- |
+| Informal perimeter comparison using string | 3 | Grade 4 clarification, p. 114 | [F05](../chapters/foundations/05-length-and-perimeter.md) |
+| Ruler/tape perimeter measurement and standard-unit reporting | 4 | Grade 4 clarification, p. 114 | [F05](../chapters/foundations/05-length-and-perimeter.md) |
+| Metric length relationships and instrument reading | 4 | Grade 4 length notes, p. 73 | [F05](../chapters/foundations/05-length-and-perimeter.md#metric-length) |
+| Informal area investigation by tiling | 3 | Grade 4 clarification, p. 114 | [F06](../chapters/foundations/06-area-and-square-units.md) |
+| Counting area on square grids | 4 | Grade 4 clarification, p. 114 | [F06](../chapters/foundations/06-area-and-square-units.md#square-unit) |
+| Investigating why rectangle area is length multiplied by width | 6 | Grade 6 clarification, p. 282 | [F06](../chapters/foundations/06-area-and-square-units.md#rectangle-area-proof) |
+
+The Grade 6 notes distinguish investigating the relationship from requiring memorised formulas. F05–F06 teach and apply the formulas as part of this book's independent topic sequence; that is not a claim about the original CAPS requirement in those grades.
+
+<a id="lines-and-rays"></a>
+## Lines, angle relationships and triangle criteria
+
+Source for the following entries: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373). Page references are the printed page numbers.
+
+| Specific treatment | CAPS grade | Location | Book chapter |
+| --- | --- | --- | --- |
+| Explicit segment, ray and straight-line definitions | 7 | §3.3, p. 28 | [F01](../chapters/foundations/01-points-lines-segments-rays.md) |
+| Protractor measurement, identified as new relative to Grade 6 | 7 | §3.5, printed p. 45 | [F02](../chapters/foundations/02-angles-and-directions.md#protractor) |
+| Explicit triangle and quadrilateral definitions by properties | 8 | §3.1, printed p. 27 | [F03](../chapters/foundations/03-figures-and-classification.md) |
+| Angle relationships for intersecting/perpendicular lines and parallel lines with a transversal | 8 | §3.3, p. 28 | [A01](../chapters/angles/01-angles-at-a-point-and-on-a-line.md), [A02](../chapters/angles/02-parallel-lines-and-transversals.md) |
+| Minimum conditions for congruent triangles, investigated | 9 | §3.1, p. 28 | [C02](../chapters/congruence/02-triangle-congruence-criteria.md) |
+| Minimum conditions for similar triangles, investigated | 9 | §3.1, p. 28 | S01–S02 |
+| Pythagoras introduced and applied | 8 | §4.3; p. 138 explicitly identifies Grade 8 as its introduction | M02 |
+
+The first row dates explicit definitions, not the first encounter with a drawn line or shape. The criteria rows date that level of treatment, not initial recognition of matching or similarly shaped figures. The first-introduction grade of a point is not established by these entries.
+
+The same document's Grade 9 revision notes, printed p. 137, list straight-line, perpendicular, vertical, corresponding, alternate and co-interior relationships and call for justified statements. A01–A02 give a connected derivation and distinguish theorem use from converse tests. Their choice of accepted Euclidean foundations is the book's presentation, not an additional CAPS introduction-grade claim.
+
+<a id="triangle-polygon-angle-sums"></a>
+## Triangle and polygon angle sums
+
+Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), §3.5, printed p. 30; the Grade 9 construction notes repeat the later treatments on p. 134. These entries date the specified investigations, rather than claiming that every underlying shape or angle concept begins then.
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Investigate triangle interior-angle sums by construction | 8 | [A03](../chapters/angles/03-triangle-angle-theorems.md) |
+| Investigate quadrilateral interior-angle sums | 8 | [A04](../chapters/angles/04-quadrilateral-and-polygon-angles.md) |
+| Investigate the triangle exterior/interior angle relationship | 9 | [A03](../chapters/angles/03-triangle-angle-theorems.md#exterior-angle-theorem) |
+| Explore general polygon interior-angle sums | 9 | [A04](../chapters/angles/04-quadrilateral-and-polygon-angles.md#convex-angle-sum) |
+
+A03–A04 provide proofs in the book's logical sequence. The distinction between a convex fan and general concave triangulation is explanatory enrichment here; it is not assigned an additional CAPS introduction grade.
+
+<a id="congruence-treatment"></a>
+## Congruence and triangle/quadrilateral properties
+
+Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), printed pp. 28 and 30; Grade 9 clarification, pp. 134–136. These entries date the specified Senior Phase treatments. They do not establish the earliest informal matching activity in earlier phases.
+
+| Specific treatment | CAPS grade | Location | Book chapter |
+| --- | --- | --- | --- |
+| Recognise congruent figures by comparing shape and size | 7 | §3.1, p. 28 | [C01](../chapters/congruence/01-congruence-and-correspondence.md) |
+| Identify and describe properties of congruent shapes | 8 | §3.1, p. 28 | [C01](../chapters/congruence/01-congruence-and-correspondence.md#invariant) |
+| Investigate minimum triangle congruence conditions | 9 | §3.1, p. 28; explicit SSS, SAS, AAS and RHS list p. 136 | [C02](../chapters/congruence/02-triangle-congruence-criteria.md) |
+| Investigate isosceles equal-side/base-angle relationships and parallelogram side/angle relationships | 8 | §3.5, p. 30 | [C03](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md) |
+| Investigate diagonals of rectangles, squares, parallelograms, rhombi and kites | 9 | §3.5, p. 30; clarification pp. 134–136 | [C03](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-diagonals) |
+
+C01–C03 provide a connected proof sequence rather than reproducing the annual investigations. The choice of accepted SAS, the supporting lemma before SSS, the full placement arguments and the converse tests are this book's mathematical presentation. No one first-introduction grade is assigned to that entire proof sequence; recognition, investigation and formal proof remain distinct.
+
+<a id="trigonometry-circles-and-proof"></a>
+## Trigonometry, circles and formal proof
+
+Source for the following entries: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253). The grade/term headings identify the relevant placement.
+
+| Specific treatment | CAPS grade | Location | Book chapter |
+| --- | --- | --- | --- |
+| Right-triangle sine, cosine and tangent ratios | 10 | Grade 10, Term 1, Trigonometry | T01 |
+| Circle theorems and their proofs | 11 | Grade 11, Term 3, Euclidean Geometry; printed p. 34 | O01–O04 |
+| Sine, cosine and area rules, with proofs | 11 | Grade 11, Term 3, Trigonometry | T04 |
+| General circle equation and tangent equations | 12 | Grade 12, Term 2, Analytical Geometry; printed p. 47 | K04–K05 |
+| Formal proofs of triangle proportionality and similarity results | 12 | Grade 12, Term 3, Euclidean Geometry | S01–S03 |
+
+Similarity therefore needs separate notes for investigated criteria and the later proof treatment. The book may develop a proof earlier in its own logical sequence when the prerequisites have been established.
+
+## Coverage still to verify
+
+As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, and to symmetry, transformations, solids, nets and volume. The angle and measurement entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.
+
+Each chapter should use a short linked note, with the source detail kept here. Example format: **CAPS reference: explicit definitions — Grade 7**. The reference is optional reading, while the definitions and prerequisites remain part of the textbook itself.

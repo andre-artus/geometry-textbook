@@ -2,7 +2,7 @@
   <title id="title">Three points determine three endpoint pairs</title>
   <desc id="desc">Points A at upper left, B at upper right and C below are joined by segments AB, AC and BC. A side panel lists the pairs: A with B, A with C, B with C. Each segment is counted once; reversing its endpoint names does not make another segment. The diagram has no measurement scale.</desc>
   <rect width="800" height="360" fill="#ffffff"/>
-  <g font-family="Arial, sans-serif" fill="#172b4d">
+  <g font-family="Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif" fill="#172b4d">
     <text x="28" y="38" font-size="24" font-weight="700">Choose two different endpoints</text>
   </g>
   <g stroke="#172b4d" stroke-width="3" fill="none" stroke-linejoin="round">
@@ -13,11 +13,11 @@
     <circle cx="390" cy="102" r="5"/>
     <circle cx="252" cy="285" r="5"/>
   </g>
-  <g font-family="Arial, sans-serif" font-size="24" fill="#172b4d" text-anchor="middle">
+  <g font-family="Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif" font-size="24" fill="#172b4d" text-anchor="middle">
     <text x="92" y="86">A</text><text x="405" y="86">B</text><text x="252" y="320">C</text>
   </g>
   <rect x="478" y="77" width="291" height="242" rx="12" fill="#f3f6fa" stroke="#5b677a" stroke-width="1.5"/>
-  <g font-family="Arial, sans-serif" fill="#172b4d">
+  <g font-family="Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif" fill="#172b4d">
     <text x="501" y="112" font-size="21" font-weight="700">All the endpoint pairs</text>
     <text x="501" y="157" font-size="23">A with B</text>
     <text x="501" y="198" font-size="23">A with C</text>

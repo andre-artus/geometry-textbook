@@ -127,7 +127,7 @@ This is a conclusion **after** congruence. If an equality is the result you are 
 
 ### Worked example 2 — angles follow the same correspondence
 
-**Question.** In the same given congruence, A has angle 42° and B has angle 63°. Find the angles at Q, R and P.
+**Question.** In a separate example with the same correspondence ABC ≅ QRP, A has angle 42° and B has angle 63°. Find the angles at Q, R and P. The side lengths from Worked example 1 are not part of these new givens.
 
 **Solution.** The angle at Q is 42° and the angle at R is 63° by corresponding parts. The third angle at C is $(180-42-63)^\circ=75^\circ$ by the triangle sum, so the angle at P is **75°**.
 

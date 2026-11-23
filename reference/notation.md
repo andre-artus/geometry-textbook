@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Definitions](definitions.md)
 
-Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04, C01–C05 and M01–M05.
+Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04, C01–C05, M01–M05 and S01–S02.
 
 <a id="point-labels"></a>
 ## Point labels
@@ -204,3 +204,24 @@ In [M03](../chapters/measurement/03-measuring-circles.md#central-angle-sector), 
 Dimensions check the formulas: Bh is volume, while ph and πrl are areas. **1 m = 100 cm**, **1 m² = 10 000 cm²** and **1 m³ = 1 000 000 cm³** use different powers of the length factor. A [capacity](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) calculation uses the usable interior, not automatically the outside bounding dimensions.
 
 **E-S1** records accepted [spatial perpendicular/parallel facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations). **E-V1** is the accepted real-length extension of the cuboid grid formula. **E-V2** is Cavalieri's cross-section comparison and **E-V3** the accepted pyramid/cone volume factor; **E-SM1** records surface developments and **E-SM2** the accepted sphere formulas. [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#solid-measurement-foundations) keeps these roles explicit.
+
+<a id="similarity-symbols"></a>
+## Similarity, scale and proportional division
+
+| Notation | Read it as | Meaning and conditions |
+| --- | --- | --- |
+| F ∼ G | “F is similar to G” | An exact whole-figure match by the [allowed similarity operations](../chapters/similarity/01-similarity-and-enlargement.md#similarity); not approximate equality ≈ or congruence ≅. |
+| ABC ∼ QRP | “triangle ABC is similar to triangle QRP” | A ↔ Q, B ↔ R, C ↔ P; vertex order fixes corresponding angles and side ratios. |
+| k > 0 | “positive scale factor k” | Image/original length ratio in the declared direction. Its reverse is 1/k. The letter k here is a number, not a line label. |
+| OP′ = kOP | “O P prime equals k times O P” | The centre-to-point condition for a positive dilation, with P′ on the same ray from O. |
+| a : b | “a to b” | A ratio; after common-unit conversion it has quotient a/b. A division m : n has total m + n ratio parts. |
+| [XYZ] | “area of triangle XYZ” | Local area notation in [L-S01-01](../chapters/similarity/01-similarity-and-enlargement.md#area-ratio-lemma), not a segment or a length. |
+| t; t/(1 − t) | “whole-side fraction; first-part-to-remainder ratio” | For 0 < t < 1, an interior parallel cut has AD/AB = t but AD/DB = t/(1 − t). |
+| q/(1 + q) | “q divided by one plus q” | Converts AD/DB = q > 0 into the whole fraction AD/AB. |
+| Aᵢ, Bᵢ, Xᵢ | “A sub i; B sub i; X sub i” | A subscript selects an indexed point. In S02 i selects one of the numbered cuts or auxiliary steps; it is not a multiplication. |
+
+**AA** means angle–angle: two matching triangle angle pairs suffice. **SAS similarity** means two proportional side pairs with their included angle equal; **SSS similarity** means three proportional side pairs. Each is proved, rather than borrowed from its congruence counterpart without scaling. [S02's right-triangle test](../chapters/similarity/02-similarity-criteria-and-parallel-division.md#right-triangle-similarity) uses proportional hypotenuse/leg data plus the known right angles, then rescales to apply RHS congruence.
+
+In a [parallel ray fan](../chapters/similarity/02-similarity-criteria-and-parallel-division.md#parallel-intercepts), q = OB₃/OA₃ is a constant comparison between the two rays. In the converse section q instead names AD/DB. These are local uses with stated meanings, not a requirement that one q value govern unrelated problems. A [1 : 50 drawing scale](../chapters/similarity/01-similarity-and-enlargement.md#similarity-relation) compares drawing/actual lengths in matching units.
+
+The proof order is **area lemma → dilation properties → AA → further criteria and division theorems**. No new similarity axiom is accepted in S01–S02. The [theorem register](theorems.md) records the earlier Euclidean, area and congruence facts used in that derivation.

@@ -150,6 +150,21 @@ Further Education and Training source: [DBE, CAPS Mathematics Grades 10–12](ht
 
 The Grade 10 source restricts pyramid bases there to squares or equilateral triangles. The book's general base-area notation and wider explanations are not a claim that every variant is prescribed. Earlier first recognition, cubic-unit/capacity introductions, view reconstruction, Cavalieri's principle and the book's particular proofs remain unassigned here pending their own audits.
 
+<a id="similarity-treatment"></a>
+## Similarity, enlargement and proportional-division proofs
+
+Senior Phase source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), printed pp. 28, 47, 97 and 136. These entries distinguish the specified treatments; they do not audit all earlier informal shape comparisons.
+
+| Specific treatment | CAPS grade | Location | Book chapter |
+| --- | --- | --- | --- |
+| Recognise similar figures by comparing shape and size | 7 | pp. 28, 47 | [S01](../chapters/similarity/01-similarity-and-enlargement.md) |
+| Identify properties of similar shapes | 8 | pp. 28, 97 | [S01](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
+| Investigate minimum conditions for similar triangles | 9 | pp. 28, 136 | [S01](../chapters/similarity/01-similarity-and-enlargement.md#aa-similarity), [S02](../chapters/similarity/02-similarity-criteria-and-parallel-division.md) |
+
+Formal-proof source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 12 Term 3, printed p. 48. It specifies proofs of parallel proportional division, equiangular-triangle similarity and similarity from proportional sides, while revising earlier similarity work.
+
+Thus **Grade 12 dates that formal-proof treatment**, not first recognition of similarity. S01–S02 develop the arguments earlier in the book's own dependency route. No separate first-introduction grade is assigned here to each AA/SAS/SSS formulation, the positive-dilation derivation, the exact auxiliary-ray division proof or the particular counterexamples.
+
 ## Coverage still to verify
 
 As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition and elementary spatial measurement, and to symmetry and transformations. The angle and measurement entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.

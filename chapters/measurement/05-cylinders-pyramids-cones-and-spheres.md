@@ -196,4 +196,4 @@ E4. Have this chapter's sphere formulas been proved from a flat net?
 
 [Check the exit answers](../../solutions/measurement/05-cylinders-pyramids-cones-and-spheres.md#exit-check).
 
-**Next planned batch:** S01–S02, similarity, enlargement, triangle criteria and parallel division. These chapters have not yet been written. Part IV is now complete; see the [roadmap](../../CURRICULUM.md).
+[Next: similarity and enlargement](../similarity/01-similarity-and-enlargement.md). This begins Part V; see the [roadmap](../../CURRICULUM.md).

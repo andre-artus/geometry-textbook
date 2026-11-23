@@ -7,7 +7,7 @@
     </marker>
   </defs>
   <rect width="800" height="426" fill="#ffffff"/>
-  <g font-family="Arial, sans-serif" fill="#172b4d">
+  <g font-family="Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif" fill="#172b4d">
     <text x="28" y="38" font-size="24" font-weight="700">Read the endpoints and arrowheads</text>
     <text x="28" y="97" font-size="23" font-weight="700">Line</text>
     <text x="28" y="125" font-size="18">0 endpoints</text>
@@ -26,12 +26,12 @@
     <circle cx="291" cy="221" r="5"/><circle cx="673" cy="221" r="5"/>
     <circle cx="291" cy="338" r="5"/><circle cx="602" cy="338" r="5"/>
   </g>
-  <g font-family="Arial, sans-serif" font-size="23" fill="#172b4d" text-anchor="middle">
+  <g font-family="Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif" font-size="23" fill="#172b4d" text-anchor="middle">
     <text x="350" y="88">A</text><text x="602" y="88">B</text>
     <text x="291" y="205">C</text><text x="673" y="205">D</text>
     <text x="291" y="322">E</text><text x="602" y="322">F</text>
   </g>
-  <g font-family="Arial, sans-serif" font-size="17" fill="#364152">
+  <g font-family="Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif" font-size="17" fill="#364152">
     <text x="237" y="151">continues both ways</text>
     <text x="291" y="268">stops at C and D</text>
     <text x="291" y="385">starts at E; continues through F</text>

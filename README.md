@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–IV complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05 and M01–M05 are complete: twenty chapters with matching solutions and seventy-three SVG diagrams. Similarity and the remaining parts are planned.
+**Current edition: Parts I–IV and the first similarity chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05 and S01–S02 are complete: twenty-two chapters with matching solutions and eighty-three SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -29,6 +29,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [M03: measuring circles](chapters/measurement/03-measuring-circles.md): ratio/fraction refresher, π, circumference, disk area with stated limiting facts, arcs, sectors and curved composite boundaries.
 - [M04: solids, nets and prisms](chapters/measurement/04-solids-nets-and-prisms.md): spatial vocabulary, Platonic solids, nets and views, cubic units, right-prism proofs and capacity.
 - [M05: cylinders, pyramids, cones and spheres](chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md): perpendicular/slant heights, surface developments, explicit accepted volume/sphere facts and composite boundaries.
+- [S01: similarity and enlargement](chapters/similarity/01-similarity-and-enlargement.md): proportion refresher, area-first parallel ratios, positive dilations, ordered correspondence and a justified AA criterion.
+- [S02: similarity criteria and parallel division](chapters/similarity/02-similarity-criteria-and-parallel-division.md): SAS/SSS and right-triangle tests, division theorem/converse, parallel intervals, exact segment division and indirect/crossed applications.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -54,4 +56,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Begin Part V with S01–S02: similarity, enlargement, triangle criteria and parallel division. These will introduce scale factors and proportion carefully, then connect angle/side data to justified similarity tests and parallel-line ratios. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Continue Part V with S03–S04: midpoints, medians, right-triangle relationships and length/area/volume scale laws. These will use the proved triangle criteria and proportional division rather than introducing those results as unexplained shortcuts. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

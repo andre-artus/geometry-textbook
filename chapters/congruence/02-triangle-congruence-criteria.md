@@ -133,7 +133,7 @@ Right triangles have hypotenuses 13 cm and a corresponding leg 5 cm. **RHS** pro
 
 ### AAA fixes angles, not size
 
-Triangles with angles 60°, 60°, 60° can have different side lengths. For example, equilateral triangles of side 3 cm and 6 cm have those angle readings: apply L-C02-01 to their equal side pairs and the triangle sum. Their side lengths differ, so they cannot be congruent. **AAA is not a congruence criterion.** Similarity will describe the weaker relationship in S01.
+Triangles with angles 60°, 60°, 60° can have different side lengths. For example, equilateral triangles of side 3 cm and 6 cm have those angle readings: apply L-C02-01 to their equal side pairs and the triangle sum. Their side lengths differ, so they cannot be congruent. **AAA is not a congruence criterion.** [S01 explains the weaker relationship of similarity](../similarity/01-similarity-and-enlargement.md#aa-similarity).
 
 ### SSA can permit two different triangles
 

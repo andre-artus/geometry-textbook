@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05 and M01–M05 are complete: Parts I–IV, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05 and S01–S02 are complete: Parts I–IV and the first two chapters of Part V, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -70,8 +70,8 @@ Folder: `similarity`.
 
 | ID | Topic and intended outcome | Main prerequisites |
 | --- | --- | --- |
-| S01 | Similarity and enlargement — ratios, correspondence, positive scale factors, dilations and AA similarity, with a justification grounded in the Euclidean foundations. | A03, C02; ratio/proportion bridge |
-| S02 | Similarity criteria and parallel division — SAS/SSS similarity, proportional division, side-splitter theorem and converses; make proof dependencies explicit. | S01, A02 |
+| S01 | **[Similarity and enlargement](chapters/similarity/01-similarity-and-enlargement.md)** — ratios, correspondence, positive scale factors and dilations; area-first parallel lemma, dilation properties and AA similarity in that dependency order. | A03, C02, M01; ratio/proportion refresher included |
+| S02 | **[Similarity criteria and parallel division](chapters/similarity/02-similarity-criteria-and-parallel-division.md)** — SAS/SSS and right-triangle tests, proportional division/converse, parallel intervals and exact constructions. | S01, A02, C04 |
 | S03 | Midpoints, medians and right triangles — midpoint theorem, centroid ratios and geometric-mean relationships from similarity. | S02, M02 |
 | S04 | Length, area and volume scale — derive k, k² and k³ for positive k; scale drawings, similar solids and indirect measurement. | S02, M01, M04, M05; powers bridge |
 
@@ -153,7 +153,7 @@ Write each short refresher before, or within, the first chapter that needs it. R
 | Bridge | First needed | Required content |
 | --- | --- | --- |
 | Equations | [A01, Section 2](chapters/angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher) | Variables, equality, substitution and simple linear equations. |
-| Fractions and ratios | [M03, Section 1](chapters/measurement/03-measuring-circles.md#fractions-ratios), extended in S01 | Fractions of a quantity and equivalent ratios supplied; scale/proportion extended later. |
+| Fractions and ratios | [M03, Section 1](chapters/measurement/03-measuring-circles.md#fractions-ratios), extended in [S01, Section 1](chapters/similarity/01-similarity-and-enlargement.md#proportion-bridge) | Fractions, equivalent ratios, compatible units, scale direction and solving proportions supplied. |
 | Squares, roots and exact values | [M02, Section 1](chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) | Square roots, irrational lengths and justified approximations. |
 | Units and dimensions | [M04, Sections 6–8](chapters/measurement/04-solids-nets-and-prisms.md#volume-units) | Cubic conversions, dimensional checks and volume/capacity units; square conversions already supplied in F06. |
 | Powers and formulas | S04 | Powers, proportionality and rearranging formulas. |

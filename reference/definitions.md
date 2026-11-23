@@ -51,6 +51,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Degree | [One three-hundred-and-sixtieth of a full turn](../chapters/foundations/02-angles-and-directions.md#degree) |
 | Diagonal | [A segment joining non-adjacent polygon vertices](../chapters/foundations/03-figures-and-classification.md#diagonal) |
 | Direct proof | [A justified route from hypothesis to conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#direct-proof) |
+| Dilation, positive; enlargement; reduction | [Same-ray image placement from a centre with a positive factor](../chapters/similarity/01-similarity-and-enlargement.md#dilation) |
 | Distance from a point to a line | [The length to its unique perpendicular foot](../chapters/congruence/05-why-constructions-work-and-loci.md#distance-to-line) |
 | Endpoint | [A point at the end of a segment, or the start of a ray](../chapters/foundations/01-points-lines-segments-rays.md#endpoint) |
 | Equilateral, isosceles and scalene triangles | [Side-length definitions, including equilateral triangles as isosceles](../chapters/foundations/03-figures-and-classification.md#triangle-types) |
@@ -97,6 +98,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Polyhedron; face; edge; spatial vertex | [A solid with flat polygonal faces, joining segments and corners](../chapters/measurement/04-solids-nets-and-prisms.md#solid-vocabulary) |
 | Prism; right prism; oblique prism; lateral surface | [Congruent parallel polygon bases and their joining faces](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
+| Proportion; proportional lengths; linear scale factor | [One consistently directed common ratio for positive corresponding lengths](../chapters/similarity/01-similarity-and-enlargement.md#proportion-bridge) |
 | Quadrilateral | [A four-sided polygon and its named families](../chapters/foundations/03-figures-and-classification.md#quadrilateral-families) |
 | Pyramid; right regular pyramid; pyramid slant height | [Polygon base, common apex, perpendicular height and face altitude](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#pyramid) |
 | Ray | [Part of a line starting at one endpoint and continuing in one direction](../chapters/foundations/01-points-lines-segments-rays.md#ray) |
@@ -107,6 +109,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Rhombus | [A parallelogram with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#rhombus) |
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
 | Square | [A rectangle with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#square) |
+| Similar figures; similarity | [Whole-figure matching by rigid motions and positive dilations](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
 | Square unit; unit square | [Area unit built from a unit-length square](../chapters/foundations/06-area-and-square-units.md#square-unit) |
 | Solid; surface; surface area | [Occupied three-dimensional region and its boundary](../chapters/measurement/04-solids-nets-and-prisms.md#solid-vocabulary) |
 | Sphere; ball; hemisphere; half-ball | [Fixed-radius spatial surface versus its enclosed region and half-region](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#sphere-ball) |

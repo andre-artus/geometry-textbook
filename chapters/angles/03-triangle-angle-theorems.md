@@ -120,7 +120,7 @@ This argument does not claim that every triangle has a non-acute angle. Acute tr
 
 **Proof:** if two triangles have corresponding first and second readings $a$ and $b$, each third reading is $180-a-b$. Hence the third readings are equal.
 
-“Corresponding” here means the pairs have been explicitly matched; it is not an assertion of congruence. Equal angle data alone do not establish equal side lengths. Congruence criteria are studied in [C01](../congruence/01-congruence-and-correspondence.md)–[C02](../congruence/02-triangle-congruence-criteria.md), and similarity later in S01.
+“Corresponding” here means the pairs have been explicitly matched; it is not an assertion of congruence. Equal angle data alone do not establish equal side lengths. Congruence criteria are studied in [C01](../congruence/01-congruence-and-correspondence.md)–[C02](../congruence/02-triangle-congruence-criteria.md), and similarity later in [S01](../similarity/01-similarity-and-enlargement.md#aa-similarity).
 
 ### Worked example 5 — compare two triangles
 

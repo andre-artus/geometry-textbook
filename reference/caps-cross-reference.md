@@ -220,7 +220,23 @@ Formula source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov
 | Plot/read ordered pairs and quadrants within coordinate transformations | 8 | [K01](../chapters/coordinates/01-the-cartesian-plane.md#ordered-pair) |
 | Derive and use point-to-point distance and midpoint formulas | 10 | [K02](../chapters/coordinates/02-distance-and-midpoint.md) |
 
-The book's signed-number/absolute-value bridge, coordinate uniqueness argument, separate degeneracy cases, parallel-cut midpoint derivation, missing-endpoint rearrangement and all-solutions distance examples are presentation choices, not separately verified first-introduction entries. General line and circle equations remain planned for K03–K04. No earlier grade is inferred merely because a later curriculum revises familiar graphs.
+The book's signed-number/absolute-value bridge, coordinate uniqueness argument, separate degeneracy cases, parallel-cut midpoint derivation, missing-endpoint rearrangement and all-solutions distance examples are presentation choices, not separately verified first-introduction entries. [K03–K04](../chapters/coordinates/03-slope-lines-and-intersections.md) now develop general line and circle equations. No earlier grade is inferred merely because a later curriculum revises familiar graphs.
+
+<a id="lines-and-circle-equations"></a>
+## Slopes, line equations and analytic circle geometry
+
+Senior Phase source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), Grade 9 graphs clarification, printed p. 145. It extends graph work to intercepts and gradients, drawing linear graphs from equations and finding their equations.
+
+Further Education and Training source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), printed pp. 26, 31 and 47. The entries distinguish graph investigation from later coordinate derivations.
+
+| Specific treatment | CAPS placement | Book chapter |
+| --- | --- | --- |
+| Gradient/intercepts of linear graphs and equations from graphs | 9; p. 145 of Senior Phase source | [K03](../chapters/coordinates/03-slope-lines-and-intersections.md#slope) |
+| Coordinate gradient formula and parallel/perpendicular conditions | 10, Term 3; p. 26 | [K03](../chapters/coordinates/03-slope-lines-and-intersections.md#perpendicular-slope-test) |
+| Equations through points and parallel/perpendicular to a given line | 11, Term 1; p. 31 | [K03](../chapters/coordinates/03-slope-lines-and-intersections.md#line-equations) |
+| Circle with any centre and tangent equation at a circle point | 12, Term 2; p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
+
+These are specified treatments, not a single introduction date for all line/circle ideas. K03's dilation-based slope proof, its Pythagorean perpendicularity proof, and the optional foot-distance formula are not individually dated here. K04 supplies quadratic/completing-square bridges before using them; this note does not date those algebra concepts. Its all-points tangent proof, centre/point/empty classification, two-circle reduction and external-tangent challenge likewise remain unassigned as particular proof treatments. Trigonometric inclination of a line is deferred until the trigonometric prerequisites are available.
 
 ## Coverage still to verify
 

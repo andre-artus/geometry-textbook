@@ -290,3 +290,23 @@ In [X04](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#s
 | y² = 9; √9 | “y squared equals nine; square root of nine” | The equation has y = 3 and y = −3; the principal root √9 is 3. A negative coordinate does not imply a negative distance. |
 
 Absolute-value bars differ from the parallel symbol ∥. SVG axes use mathematical italic 𝑥 and 𝑦; labels x₁ and x₂ in equations index coordinates. A grid may use unequal display spacings while its labelled coordinates still measure the same physical length unit. Restore physical differences before applying the [distance formula](../chapters/coordinates/02-distance-and-midpoint.md#distance-formula).
+
+## Lines, quadratics and circle equations
+
+| Notation | Meaning and conditions |
+| --- | --- |
+| m = Δy/Δx | Slope/gradient with Δx ≠ 0. Vertical lines have undefined slope; coincident points do not determine a unique line. m is a ratio, not a degree measure. |
+| y − b = m(x − a) | Point-slope form through the supplied point (a, b). |
+| y = mx + c | Slope-intercept form: c is the y-intercept value. Other texts may use b for that intercept. |
+| ax + by = d | General line form with a and b not both zero; these letters now name coefficients. Vertical lines have b = 0. |
+| ⇔ | Equivalent conditions: every solution of either side satisfies the other. Non-zero divisions and substitutions must retain the stated domains. |
+| au² + bu + c = 0 | Quadratic in u when a ≠ 0. Here a, b, c are coefficients, unrelated to the point coordinates used in point-slope form. |
+| Δ = b² − 4ac | The quadratic discriminant, one scalar. This Δ has a different role from coordinate differences Δx and Δy. Positive/zero/negative values give two/one/no distinct real roots. |
+| ± | Both sign choices, calculated separately. A coordinate may have either sign while a distance remains non-negative. |
+| C(h, k); r > 0 | Circle centre and positive radius. The equation is (x − h)² + (y − k)² = r². In this role k is a coordinate, not a dilation factor. |
+| x² + y² + Dx + Ey + F = 0 | Expanded circle-candidate equation. D, E, F are coefficients; completing squares gives centre (−D/2, −E/2) and right side s = D²/4 + E²/4 − F. Positive s gives radius √s; zero/negative cases are not positive-radius circles. |
+| d = CH | Perpendicular centre-to-line distance in the contact-count proof. The foot H may coincide with C; d is then zero. |
+| T(p, q) | A stated circle point at which a tangent is sought. Membership is required before applying the tangent equation. |
+| (p − h)(x − p) + (q − k)(y − q) = 0 | Tangent equation derived from the perpendicular radius, with vertical/horizontal cases included. For an origin circle it is px + qy = r². |
+
+Two linear equations may be different strings but have the same graph. Likewise subtracting two circle equations supplies a line condition while retaining an original circle equation. A cancellation to 0 = 0 does not remove that remaining geometric condition. The named [secant/tangent definitions](../chapters/coordinates/04-circle-equations.md#tangent-secant) concern a complete infinite line, not just a drawn segment.

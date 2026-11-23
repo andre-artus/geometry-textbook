@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K02 are complete: Parts I–VI and the first two chapters of Part VII, thirty chapters with exercises, solutions and 126 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K04 are complete: Parts I–VI and the first four chapters of Part VII, thirty-two chapters with exercises, solutions and 138 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -98,8 +98,8 @@ Folder: `coordinates`.
 | --- | --- | --- |
 | K01 | **[The Cartesian plane](chapters/coordinates/01-the-cartesian-plane.md)** — signed-number/absolute-value bridge, coordinate existence and uniqueness, quadrants, axis distances, coordinate conditions and calibrated displays. | F01, F05, F06, C05; signed-number bridge included |
 | K02 | **[Distance and midpoint](chapters/coordinates/02-distance-and-midpoint.md)** — distance from Pythagoras, midpoint from geometric parallel cuts, missing endpoints, multiple/no solutions, unit checks and coordinate proofs. | K01, M02, S03, C03 |
-| K03 | Slope, straight lines and intersections — equations, parallelism, perpendicularity and vertical/horizontal exceptions. | K02, S01; linear-equation bridge |
-| K04 | Circle equations — derive equations from distance, solve intersections and interpret the admissible solutions. | K03, M03; quadratic-equation bridge |
+| K03 | **[Slope, straight lines and intersections](chapters/coordinates/03-slope-lines-and-intersections.md)** — constant-slope and whole-line equations, proved parallel/perpendicular tests, systems and foot distances with exceptional cases. | K02, S01, X01, M02, C05; equation bridge included |
+| K04 | **[Circle equations](chapters/coordinates/04-circle-equations.md)** — distance loci, completing squares, quadratic formula, line/circle and circle/circle systems, tangent-radius equivalence and tangent equations. | K03, K02, F03, M02, C05; quadratic bridge included |
 | K05 | Coordinate proofs and transformation rules — choose coordinates efficiently; express earlier transformations algebraically; compare synthetic and analytic arguments. | K04, X03, C03, S02 |
 
 Reasoning focus: turning a geometric condition into an equation, keeping exceptional cases visible and choosing coordinates without assuming the desired result.
@@ -158,7 +158,7 @@ Write each short refresher before, or within, the first chapter that needs it. R
 | Units and dimensions | [M04, Sections 6–8](chapters/measurement/04-solids-nets-and-prisms.md#volume-units) | Cubic conversions, dimensional checks and volume/capacity units; square conversions already supplied in F06. |
 | Powers and formulas | [S04, Section 1](chapters/similarity/04-length-area-and-volume-scale.md#powers-and-roots) | Powers, positive cube roots, inverse area/volume factors and formula substitution supplied. |
 | Signed numbers | [X02, Section 3](chapters/transformations/02-composing-transformations.md#signed-displacements-turns), extended in [K01](chapters/coordinates/01-the-cartesian-plane.md#signed-numbers) | Signed ruler positions/turn sense supplied in X02; K01 supplies ordering, signed changes, absolute value and negative plane coordinates. |
-| Lines and quadratics | K03, K04 | Simultaneous linear equations, quadratics and admissible solutions. |
+| Lines and quadratics | [K03, Section 2](chapters/coordinates/03-slope-lines-and-intersections.md#linear-algebra-bridge), [K04, Sections 2–3](chapters/coordinates/04-circle-equations.md#completing-square) | Equivalent rearrangements, substitution/elimination, completing squares, derived quadratic formula/discriminant and admissible solutions supplied. |
 | Calculators and rounding | T01 | Degree mode, inverse functions, guard digits and final rounding. |
 | Radical and trig algebra | T03, T04 | Exact values, identities, rearrangement and domain restrictions. |
 

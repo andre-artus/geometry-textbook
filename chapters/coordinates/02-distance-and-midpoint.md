@@ -179,4 +179,4 @@ E4. List all real solutions of y² = 9, and distinguish them from the value √9
 
 [Exit answers](../../solutions/coordinates/02-distance-and-midpoint.md#exit-check).
 
-**Next planned batch:** K03–K04, slope, straight lines, intersections and circle equations. These chapters have not yet been written; see the [roadmap](../../CURRICULUM.md).
+[Next: slope, straight lines and intersections](03-slope-lines-and-intersections.md).

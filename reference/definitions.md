@@ -36,6 +36,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Circumcentre; circumcircle; inscribed triangle | [The unique equal-distance centre and the circle through three triangle vertices](../chapters/congruence/05-why-constructions-work-and-loci.md#circumcentre) |
 | Commuting transformations | [Rules whose compositions agree in either order at every point](../chapters/transformations/02-composing-transformations.md#commuting) |
 | Complementary; supplementary angles | [Measures summing to 90° or 180°, irrespective of position](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#complementary-supplementary) |
+| Completing the square | [Rewrite a quadratic by adding and compensating the squared half-coefficient](../chapters/coordinates/04-circle-equations.md#completing-square) |
 | Composition of transformations | [Applying one point rule after another](../chapters/transformations/02-composing-transformations.md#composition) |
 | Concurrent lines | [Three or more lines passing through one point](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#concurrent-lines) |
 | Conjecture | [A proposed claim not yet established](../chapters/foundations/04-mathematical-statements-and-reasoning.md#conjecture) |
@@ -62,10 +63,12 @@ This index links to explanations where they first appear. It will grow as chapte
 | Diagonal | [A segment joining non-adjacent polygon vertices](../chapters/foundations/03-figures-and-classification.md#diagonal) |
 | Direct proof | [A justified route from hypothesis to conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#direct-proof) |
 | Dilation, positive; enlargement; reduction | [Same-ray image placement from a centre with a positive factor](../chapters/similarity/01-similarity-and-enlargement.md#dilation) |
+| Discriminant | [The scalar b² − 4ac controlling the number of real quadratic roots](../chapters/coordinates/04-circle-equations.md#discriminant) |
 | Distance from a point to a line | [The length to its unique perpendicular foot](../chapters/congruence/05-why-constructions-work-and-loci.md#distance-to-line) |
 | Endpoint | [A point at the end of a segment, or the start of a ray](../chapters/foundations/01-points-lines-segments-rays.md#endpoint) |
 | Equilateral, isosceles and scalene triangles | [Side-length definitions, including equilateral triangles as isosceles](../chapters/foundations/03-figures-and-classification.md#triangle-types) |
 | Equiangular and equilateral polygons | [Equality of interior angles versus equality of side lengths](../chapters/angles/04-quadrilateral-and-polygon-angles.md#equiangular-equilateral) |
+| Equivalent equations; substitution; elimination | [Algebraic rearrangements and methods that preserve a common solution condition](../chapters/coordinates/03-slope-lines-and-intersections.md#linear-algebra-bridge) |
 | Exterior angle of a triangle; remote interior angles | [An ordinary side-extension angle and the interiors at the other vertices](../chapters/angles/03-triangle-angle-theorems.md#triangle-exterior-angle) |
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
 | Fixed point; identity transformation | [A point left in place; the rule leaving every point in place](../chapters/transformations/01-isometries.md#fixed-point) |
@@ -81,6 +84,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
 | Included angle; included side | [The angle between two sides; the side joining two angle vertices](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
 | Integers; signed positions | [Positive and negative ruler values, zero, and integer/fractional positions](../chapters/coordinates/01-the-cartesian-plane.md#signed-numbers) |
+| Intercepts | [Points where a graph meets the axes, with axis coordinates as intercept values](../chapters/coordinates/03-slope-lines-and-intersections.md#intercepts) |
 | Interior angle | [An angle measured on the inside of a polygon](../chapters/foundations/03-figures-and-classification.md#interior-angle) |
 | Interior and exterior angles at a transversal | [Sectors facing the other intersection, or facing away](../chapters/angles/02-parallel-lines-and-transversals.md#interior-exterior) |
 | Invariant | [A property unchanged under the stated transformations](../chapters/congruence/01-congruence-and-correspondence.md#invariant) |
@@ -92,6 +96,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Length | [Distance between segment endpoints, with a chosen unit](../chapters/foundations/05-length-and-perimeter.md#length) |
 | Length addition | [Accepted rule for adjacent non-overlapping intervals](../chapters/foundations/05-length-and-perimeter.md#length-addition) |
 | Line | [An intuitive description of a straight object continuing in both directions](../chapters/foundations/01-points-lines-segments-rays.md#line) |
+| Line equations; point-slope and general linear forms | [Whole-line coordinate conditions, including vertical and horizontal cases](../chapters/coordinates/03-slope-lines-and-intersections.md#line-equations) |
 | Line segment; segment | [Part of a line with two endpoints](../chapters/foundations/01-points-lines-segments-rays.md#segment) |
 | Line symmetry; mirror axis; rotational symmetry | [Reflections or rotations preserving the whole figure](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#line-rotational-symmetry) |
 | Linear pair; outer arms | [Adjacent angles whose outer arms are opposite rays](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#linear-pair) |
@@ -121,6 +126,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
 | Proportion; proportional lengths; linear scale factor | [One consistently directed common ratio for positive corresponding lengths](../chapters/similarity/01-similarity-and-enlargement.md#proportion-bridge) |
 | Quadrants | [The four open sign regions, excluding both axes](../chapters/coordinates/01-the-cartesian-plane.md#quadrants) |
+| Quadratic equation; root | [An equation with non-zero squared leading term; a value satisfying it](../chapters/coordinates/04-circle-equations.md#quadratic-bridge) |
 | Quadrilateral | [A four-sided polygon and its named families](../chapters/foundations/03-figures-and-classification.md#quadrilateral-families) |
 | Pyramid; right regular pyramid; pyramid slant height | [Polygon base, common apex, perpendicular height and face altitude](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#pyramid) |
 | Ray | [Part of a line starting at one endpoint and continuing in one direction](../chapters/foundations/01-points-lines-segments-rays.md#ray) |
@@ -131,8 +137,11 @@ This index links to explanations where they first appear. It will grow as chapte
 | Rhombus | [A parallelogram with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#rhombus) |
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
 | Rotational order | [Number of distinct rotational symmetries about a centre, including identity once](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#rotational-order) |
+| Secant; tangent; point of contact | [A line with two circle points or exactly one, and that unique contact](../chapters/coordinates/04-circle-equations.md#tangent-secant) |
 | Similar solids; spatial dilation | [Spatial rigid motions and positive centre-ray dilations](../chapters/similarity/04-length-area-and-volume-scale.md#spatial-dilation) |
 | Similarity transformation | [A whole-plane composition of rigid motions and positive dilations](../chapters/transformations/03-similarity-transformations.md#similarity-transformation) |
+| Simultaneous solution | [A point satisfying all the equations together](../chapters/coordinates/03-slope-lines-and-intersections.md#line-intersections) |
+| Slope; gradient | [Constant ratio of signed vertical to horizontal changes on a non-vertical line](../chapters/coordinates/03-slope-lines-and-intersections.md#slope) |
 | Square | [A rectangle with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#square) |
 | Similar figures; similarity | [Whole-figure matching by rigid motions and positive dilations](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
 | Square unit; unit square | [Area unit built from a unit-length square](../chapters/foundations/06-area-and-square-units.md#square-unit) |

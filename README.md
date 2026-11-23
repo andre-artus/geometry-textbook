@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–VI and the first two coordinate chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K02 are complete: thirty chapters with matching solutions and 126 SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–VI and the first four coordinate chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K04 are complete: thirty-two chapters with matching solutions and 138 SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -39,6 +39,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [X04: symmetry, patterns and tessellations](chapters/transformations/04-symmetry-patterns-and-tessellations.md): exact symmetry counts, a regular-polygon central-fan proof, finite/infinite patterns, regular tilings and constructive triangle/square–octagon examples.
 - [K01: the Cartesian plane](chapters/coordinates/01-the-cartesian-plane.md): signed-number and absolute-value bridge, unique ordered-pair locations, quadrants, axis distances, coordinate conditions and display calibration.
 - [K02: distance and midpoint](chapters/coordinates/02-distance-and-midpoint.md): Pythagorean distance proof, geometric midpoint derivation, missing endpoints, all real distance-equation candidates, unit checks and a parallelogram proof.
+- [K03: slope, straight lines and intersections](chapters/coordinates/03-slope-lines-and-intersections.md): constant-slope proof, line forms, parallel/perpendicular tests, simultaneous equations, exceptional cases and perpendicular feet.
+- [K04: circle equations](chapters/coordinates/04-circle-equations.md): distance loci, completing squares, a derived quadratic formula, line/circle intersections, tangent proofs/equations and circle/circle systems.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -64,4 +66,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Continue Part VII with K03–K04: slope, straight lines and intersections, followed by circle equations. These will derive algebraic tests from the earlier geometry, including vertical/horizontal exceptions and admissible equation solutions. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Complete Part VII with K05: coordinate proofs and transformation rules. This workshop will connect earlier synthetic arguments to carefully chosen coordinate frames and derived motion rules. Each instalment should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

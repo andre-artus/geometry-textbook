@@ -241,3 +241,22 @@ The proof order is **area lemma → dilation properties → AA → further crite
 | 1 : n | [Drawing/model length to actual corresponding length](../chapters/similarity/04-length-area-and-volume-scale.md#scale-drawings-models), using the same unit. Actual/model area and volume ratios are n² and n³ when similarity holds. |
 
 The four-vertex notation [A,B,C,A₁] in S04 names a tetrahedral solid. The three-vertex notation [XYZ] in S01–S03 denotes a triangle's area. The local explanation determines which is intended; neither notation asserts that a drawing is to scale.
+
+## Transformation rules and composition
+
+| Notation | Read it as | Meaning and conditions |
+| --- | --- | --- |
+| f(P) = P′ | “f of P equals P prime” | P′ is the image point assigned by transformation f. f is a rule, not a multiplier. |
+| A ↦ B | “A maps to B” | A prescribed point-image pair; unlike the ray notation $\overrightarrow{AB}$, it describes a mapping. |
+| I; I(P) = P | “identity; identity fixes P” | The transformation fixing every point. |
+| Sℓ; $S_\ell$; Sₘ; $S_m$ | “reflection in ell; reflection in m” | The line subscript identifies the mirror. SVG line labels use ℓ and mathematical italic 𝑚, with actual Unicode glyphs. |
+| R(O, 60° CCW) | “rotation about O by sixty degrees counterclockwise” | Centre, turn size and sense together specify the motion. CW means clockwise. |
+| g ∘ f | “g composed with f” | f acts first: (g ∘ f)(P) = g(f(P)). The symbol ∘ is composition, not multiplication. |
+| f⁻¹ | “inverse f” | The rule undoing bijection f. It is not 1/f or a negative distance. |
+| f² | “f composed with itself” | Two successive applications, not squaring a point or a length. |
+| P₁, P₂ | “P sub one, P sub two” | Intermediate and final images in the declared sequence. Their meanings are local to that sequence. |
+| f(S) = S | “the image of set S is S” | S is invariant as a set; its individual points need not be fixed. |
+| s; −s; s + 2d | Signed ruler positions | In the [parallel-mirror proof](../chapters/transformations/02-composing-transformations.md#parallel-reflections), zero is on the first mirror and positive direction is toward the second. d > 0 is their perpendicular separation. |
+| α; θ; 2θ − α | Turn bearings in degrees | In the [intersecting-mirror proof](../chapters/transformations/02-composing-transformations.md#intersecting-reflections), CCW is positive, CW negative; bearings differing by 360° name the same ray. Ordinary smaller angle sizes remain non-negative. |
+
+Equality of transformations means equality of their image rules **at every point**. [Three non-collinear agreements](../chapters/transformations/02-composing-transformations.md#three-point-determination) determine a rule only when the compared transformations are already known isometries. A fixed point condition f(P) = P is different from an invariant length, invariant area or invariant set.

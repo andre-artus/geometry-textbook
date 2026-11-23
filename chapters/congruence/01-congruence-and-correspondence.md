@@ -40,7 +40,7 @@ Thus a mirror line passes through the midpoint of the joining segment PP′. Ref
 
 For our elementary Euclidean geometry, we accept that translations, rotations and reflections preserve distances and angle measures. Each can be undone: reverse a translation, reverse a rotation, or reflect again in the same line. A finite sequence of these motions is permitted. The [area model in F06](../foundations/06-area-and-square-units.md#area-foundations) also preserves area under such movements.
 
-A later transformation chapter will give a more systematic treatment. These basic movement facts are explicit starting facts here, rather than conclusions drawn from moving one paper cut-out.
+A systematic treatment is now supplied in [X01](../transformations/01-isometries.md) and [X02](../transformations/02-composing-transformations.md), after the intervening geometry. These basic movement facts are explicit starting facts here, rather than conclusions drawn from moving one paper cut-out.
 
 <a id="placement-facts"></a>
 ### Elementary placement facts used in congruence proofs

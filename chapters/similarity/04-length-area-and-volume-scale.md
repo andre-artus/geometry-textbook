@@ -201,4 +201,4 @@ E4. Is equal volume enough to prove that two solids are similar?
 
 [Exit answers](../../solutions/similarity/04-length-area-and-volume-scale.md#exit-check).
 
-**Next planned batch:** X01–X02, reflection, rotation, translation and combinations of rigid motions. These chapters have not yet been written; see the [roadmap](../../CURRICULUM.md).
+[Next: isometries](../transformations/01-isometries.md).

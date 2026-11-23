@@ -30,7 +30,9 @@ This index links to explanations where they first appear. It will grow as chapte
 | Claim | [A statement that may be true or false](reasoning-and-proof.md#claim) |
 | Co-interior; same-side interior angles | [Interior sectors on the same side of a transversal](../chapters/angles/02-parallel-lines-and-transversals.md#co-interior) |
 | Circumcentre; circumcircle; inscribed triangle | [The unique equal-distance centre and the circle through three triangle vertices](../chapters/congruence/05-why-constructions-work-and-loci.md#circumcentre) |
+| Commuting transformations | [Rules whose compositions agree in either order at every point](../chapters/transformations/02-composing-transformations.md#commuting) |
 | Complementary; supplementary angles | [Measures summing to 90° or 180°, irrespective of position](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#complementary-supplementary) |
+| Composition of transformations | [Applying one point rule after another](../chapters/transformations/02-composing-transformations.md#composition) |
 | Concurrent lines | [Three or more lines passing through one point](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#concurrent-lines) |
 | Conjecture | [A proposed claim not yet established](../chapters/foundations/04-mathematical-statements-and-reasoning.md#conjecture) |
 | Congruent figures | [An exact match under elementary rigid motions or their finite combinations](../chapters/congruence/01-congruence-and-correspondence.md#congruence) |
@@ -61,7 +63,10 @@ This index links to explanations where they first appear. It will grow as chapte
 | Equiangular and equilateral polygons | [Equality of interior angles versus equality of side lengths](../chapters/angles/04-quadrilateral-and-polygon-angles.md#equiangular-equilateral) |
 | Exterior angle of a triangle; remote interior angles | [An ordinary side-extension angle and the interiors at the other vertices](../chapters/angles/03-triangle-angle-theorems.md#triangle-exterior-angle) |
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
+| Fixed point; identity transformation | [A point left in place; the rule leaving every point in place](../chapters/transformations/01-isometries.md#fixed-point) |
 | Geometric mean | [For positive u and v, the number √(uv)](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#geometric-mean) |
+| Glide reflection | [Reflection followed by a non-zero translation parallel to its mirror](../chapters/transformations/02-composing-transformations.md#glide-reflection) |
+| Handedness of a labelled triangle | [Clockwise or counterclockwise vertex traversal](../chapters/transformations/01-isometries.md#handedness) |
 | Horizontal; vertical | [Orientations relative to a chosen reference](../chapters/foundations/02-angles-and-directions.md#horizontal-vertical) |
 | Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
 | Height of a solid; perpendicular to a plane | [Perpendicular base-plane separation and spatial starting facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) |
@@ -72,6 +77,10 @@ This index links to explanations where they first appear. It will grow as chapte
 | Interior angle | [An angle measured on the inside of a polygon](../chapters/foundations/03-figures-and-classification.md#interior-angle) |
 | Interior and exterior angles at a transversal | [Sectors facing the other intersection, or facing away](../chapters/angles/02-parallel-lines-and-transversals.md#interior-exterior) |
 | Invariant | [A property unchanged under the stated transformations](../chapters/congruence/01-congruence-and-correspondence.md#invariant) |
+| Invariant set; fixed pointwise | [Mapping a whole set onto itself versus keeping each point in place](../chapters/transformations/02-composing-transformations.md#invariant-set) |
+| Inverse transformation | [The rule undoing a bijection](../chapters/transformations/02-composing-transformations.md#inverse) |
+| Involution | [An invertible rule equal to its own inverse](../chapters/transformations/02-composing-transformations.md#involution) |
+| Isometry | [A bijective plane transformation preserving every point-to-point distance](../chapters/transformations/01-isometries.md#isometry) |
 | Kite | [Two pairs of equal adjacent sides, with rhombi included](../chapters/foundations/03-figures-and-classification.md#kite) |
 | Length | [Distance between segment endpoints, with a chosen unit](../chapters/foundations/05-length-and-perimeter.md#length) |
 | Length addition | [Accepted rule for adjacent non-overlapping intervals](../chapters/foundations/05-length-and-perimeter.md#length-addition) |
@@ -122,6 +131,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Square of a number; principal square root | [Self-product and its non-negative inverse](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
+| Transformation; image; preimage | [A point rule, its output point and an input giving that output](../chapters/transformations/01-isometries.md#transformation-image) |
 | Transversal | [A line meeting two other lines at distinct points](../chapters/angles/02-parallel-lines-and-transversals.md#transversal) |
 | Trapezium; trapezoid | [At least one pair of parallel opposite sides in this book](../chapters/foundations/03-figures-and-classification.md#trapezium) |
 | Triangle inequality, strict | [Each positive side is shorter than the sum of the other two](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) |

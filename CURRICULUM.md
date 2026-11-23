@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05 and S01–S04 are complete: Parts I–V, twenty-four chapters with exercises, solutions and ninety-four SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X02 are complete: Parts I–V and the first two chapters of Part VI, twenty-six chapters with exercises, solutions and 105 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -83,8 +83,8 @@ Folder: `transformations`.
 
 | ID | Topic and intended outcome | Main prerequisites |
 | --- | --- | --- |
-| X01 | Isometries — precise geometric descriptions of translations, reflections and rotations; distance and angle invariants. | C01, C05, F02 |
-| X02 | Composing transformations — order, inverse transformations, fixed points and further invariants. | X01 |
+| X01 | **[Isometries](chapters/transformations/01-isometries.md)** — precise point rules and constructions for translations, reflections and rotations; fixed points, candidate-motion checks and line/midpoint/parallel invariants. | C01, C05, F02; M02 for a displacement check |
+| X02 | **[Composing transformations](chapters/transformations/02-composing-transformations.md)** — order, inverses, reflection-pair proofs, invariant sets, glide reflections and three-point determination. | X01, C05; signed-position/turn bridge included |
 | X03 | Similarity transformations — dilations and combinations with isometries; correspondence and scale. | X02, S01, S04 |
 | X04 | Symmetry, patterns and tessellations — line/rotational symmetry and geometric pattern arguments. | X02, A04, F03 |
 
@@ -157,7 +157,7 @@ Write each short refresher before, or within, the first chapter that needs it. R
 | Squares, roots and exact values | [M02, Section 1](chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) | Square roots, irrational lengths and justified approximations. |
 | Units and dimensions | [M04, Sections 6–8](chapters/measurement/04-solids-nets-and-prisms.md#volume-units) | Cubic conversions, dimensional checks and volume/capacity units; square conversions already supplied in F06. |
 | Powers and formulas | [S04, Section 1](chapters/similarity/04-length-area-and-volume-scale.md#powers-and-roots) | Powers, positive cube roots, inverse area/volume factors and formula substitution supplied. |
-| Signed numbers | K01 | Negative coordinates and signed differences. |
+| Signed numbers | [X02, Section 3](chapters/transformations/02-composing-transformations.md#signed-displacements-turns), extended in K01 | Signed ruler positions, displacement differences and turn sense supplied; K01 will extend them to negative plane coordinates. |
 | Lines and quadratics | K03, K04 | Simultaneous linear equations, quadratics and admissible solutions. |
 | Calculators and rounding | T01 | Degree mode, inverse functions, guard digits and final rounding. |
 | Radical and trig algebra | T03, T04 | Exact values, identities, rearrangement and domain restrictions. |

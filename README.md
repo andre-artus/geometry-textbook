@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–V complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05 and S01–S04 are complete: twenty-four chapters with matching solutions and ninety-four SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–V and the first two transformation chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X02 are complete: twenty-six chapters with matching solutions and 105 SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -33,6 +33,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [S02: similarity criteria and parallel division](chapters/similarity/02-similarity-criteria-and-parallel-division.md): SAS/SSS and right-triangle tests, division theorem/converse, parallel intervals, exact segment division and indirect/crossed applications.
 - [S03: midpoints, medians and right triangles](chapters/similarity/03-midpoints-medians-and-right-triangles.md): midpoint theorem, centroid concurrency and six equal areas, right-altitude products, a second Pythagoras proof and the hypotenuse-median converse.
 - [S04: length, area and volume scale](chapters/similarity/04-length-area-and-volume-scale.md): measure factors, spatial similarity, pyramid/cone/ball volume proofs, inverse factors and scale drawings/models.
+- [X01: isometries](chapters/transformations/01-isometries.md): precise translation/reflection/rotation rules, image constructions, fixed points, candidate motion checks and geometric invariants.
+- [X02: composing transformations](chapters/transformations/02-composing-transformations.md): order and inverses, parallel/intersecting-mirror proofs, invariant sets, glide reflections and three-point determination.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -58,4 +60,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Begin Part VI with X01–X02: precise translations, reflections and rotations, followed by composition, order, inverses and fixed points. These develop the rigid motions already used in congruence and similarity. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Complete Part VI with X03–X04: similarity transformations, symmetry, patterns and tessellations. These will combine the proved dilation and isometry properties, then distinguish exact symmetry from visual repetition. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

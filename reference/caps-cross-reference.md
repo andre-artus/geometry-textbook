@@ -184,8 +184,21 @@ Scale source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/
 
 The Grade 10 dimension-change wording includes changes that need not preserve similarity. S04 distinguishes changing one dimension from scaling every dimension together. This cross-reference does not claim that the book's spatial-dilation proof, centroid concurrency, six-area partition, geometric-mean identities, hypotenuse-median converse, cube-root bridge or Cavalieri volume proofs each have a verified first-introduction grade. Those remain unassigned/enrichment until individually checked.
 
+<a id="transformations-treatment"></a>
+## Elementary motions and their compositions
+
+Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), §3.4, printed p. 29. The grade columns distinguish the following specified treatments.
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Describe and perform translations, reflections and rotations of figures on squared paper | 7, specified setting rather than a verified earliest informal introduction | [X01](../chapters/transformations/01-isometries.md) |
+| Transform points/triangles using coordinates, including axis reflections, translations and rotations about the origin | 8 | Planned K05, after coordinates |
+| Extend coordinate work to reflection in y = x and identify motions from image coordinates | 9 | Planned K05 |
+
+X01 deliberately gives geometric point rules before coordinate formulas. X02's inverse-order proof, parallel/intersecting-mirror composition theorems, invariant-set distinction, glide reflections and three-point determination theorem are not assigned verified first-introduction grades. Do not infer a school grade for those proofs from the earlier placement of elementary motion activities. Earlier informal motion recognition and the book's signed-position/turn bridge remain unassigned here.
+
 ## Coverage still to verify
 
-As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition and elementary spatial measurement, and to symmetry and transformations. The angle and measurement entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.
+As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, elementary spatial measurement and informal motions, and to the particular symmetry treatments. The angle, measurement and transformation entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.
 
 Each chapter should use a short linked note, with the source detail kept here. Example format: **CAPS reference: explicit definitions — Grade 7**. The reference is optional reading, while the definitions and prerequisites remain part of the textbook itself.

@@ -6,6 +6,8 @@ This index links to explanations where they first appear. It will grow as chapte
 
 | Term | Explanation |
 | --- | --- |
+| Abscissa; ordinate; coordinates; ordered pair | [First horizontal and second vertical signed positions in the chosen frame](../chapters/coordinates/01-the-cartesian-plane.md#ordered-pair) |
+| Absolute value | [The non-negative distance of a signed number from zero](../chapters/coordinates/01-the-cartesian-plane.md#absolute-value) |
 | Acute, right, obtuse, straight, reflex and zero angles; full turn | [Definitions by turn size](../chapters/foundations/02-angles-and-directions.md#angle-types) |
 | Adjacent angles | [A common vertex and arm, with non-overlapping interiors](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#adjacent-angles) |
 | Alternate interior and exterior angles | [Interior or exterior sectors on opposite sides of a transversal](../chapters/angles/02-parallel-lines-and-transversals.md#alternate) |
@@ -24,6 +26,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Bisect a segment; perpendicular bisector | [Divide at the midpoint; the perpendicular line through it](../chapters/congruence/01-congruence-and-correspondence.md#perpendicular-bisector) |
 | Bounded figure; periodic pattern | [A figure inside a finite circle; an infinite pattern with non-zero translation symmetry](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#periodic-pattern) |
 | Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
+| Cartesian axes; origin | [Two calibrated perpendicular lines and their zero intersection](../chapters/coordinates/01-the-cartesian-plane.md#cartesian-plane) |
 | Centroid | [The common point of a triangle's three medians, with proved 2 : 1 division](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#centroid) |
 | Circle | [Points at a fixed positive distance from a centre](../chapters/foundations/03-figures-and-classification.md#circle) |
 | Central angle; sector | [An angle at the circle centre; the region bounded by two radii and the chosen arc](../chapters/measurement/03-measuring-circles.md#central-angle-sector) |
@@ -40,6 +43,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Congruence criterion | [Sufficient matching data for existing non-degenerate triangles](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
 | Construction; compass; straightedge | [Finite line/circle procedures and the exact tool model](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-tools) |
 | Cone, right circular; cone slant height | [Disk base, apex above its centre and apex-to-rim length](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cone) |
+| Coordinate differences; delta x and delta y | [Signed changes between the corresponding entries of two points](../chapters/coordinates/02-distance-and-midpoint.md#coordinate-differences) |
 | Cross-section | [The region where a cutting plane meets a solid](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cross-section) |
 | Cube root, positive | [The positive number whose cube is the given positive number](../chapters/similarity/04-length-area-and-volume-scale.md#cube-root) |
 | Cube; cuboid | [Equal-edge cuboid; rectangular right prism](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
@@ -67,6 +71,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Fixed point; identity transformation | [A point left in place; the rule leaving every point in place](../chapters/transformations/01-isometries.md#fixed-point) |
 | Geometric mean | [For positive u and v, the number √(uv)](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#geometric-mean) |
 | Glide reflection | [Reflection followed by a non-zero translation parallel to its mirror](../chapters/transformations/02-composing-transformations.md#glide-reflection) |
+| Graph of a coordinate condition | [The complete set of points satisfying the condition](../chapters/coordinates/01-the-cartesian-plane.md#coordinate-graph) |
 | Handedness of a labelled triangle | [Clockwise or counterclockwise vertex traversal](../chapters/transformations/01-isometries.md#handedness) |
 | Horizontal; vertical | [Orientations relative to a chosen reference](../chapters/foundations/02-angles-and-directions.md#horizontal-vertical) |
 | Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
@@ -75,6 +80,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | If and only if | [Both directions of an implication](../chapters/foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if) |
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
 | Included angle; included side | [The angle between two sides; the side joining two angle vertices](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
+| Integers; signed positions | [Positive and negative ruler values, zero, and integer/fractional positions](../chapters/coordinates/01-the-cartesian-plane.md#signed-numbers) |
 | Interior angle | [An angle measured on the inside of a polygon](../chapters/foundations/03-figures-and-classification.md#interior-angle) |
 | Interior and exterior angles at a transversal | [Sectors facing the other intersection, or facing away](../chapters/angles/02-parallel-lines-and-transversals.md#interior-exterior) |
 | Invariant | [A property unchanged under the stated transformations](../chapters/congruence/01-congruence-and-correspondence.md#invariant) |
@@ -114,6 +120,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Prism; right prism; oblique prism; lateral surface | [Congruent parallel polygon bases and their joining faces](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
 | Proportion; proportional lengths; linear scale factor | [One consistently directed common ratio for positive corresponding lengths](../chapters/similarity/01-similarity-and-enlargement.md#proportion-bridge) |
+| Quadrants | [The four open sign regions, excluding both axes](../chapters/coordinates/01-the-cartesian-plane.md#quadrants) |
 | Quadrilateral | [A four-sided polygon and its named families](../chapters/foundations/03-figures-and-classification.md#quadrilateral-families) |
 | Pyramid; right regular pyramid; pyramid slant height | [Polygon base, common apex, perpendicular height and face altitude](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#pyramid) |
 | Ray | [Part of a line starting at one endpoint and continuing in one direction](../chapters/foundations/01-points-lines-segments-rays.md#ray) |

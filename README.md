@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–VI complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X04 are complete: twenty-eight chapters with matching solutions and 116 SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–VI and the first two coordinate chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K02 are complete: thirty chapters with matching solutions and 126 SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -37,6 +37,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [X02: composing transformations](chapters/transformations/02-composing-transformations.md): order and inverses, parallel/intersecting-mirror proofs, invariant sets, glide reflections and three-point determination.
 - [X03: similarity transformations](chapters/transformations/03-similarity-transformations.md): factor products/inverses, scale and isometry separation, reciprocal-centre translations, centre changes and verified correspondence.
 - [X04: symmetry, patterns and tessellations](chapters/transformations/04-symmetry-patterns-and-tessellations.md): exact symmetry counts, a regular-polygon central-fan proof, finite/infinite patterns, regular tilings and constructive triangle/square–octagon examples.
+- [K01: the Cartesian plane](chapters/coordinates/01-the-cartesian-plane.md): signed-number and absolute-value bridge, unique ordered-pair locations, quadrants, axis distances, coordinate conditions and display calibration.
+- [K02: distance and midpoint](chapters/coordinates/02-distance-and-midpoint.md): Pythagorean distance proof, geometric midpoint derivation, missing endpoints, all real distance-equation candidates, unit checks and a parallelogram proof.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -62,4 +64,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Begin Part VII with K01–K02: the Cartesian plane, signed coordinates, distance and midpoint. These will connect the earlier synthetic geometry to algebraic descriptions, with the needed number/equation refreshers. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Continue Part VII with K03–K04: slope, straight lines and intersections, followed by circle equations. These will derive algebraic tests from the earlier geometry, including vertical/horizontal exceptions and admissible equation solutions. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

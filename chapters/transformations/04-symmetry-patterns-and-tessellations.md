@@ -193,4 +193,4 @@ E4. Is one vertex angle sum of 360° sufficient to verify an arbitrary proposed 
 
 [Exit answers](../../solutions/transformations/04-symmetry-patterns-and-tessellations.md#exit-check).
 
-**Next planned batch:** K01–K02, the Cartesian plane, distance and midpoint. These chapters have not yet been written; see the [roadmap](../../CURRICULUM.md).
+[Next: the Cartesian plane](../coordinates/01-the-cartesian-plane.md).

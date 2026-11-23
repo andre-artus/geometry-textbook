@@ -273,3 +273,20 @@ Equality of transformations means equality of their image rules **at every point
 | L; x in corner cutting | Original square-grid side L and positive cut leg x, chosen with L = (2 + √2)x. Each new square/octagon edge has length √2x. |
 
 In [X04](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#symmetry), f(S) = S includes any markings explicitly belonging to the figure. Reference letters on a diagram do not constrain its symmetry unless declared permanent labels. A finite cropped image and its stated infinite continuation are different objects; the continuation rule supplies the pattern beyond the crop.
+
+## Coordinates, signed changes, distance and midpoint
+
+| Notation | Read it as | Meaning and conditions |
+| --- | --- | --- |
+| P(x, y); P(x; y) | “P with coordinates x, y” | First horizontal, then vertical signed position. The book uses a comma separator and decimal points; the semicolon is a common alternative. Coordinates are numerical values in a declared common length unit. |
+| O(0, 0) | “origin O at zero, zero” | O is the point name; 0 is a number. The origin lies on both axes and in no quadrant. |
+| x₁, y₁; x₂, y₂ | “x sub one, y sub one; x sub two, y sub two” | Coordinate entries of the first and second points, not products or powers. |
+| Δx = x₂ − x₁; Δy = y₂ − y₁ | “delta x; delta y” | Signed changes from the first point to the second. Reverse endpoint order negates both. Δ is a capital Greek delta. |
+| $\lvert s\rvert$ | “absolute value of s” | The non-negative distance of signed position s from zero. See [the definition](../chapters/coordinates/01-the-cartesian-plane.md#absolute-value). |
+| (−3)²; −3² | “the square of negative three; negative the square of three” | Parentheses give 9 in the first case; the second gives −9 under the ordinary order of operations. |
+| AB² = (Δx)² + (Δy)² | “squared distance equals the sum of squared changes” | Follows from Pythagoras with perpendicular axes and calibrated common units. AB is the non-negative square root, including zero for coincident points. |
+| M((x₁ + x₂)/2, (y₁ + y₂)/2) | “midpoint M at the coordinate averages” | Each complete coordinate sum is divided by 2. The geometric theorem assumes distinct endpoints; coincident entries return their common point. |
+| B(2m − x₁, 2n − y₁) | “the recovered other endpoint” | For A(x₁, y₁) and supplied midpoint M(m, n), obtained by rearranging the two averages. |
+| y² = 9; √9 | “y squared equals nine; square root of nine” | The equation has y = 3 and y = −3; the principal root √9 is 3. A negative coordinate does not imply a negative distance. |
+
+Absolute-value bars differ from the parallel symbol ∥. SVG axes use mathematical italic 𝑥 and 𝑦; labels x₁ and x₂ in equations index coordinates. A grid may use unequal display spacings while its labelled coordinates still measure the same physical length unit. Restore physical differences before applying the [distance formula](../chapters/coordinates/02-distance-and-midpoint.md#distance-formula).

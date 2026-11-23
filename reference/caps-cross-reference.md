@@ -208,6 +208,20 @@ Source: [DBE, CAPS Mathematics Grades 4–6](https://www.education.gov.za/Portal
 
 The book connects those earlier visual activities to exact symmetry definitions and proofs suitable for an older reader. No verified first-introduction grade is assigned here to rotational-order counts, the regular-polygon central-fan proof, the three regular-tessellation classification, boundedness arguments, the every-triangle construction or the square–octagon construction. These proof treatments extend beyond the cited practical activity. X03's similarity-composition and centre-change results also remain unassigned; existing [similarity notes](#similarity-treatment) date different treatments separately.
 
+<a id="coordinates-distance-midpoint"></a>
+## Coordinates, distance and midpoint
+
+Plotting source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), Grade 8 clarification of §3.4, printed p. 115. It explicitly adds coordinate-plane transformations to Grade 7's squared-paper activities, with point plotting, reading ordered pairs and distinguishing the quadrants. This is a scoped introduction to that treatment; earlier labelled grids and algebraic graph work are not given an earliest date here.
+
+Formula source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 10 Term 3, Analytical Geometry, printed p. 26. It specifies deriving and applying the distance and midpoint formulas for two coordinate points.
+
+| Specific treatment | CAPS placement verified here | Book chapter |
+| --- | --- | --- |
+| Plot/read ordered pairs and quadrants within coordinate transformations | 8 | [K01](../chapters/coordinates/01-the-cartesian-plane.md#ordered-pair) |
+| Derive and use point-to-point distance and midpoint formulas | 10 | [K02](../chapters/coordinates/02-distance-and-midpoint.md) |
+
+The book's signed-number/absolute-value bridge, coordinate uniqueness argument, separate degeneracy cases, parallel-cut midpoint derivation, missing-endpoint rearrangement and all-solutions distance examples are presentation choices, not separately verified first-introduction entries. General line and circle equations remain planned for K03–K04. No earlier grade is inferred merely because a later curriculum revises familiar graphs.
+
 ## Coverage still to verify
 
 As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, elementary spatial measurement and informal motions, and to the particular symmetry treatments. The angle, measurement and transformation entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Definitions](definitions.md)
 
-Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04 and C01–C03.
+Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04, C01–C05 and M01–M03.
 
 <a id="point-labels"></a>
 ## Point labels
@@ -147,3 +147,40 @@ After the triangle congruence is justified, matching parts give $AB=PQ$ for leng
 These criteria concern existing non-degenerate triangles. **AAA and general SSA are insufficient**; [C02's counterexamples](../chapters/congruence/02-triangle-congruence-criteria.md#insufficient-data) explain why. AAS and SSA encode different data, despite using the same letters.
 
 **E-R1** identifies C01's [accepted movement facts](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion-foundation); its [placement facts](../chapters/congruence/01-congruence-and-correspondence.md#placement-facts) are also explicitly accepted. **L-C02-01** names a supporting lemma proved from SAS before SSS, not another accepted axiom. In C03, “diagonals bisect one another” means both midpoint equalities, AO = CO and BO = DO; it does not mean the complete diagonals have equal lengths.
+
+<a id="construction-locus-symbols"></a>
+## Construction and locus notation
+
+In SVG diagrams line labels use a mathematical typeface: looped **ℓ** and mathematical italic **𝑘, 𝑡, 𝑝, 𝑞**. They name the same objects as $\ell,k,t,p,q$ in the mathematical text. Their spoken names remain “ell”, “k”, “t”, “p” and “q”. Explanatory sentences and numerical measurements use ordinary lettering.
+
+| Notation | Read it as | Meaning |
+| --- | --- | --- |
+| PA = r | “the distance from P to A equals r” | A fixed-distance equality; for r > 0 its [locus](../chapters/congruence/05-why-constructions-work-and-loci.md#locus) is a circle boundary. |
+| PA < r | “PA is less than r” | Strictly inside the positive-radius circle; boundary excluded. |
+| PA ≤ r | “PA is less than or equal to r” | Inside or on the boundary; the complete disk. |
+
+C04's **E-CX1**, **E-CX2** and **E-CX3** identify [accepted existence facts](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-foundations) for circle intersections, circles cutting lines and forward angle rays. They have a different role from the proved congruence criteria. In that chapter r/s are positive radii, d is a positive centre separation and α/β are positive base-angle readings. The radius difference means the larger minus the smaller; it is not a signed distance.
+
+The [strict triangle inequalities](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) require **each** side to be shorter than the sum of the other two. Equality is the flat boundary case. A perpendicular-distance statement about a line uses the [foot](../chapters/congruence/04-straightedge-and-compass-constructions.md#perpendicular-foot), not an arbitrary endpoint or sloping segment.
+
+<a id="plane-measurement-symbols"></a>
+## Plane measurement, roots and circle formulas
+
+| Notation | Read it as | Meaning and conditions |
+| --- | --- | --- |
+| b, h | “base; height” | A chosen base length and its corresponding [perpendicular height](../chapters/measurement/01-area-by-rearrangement.md#base-height). |
+| A_triangle; $A_{\triangle}$ | “area of the triangle” | A subscript identifies the region; it does not multiply the area. |
+| $\sqrt{u}$; √u | “the square root of u” | The [principal non-negative root](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots), for u ≥ 0. |
+| a² + b² = c² | “a squared plus b squared equals c squared” | [Pythagoras](../chapters/measurement/02-pythagoras-and-its-converse.md#pythagorean-theorem), with a/b the perpendicular legs and c the hypotenuse. The converse requires its own proof. |
+| π | “pi”, pronounced “pie” | The accepted universal circumference-to-diameter ratio, approximately 3.14159265. |
+| r, d, C | “radius; diameter; circumference” | Length quantities in M03, with d = 2r and C = 2πr. Here C is not a vertex label. |
+| θ | “theta” | The **numerical degree reading** of the intended central angle in M03. The angle measure is θ°. |
+| θ/360 | “theta divided by three hundred sixty” | A dimensionless fraction of a full turn when θ is that degree reading. |
+| L | “arc length” | The length of the specified arc, distinct from the complete sector perimeter. |
+| R > r > 0 | “R greater than r greater than zero” | Outer and inner radii in an annulus; both positive and unequal. |
+
+In [M02](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots), **√52 = 2√13 ≈ 7.21** separates an exact expression from a rounded decimal. Both signs solve x² = 52 as an algebraic equation, but a positive length uses its positive root. The root does not distribute over a sum.
+
+In [M03](../chapters/measurement/03-measuring-circles.md#central-angle-sector), **L = (θ/360)2πr** is a length, while **A = (θ/360)πr²** is an area. For 0 < θ < 360 the sector perimeter is L + 2r; at a full turn the radii are internal, so the disk boundary is C alone. This chapter's θ/360 formulas use degrees; no radian convention is implicit.
+
+**E-MC1–E-MC3** identify the accepted [universal circle ratio](../chapters/measurement/03-measuring-circles.md#pi-circumference), [polygon limiting facts](../chapters/measurement/03-measuring-circles.md#disk-area), and [arc-length/angle-continuity facts](../chapters/measurement/03-measuring-circles.md#central-angle-sector). The limit discussion motivates and derives the formulas under those stated facts; a finite approximation is not an exact disk.

@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04 and C01–C03 are complete: Parts I and II and the first three chapters of Part III, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05 and M01–M03 are complete: Parts I–III and the plane-measurement chapters of Part IV, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -45,8 +45,8 @@ Folder: `congruence`.
 | C01 | **[Congruence and correspondence](chapters/congruence/01-congruence-and-correspondence.md)** — matching vertices, rigid motions described geometrically, and invariants of congruent figures. | F03, F04, A03 |
 | C02 | **[Triangle congruence criteria](chapters/congruence/02-triangle-congruence-criteria.md)** — state SAS as an accepted foundation; establish/use SSS, ASA/AAS and RHS with their conditions; explain the failure of AAA and general SSA as congruence tests. | C01 |
 | C03 | **[Triangle and quadrilateral proofs](chapters/congruence/03-triangle-and-quadrilateral-proofs.md)** — isosceles results and converses, parallelogram properties and tests, and special quadrilaterals. | C02, A04 |
-| C04 | Straightedge-and-compass constructions — circles, perpendicular and angle bisectors, perpendiculars, specified angles, triangles and quadrilaterals; state what each procedure achieves. | C03, F03, F05 |
-| C05 | Why constructions work; loci — justify procedures using congruence and equal-distance arguments; distinguish existence from uniqueness. | C04, C02, F04 |
+| C04 | **[Straightedge-and-compass constructions](chapters/congruence/04-straightedge-and-compass-constructions.md)** — circles, perpendicular and angle bisectors, perpendiculars, specified angles, triangles and rectangles; state the tool model and accepted existence facts. | C03, F03, F05 |
+| C05 | **[Why constructions work; loci](chapters/congruence/05-why-constructions-work-and-loci.md)** — prove procedures using congruence and equal-distance arguments; distinguish existence from uniqueness; complete loci and circumcentre. | C04, C02, C03, F04 |
 
 Reasoning focus: proof planning, auxiliary lines, paragraph and statement–reason arguments, theorem/converse distinctions and avoiding circular proofs. Circle terminology appears in F03; circle theorems are developed later.
 
@@ -56,9 +56,9 @@ Folder: `measurement`.
 
 | ID | Topic and intended outcome | Main prerequisites |
 | --- | --- | --- |
-| M01 | Area by rearrangement — triangle, parallelogram and trapezium formulas, perpendicular height, composite areas and formula justification. | F06, A03, C03 |
-| M02 | Pythagoras and its converse — a dissection proof, tests for right triangles, exact roots and length/area applications. | M01, A03; squares-and-roots bridge |
-| M03 | Measuring circles — circumference, π, disk area, arcs and sectors; explain the limiting idea without calling it a formal limit proof. | F03, M01; fraction/ratio bridge |
+| M01 | **[Area by rearrangement](chapters/measurement/01-area-by-rearrangement.md)** — triangle, parallelogram and trapezium formulas, perpendicular height, composite areas and formula justification. | F06, A03, C03, C05 |
+| M02 | **[Pythagoras and its converse](chapters/measurement/02-pythagoras-and-its-converse.md)** — a dissection proof, tests for right triangles, exact roots, shortest distance and length/area applications. | M01, A03, C04; squares-and-roots refresher included |
+| M03 | **[Measuring circles](chapters/measurement/03-measuring-circles.md)** — circumference, π, disk area, arcs and sectors; explicit limiting assumptions and composite boundaries. | F03, M01, M02; fraction/ratio refresher included |
 | M04 | Solids, nets and prisms — faces, edges, vertices, curved surfaces, views, Platonic solids, surface area, cubic units, volume and capacity. | F03, F05, M01; unit bridge |
 | M05 | Cylinders, pyramids, cones and spheres — surface area, volume and composite solids; derive accessible formulas and identify formulas accepted without proof. | M03, M04 |
 
@@ -153,8 +153,8 @@ Write each short refresher before, or within, the first chapter that needs it. R
 | Bridge | First needed | Required content |
 | --- | --- | --- |
 | Equations | [A01, Section 2](chapters/angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher) | Variables, equality, substitution and simple linear equations. |
-| Fractions and ratios | M03, extended in S01 | Fractions of a quantity, equivalent ratios, scale and solving proportions. |
-| Squares, roots and exact values | M02 | Square roots, irrational lengths and justified approximations. |
+| Fractions and ratios | [M03, Section 1](chapters/measurement/03-measuring-circles.md#fractions-ratios), extended in S01 | Fractions of a quantity and equivalent ratios supplied; scale/proportion extended later. |
+| Squares, roots and exact values | [M02, Section 1](chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) | Square roots, irrational lengths and justified approximations. |
 | Units and dimensions | M04 | Square/cubic conversions, dimensions and volume/capacity units. |
 | Powers and formulas | S04 | Powers, proportionality and rearranging formulas. |
 | Signed numbers | K01 | Negative coordinates and signed differences. |

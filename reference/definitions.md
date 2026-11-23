@@ -16,17 +16,23 @@ This index links to explanations where they first appear. It will grow as chapte
 | Arc; centre; chord; diameter; radius | [Parts of a circle](../chapters/foundations/03-figures-and-classification.md#circle-parts) |
 | Area | [Covered region measured relative to an area unit](../chapters/foundations/06-area-and-square-units.md#area) |
 | Area additivity | [Accepted rule for pieces whose interiors do not overlap](../chapters/foundations/06-area-and-square-units.md#area-foundations) |
+| Altitude; base; height of a triangle | [Chosen side, its perpendicular altitude and the altitude's length](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
+| Annulus; concentric circles | [A ring between circles with the same centre](../chapters/measurement/03-measuring-circles.md#curved-composites) |
+| Apothem | [Perpendicular centre-to-side distance in the regular polygons considered](../chapters/measurement/03-measuring-circles.md#disk-area) |
 | Auxiliary line | [An extra line whose construction and properties support a proof](../chapters/angles/03-triangle-angle-theorems.md#auxiliary-line) |
 | Axiom; postulate | [An accepted starting statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#axiom) |
 | Bisect a segment; perpendicular bisector | [Divide at the midpoint; the perpendicular line through it](../chapters/congruence/01-congruence-and-correspondence.md#perpendicular-bisector) |
 | Circle | [Points at a fixed positive distance from a centre](../chapters/foundations/03-figures-and-classification.md#circle) |
+| Central angle; sector | [An angle at the circle centre; the region bounded by two radii and the chosen arc](../chapters/measurement/03-measuring-circles.md#central-angle-sector) |
 | Circumference; disk | [Boundary length and the region including the interior](../chapters/foundations/03-figures-and-classification.md#circle-parts) |
 | Claim | [A statement that may be true or false](reasoning-and-proof.md#claim) |
 | Co-interior; same-side interior angles | [Interior sectors on the same side of a transversal](../chapters/angles/02-parallel-lines-and-transversals.md#co-interior) |
+| Circumcentre; circumcircle; inscribed triangle | [The unique equal-distance centre and the circle through three triangle vertices](../chapters/congruence/05-why-constructions-work-and-loci.md#circumcentre) |
 | Complementary; supplementary angles | [Measures summing to 90° or 180°, irrespective of position](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#complementary-supplementary) |
 | Conjecture | [A proposed claim not yet established](../chapters/foundations/04-mathematical-statements-and-reasoning.md#conjecture) |
 | Congruent figures | [An exact match under elementary rigid motions or their finite combinations](../chapters/congruence/01-congruence-and-correspondence.md#congruence) |
 | Congruence criterion | [Sufficient matching data for existing non-degenerate triangles](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
+| Construction; compass; straightedge | [Finite line/circle procedures and the exact tool model](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-tools) |
 | Composite figure | [A figure made by combining simpler figures or removing parts](../chapters/foundations/05-length-and-perimeter.md#composite-boundary) |
 | Converse | [Reversing hypothesis and conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#converse) |
 | Convex; concave | [Whether every joining segment stays in the figure](../chapters/foundations/03-figures-and-classification.md#convex-concave) |
@@ -39,12 +45,14 @@ This index links to explanations where they first appear. It will grow as chapte
 | Degree | [One three-hundred-and-sixtieth of a full turn](../chapters/foundations/02-angles-and-directions.md#degree) |
 | Diagonal | [A segment joining non-adjacent polygon vertices](../chapters/foundations/03-figures-and-classification.md#diagonal) |
 | Direct proof | [A justified route from hypothesis to conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#direct-proof) |
+| Distance from a point to a line | [The length to its unique perpendicular foot](../chapters/congruence/05-why-constructions-work-and-loci.md#distance-to-line) |
 | Endpoint | [A point at the end of a segment, or the start of a ray](../chapters/foundations/01-points-lines-segments-rays.md#endpoint) |
 | Equilateral, isosceles and scalene triangles | [Side-length definitions, including equilateral triangles as isosceles](../chapters/foundations/03-figures-and-classification.md#triangle-types) |
 | Equiangular and equilateral polygons | [Equality of interior angles versus equality of side lengths](../chapters/angles/04-quadrilateral-and-polygon-angles.md#equiangular-equilateral) |
 | Exterior angle of a triangle; remote interior angles | [An ordinary side-extension angle and the interiors at the other vertices](../chapters/angles/03-triangle-angle-theorems.md#triangle-exterior-angle) |
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
 | Horizontal; vertical | [Orientations relative to a chosen reference](../chapters/foundations/02-angles-and-directions.md#horizontal-vertical) |
+| Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
 | Hypotenuse; legs | [The side opposite a right angle and the other two sides](../chapters/congruence/02-triangle-congruence-criteria.md#rhs) |
 | If and only if | [Both directions of an implication](../chapters/foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if) |
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
@@ -58,7 +66,9 @@ This index links to explanations where they first appear. It will grow as chapte
 | Line | [An intuitive description of a straight object continuing in both directions](../chapters/foundations/01-points-lines-segments-rays.md#line) |
 | Line segment; segment | [Part of a line with two endpoints](../chapters/foundations/01-points-lines-segments-rays.md#segment) |
 | Linear pair; outer arms | [Adjacent angles whose outer arms are opposite rays](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#linear-pair) |
+| Locus; loci | [The complete set of points satisfying a stated condition](../chapters/congruence/05-why-constructions-work-and-loci.md#locus) |
 | Measurement resolution; accuracy | [Instrument interval size, closeness and the limits of a reading](../chapters/foundations/05-length-and-perimeter.md#measurement-precision) |
+| Mean of two lengths | [Their sum divided by two](../chapters/measurement/01-area-by-rearrangement.md#trapezium-area) |
 | Median of a triangle | [A segment from a vertex to the opposite side's midpoint](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-median) |
 | Metric length units | [Millimetres, centimetres, metres and kilometres](../chapters/foundations/05-length-and-perimeter.md#metric-length) |
 | Midpoint | [A point between a segment's endpoints dividing its length equally](../chapters/congruence/01-congruence-and-correspondence.md#midpoint) |
@@ -68,22 +78,29 @@ This index links to explanations where they first appear. It will grow as chapte
 | Parallel lines | [Distinct coplanar lines that never meet](../chapters/foundations/02-angles-and-directions.md#parallel) |
 | Parallelogram | [A quadrilateral with both pairs of opposite sides parallel](../chapters/foundations/03-figures-and-classification.md#parallelogram) |
 | Perpendicular lines | [Lines intersecting at a right angle](../chapters/foundations/02-angles-and-directions.md#perpendicular) |
+| Perpendicular foot | [The point where a perpendicular from P meets the specified line](../chapters/congruence/04-straightedge-and-compass-constructions.md#perpendicular-foot) |
 | Perimeter; outer perimeter; total boundary length | [Which boundary lengths to count](../chapters/foundations/05-length-and-perimeter.md#perimeter) |
 | Plane | [An intuitive description of an unbounded flat surface](../chapters/foundations/02-angles-and-directions.md#plane) |
+| Pi, π | [The accepted universal circumference-to-diameter ratio](../chapters/measurement/03-measuring-circles.md#pi-circumference) |
 | Point | [An intuitive description of an exact position](../chapters/foundations/01-points-lines-segments-rays.md#point) |
 | Polygon; side; vertex | [A simple closed chain of straight sides and its interior](../chapters/foundations/03-figures-and-classification.md#polygon) |
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
 | Quadrilateral | [A four-sided polygon and its named families](../chapters/foundations/03-figures-and-classification.md#quadrilateral-families) |
 | Ray | [Part of a line starting at one endpoint and continuing in one direction](../chapters/foundations/01-points-lines-segments-rays.md#ray) |
+| Ratio | [Comparison by division after making units compatible](../chapters/measurement/03-measuring-circles.md#fractions-ratios) |
+| Rational; irrational number | [Whether a real number is a fraction of integers with non-zero denominator](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
 | Rectangle | [A parallelogram with four right angles](../chapters/foundations/03-figures-and-classification.md#rectangle) |
 | Regular polygon | [Equal side lengths and equal interior angles](../chapters/foundations/03-figures-and-classification.md#regular-polygon) |
 | Rhombus | [A parallelogram with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#rhombus) |
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
 | Square | [A rectangle with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#square) |
 | Square unit; unit square | [Area unit built from a unit-length square](../chapters/foundations/06-area-and-square-units.md#square-unit) |
+| Square of a number; principal square root | [Self-product and its non-negative inverse](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
+| Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
 | Transversal | [A line meeting two other lines at distinct points](../chapters/angles/02-parallel-lines-and-transversals.md#transversal) |
 | Trapezium; trapezoid | [At least one pair of parallel opposite sides in this book](../chapters/foundations/03-figures-and-classification.md#trapezium) |
+| Triangle inequality, strict | [Each positive side is shorter than the sum of the other two](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) |
 | Triangulation; vertex triangulation | [An internal triangle partition with no extra vertices](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation) |
 | Vertically opposite angles | [Opposite sectors at a crossing, with opposite ray pairs](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#vertically-opposite) |
 

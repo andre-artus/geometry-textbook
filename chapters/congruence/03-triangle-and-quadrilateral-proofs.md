@@ -190,4 +190,4 @@ E4. A convex kite has AB = AD and BC = CD. Which diagonal perpendicularly bisect
 
 [Check the exit answers](../../solutions/congruence/03-triangle-and-quadrilateral-proofs.md#exit-check).
 
-**Next planned chapter:** C04, straightedge-and-compass constructions. It has not yet been written. C05 will use the present results to justify construction procedures and loci. See the [roadmap](../../CURRICULUM.md).
+[Next: straightedge-and-compass constructions](04-straightedge-and-compass-constructions.md) · [Topic roadmap](../../CURRICULUM.md)

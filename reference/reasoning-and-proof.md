@@ -97,3 +97,25 @@ The [whole-number rectangle investigation](../solutions/foundations/06-area-and-
 A property follows from family membership. A test gives sufficient conditions for that membership. Each converse needs proof and retains all its stated hypotheses. For example, [equal diagonals characterise rectangles **within parallelograms**](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#rectangle-diagonals). The [kite counterexample](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#kite-diagonals) has equal, perpendicular diagonals yet fails to be a square because one diagonal is not bisected.
 
 Likewise [C02's SSA example](../chapters/congruence/02-triangle-congruence-criteria.md#insufficient-data) disproves general SSA sufficiency with exact angle data. One valid counterexample defeats a universal claim; it does not say every SSA data set has two solutions. Further proof methods remain planned; the same habit continues throughout: identify what is known, check every hypothesis and explain each implication.
+
+## Construction proofs and complete loci
+
+[C04](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-foundations) states the tool model and the circle/ray intersection facts it accepts. [C05](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) separates **existence**, **correctness** and **uniqueness**. SSS proves that matching existing triangles are congruent; the accepted circle-intersection classification supplies existence for admissible lengths. The doubled-base construction supplies the RHS existence test without using the later Pythagorean theorem.
+
+A [locus proof](../chapters/congruence/05-why-constructions-work-and-loci.md#equidistant-locus) needs both inclusions: every proposed point satisfies the condition, and every point satisfying the condition has been included. The midpoint case must be handled without using a collapsed triangle. Intersecting loci combines conditions; two reflected points can both be solutions, while a tangent or disjoint arrangement changes the count. An open half-plane excludes the boundary line as well as the opposite side.
+
+The [circumcentre proof](../chapters/congruence/05-why-constructions-work-and-loci.md#circumcentre) illustrates existence and uniqueness together. Non-collinearity ensures two side bisectors meet; equalities give the third vertex distance; any alternative centre must be that same intersection. The diagram's internal-centre example is not used as a premise about every triangle.
+
+## Finite area proofs and a converse without circularity
+
+[M01](../chapters/measurement/01-area-by-rearrangement.md#triangle-area) proves the triangle formula in three altitude-foot positions. The exterior case needs subtraction rather than silently reusing an inside-only picture. Splitting into triangles then supplies parallelogram and trapezium formulas, with the parallel bases and common height identified.
+
+[M02's dissection](../chapters/measurement/02-pythagoras-and-its-converse.md#pythagorean-theorem) uses finitely many congruent pieces. It proves the central right angles before calling the remaining region a square. Its [converse](../chapters/measurement/02-pythagoras-and-its-converse.md#pythagorean-converse) applies Pythagoras to a separately constructed right triangle, then uses SSS to transfer the conclusion to the original. Applying the forward theorem to the unproved original would be circular.
+
+The optional [√2 argument](../solutions/measurement/02-pythagoras-and-its-converse.md) introduces proof by contradiction with its parity facts explained. It is not a required prerequisite for later geometry; P01 will develop that proof method systematically.
+
+## Approximations and accepted limiting steps
+
+[M03's finite polygon identity](../chapters/measurement/03-measuring-circles.md#disk-area), area = perimeter × apothem / 2, is a proved area sum. Its passage to the disk uses explicitly accepted limiting facts. Increasingly convincing drawings alone do not prove convergence or permit replacing a finite polygon by a circle without explanation.
+
+Exact answers such as 2√13 or 14π and rounded decimals have different meanings. Bounds and squared-value checks can reveal errors, but practical approximation is not a substitute for a general proof. Domain endpoints matter too: at a full turn the radii cease to be exposed boundary, so the ordinary-sector perimeter formula needs its stated restriction.

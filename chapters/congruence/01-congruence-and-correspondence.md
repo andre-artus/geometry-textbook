@@ -51,7 +51,7 @@ We also use the elementary geometry of placing rays and segments:
 - Given a starting ray, an angle strictly between 0° and 180° and a specified side of its line, there is one ray making that opening on that side.
 - A positive distance along a chosen ray determines one point. Two distinct lines cannot have two different intersection points, because [two points determine one line](../foundations/01-points-lines-segments-rays.md#line).
 
-We accept the placement facts here; they are not a straightedge-and-compass construction procedure. Construction procedures and proofs come in C04–C05.
+We accept the placement facts here; they are not a straightedge-and-compass construction procedure. Construction procedures and proofs come in [C04](04-straightedge-and-compass-constructions.md)–[C05](05-why-constructions-work-and-loci.md).
 
 <a id="congruence"></a>
 ## 2. Congruence concerns the entire figure

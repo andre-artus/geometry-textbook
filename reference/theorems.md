@@ -42,8 +42,26 @@ This register lists named results whose proofs have been written. Definitions, s
 | T-C03-08 | [Rhombus diagonal properties; perpendicular-diagonal parallelogram test](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#rhombus-diagonals) | Forward T-C03-04 and T-C03-02 at all four vertices; reverse midpoint data, SAS and opposite-side equality. |
 | T-C03-09 | [Convex kite diagonal perpendicularly bisects the other and bisects its endpoint angles](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#kite-diagonals) | Equal adjacent-side pairs, SSS, internal diagonal crossing, SAS and linear pair. Does not assert both diagonals bisect. |
 | T-C03-10 | [A parallelogram is a square iff its diagonals are equal and perpendicular](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#square-diagonal-test) | T-C03-07, T-C03-08 and nested square/rectangle/rhombus definitions. |
+| T-C05-01 | [Equal endpoint distances iff on the perpendicular bisector](../chapters/congruence/05-why-constructions-work-and-loci.md#equidistant-locus) | Forward SAS; reverse SSS and a linear pair; midpoint and on-line exceptions handled separately. Construction existence uses E-CX1. |
+| T-C05-02 | [Angle-copying correctness](../chapters/congruence/05-why-constructions-work-and-loci.md#copy-angle-proof) | Retained radius and chord lengths, SSS and half-plane choice. Existence uses the source arrangement and E-CX1. |
+| T-C05-03 | [Internal angle-bisector construction](../chapters/congruence/05-why-constructions-work-and-loci.md#angle-bisector-proof) | Equal circle radii, T-C05-01, E-CX1's opposite-side intersections, then SSS. Internal-ray placement proved. |
+| T-C05-04 | [Perpendicular-construction correctness and unique foot](../chapters/congruence/05-why-constructions-work-and-loci.md#perpendicular-proof) | Circle radius data, T-C05-01, E-CX1/E-CX2 and C01 ray uniqueness. Two external feet would give a triangle with two right angles. |
+| T-C05-05 | [Strict side inequalities and SSS existence; RHS existence condition](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) | Explicitly derived from accepted E-CX1, not an independent proof of that foundation. SSS gives congruence uniqueness; doubled-base isosceles construction, T-C03-02 and reflection give RHS existence iff hypotenuse exceeds positive leg. |
+| T-C05-06 | [Rectangle construction with prescribed adjacent lengths](../chapters/congruence/05-why-constructions-work-and-loci.md#rectangle-proof) | Perpendicular constructions, parallel/perpendicular rules, quadrilateral sum, T-C03-06 and T-C03-03. |
+| T-C05-07 | [Fixed positive distance from a line gives two parallels](../chapters/congruence/05-why-constructions-work-and-loci.md#distance-to-line) | Unique perpendicular foot, parallel construction, rectangle opposite sides and ray-distance uniqueness; both inclusions proved. Zero distance gives the original line. |
+| T-C05-08 | [Unique circumcentre of a non-degenerate triangle](../chapters/congruence/05-why-constructions-work-and-loci.md#circumcentre) | Two distinct nonparallel side perpendicular bisectors, T-C05-01, equality transitivity and unique line intersection. Non-collinearity essential. |
+| T-M01-01 | [Right-triangle area bh/2](../chapters/measurement/01-area-by-rearrangement.md#right-triangle-area) | Rectangle completion, equal opposite sides and common diagonal give SSS; area invariance, rectangle formula and finite additivity. |
+| T-M01-02 | [General triangle area bh/2](../chapters/measurement/01-area-by-rearrangement.md#triangle-area) | T-M01-01, length addition and area addition/subtraction. Interior, endpoint and exterior altitude feet all treated. |
+| T-M01-03 | [Parallelogram area bh](../chapters/measurement/01-area-by-rearrangement.md#parallelogram-area) | Diagonal partition, T-C03-03, equal perpendicular separation of parallel lines and T-M01-02. |
+| T-M01-04 | [Trapezium area (a + b)h/2](../chapters/measurement/01-area-by-rearrangement.md#trapezium-area) | Parallel bases, internal diagonal partition, T-M01-02 and area additivity. Includes the parallelogram case. |
+| T-M02-01 | [Pythagoras](../chapters/measurement/02-pythagoras-and-its-converse.md#pythagorean-theorem) | Four SAS-congruent right triangles, complementary acute angles prove central square, T-M01-02, square/rectangle area, finite additivity and distributive law. |
+| T-M02-02 | [Pythagorean converse](../chapters/measurement/02-pythagoras-and-its-converse.md#pythagorean-converse) | Separately constructed right triangle, T-M02-01 on that triangle, uniqueness of positive root and SSS. No initial right angle assumed in the original. |
+| T-M02-03 | [Perpendicular is the unique shortest distance to a line](../chapters/measurement/02-pythagoras-and-its-converse.md#shortest-distance) | T-C05-04's unique foot, T-M02-01, positive extra leg square and order of non-negative squares. On-line zero-distance case separate. |
+| T-M03-01 | [Circumference C = πd = 2πr](../chapters/measurement/03-measuring-circles.md#pi-circumference) | Accepted universal ratio E-MC1, its π notation, and d = 2r. Universality not proved by this algebra. |
+| T-M03-02 | [Disk area A = πr², with explicit limiting assumptions](../chapters/measurement/03-measuring-circles.md#disk-area) | Finite central triangle fan area Pa/2 from M01; accepted polygon convergence and product limit E-MC2; T-M03-01. Not a proof of those convergence facts. |
+| T-M03-03 | [Arc length and sector area as full-turn fractions](../chapters/measurement/03-measuring-circles.md#central-angle-sector) | Equal-angle rotation partitions, area additivity, accepted arc additivity and real-angle extension E-MC3. Sector perimeter adds 2r only for 0 < θ < 360. |
 
-The first entry is deliberately short: it demonstrates how a general proof makes every dependency visible. The completed angle and congruence chapters now include triangle, polygon and quadrilateral results. Construction, similarity and circle results will extend the register as their chapters are written.
+The first entry is deliberately short: it demonstrates how a general proof makes every dependency visible. The completed chapters include angle, congruence, construction, locus and plane-measurement results. Solid measurement, similarity and further circle results will extend the register as their chapters are written.
 
 ## Accepted angle and Euclidean foundations
 
@@ -60,6 +78,12 @@ Derived alternate-angle and co-interior results must not be used to conceal a mi
 
 These facts form this book's elementary Euclidean model. The criterion proofs concern existing non-degenerate triangles; they do not by themselves prove construction existence for arbitrary numerical data.
 
+## Accepted construction-existence foundations
+
+[C04 explicitly accepts E-CX1–E-CX3](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-foundations): the two-circle intersection classification for distinct centres and positive radii; the existence of two line intersections for a sufficiently large circle; and the meeting of forward base-angle rays with positive openings totalling less than 180°. The tool model also allows a compass radius to be retained and transferred.
+
+[T-C05-05](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) derives the strict triangle side inequalities from that circle classification. It does not use those inequalities to prove the classification in return. Congruence criteria then establish uniqueness up to congruence for admissible data. Existence of an intersection, correctness of the output and uniqueness are audited separately.
+
 ## Accepted decomposition fact for the concave extension
 
 [E-TR1](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation-existence) accepts that every simple polygon in our setting admits a triangulation using its existing vertices. Existence is not proved in A04. The chapter separately proves the triangle count for any supplied vertex triangulation and deduces the angle sum. The convex fan proof is independent of this general existence fact.
@@ -71,3 +95,9 @@ These facts form this book's elementary Euclidean model. The criterion proofs co
 - [Unit normalisation, invariance and finite additivity of area](../chapters/foundations/06-area-and-square-units.md#area-foundations) supply the elementary area model. The general rectangle formula's extension to arbitrary real side lengths is explicitly accepted after the finite-grid proof.
 
 When a later chapter supplies a deferred proof, update the corresponding dependency rather than silently treating the earlier acceptance as a proof.
+
+## Accepted circle-measurement and limiting facts
+
+[M03](../chapters/measurement/03-measuring-circles.md#pi-circumference) accepts **E-MC1**, the existence and universality of the circumference-to-diameter ratio. The formula C = πd is then an algebraic consequence, not a proof of that universality.
+
+[E-MC2](../chapters/measurement/03-measuring-circles.md#disk-area) accepts convergence of inscribed polygon perimeters, apothems and areas, and passage to the product limit in Pa/2. [E-MC3](../chapters/measurement/03-measuring-circles.md#central-angle-sector) accepts arc-length additivity/invariance and continuous extension of rational angle-fraction results. The disk and sector derivations state these dependencies explicitly. They do not call a finite polygon or a finite rearrangement of curved pieces an exact rectangle.

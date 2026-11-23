@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: foundations, angles and the first congruence chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04 and C01–C03 are complete: thirteen chapters with matching solutions and thirty-eight SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–III and plane measurement complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05 and M01–M03 are complete: eighteen chapters with matching solutions and sixty-one SVG diagrams. Solid measurement and the remaining parts are planned.
 
 ## Start here
 
@@ -22,6 +22,11 @@ A connected geometry textbook for an **older student studying independently**. T
 - [C01: congruence and correspondence](chapters/congruence/01-congruence-and-correspondence.md): rigid motions, invariants, midpoints and ordered vertex matching.
 - [C02: triangle congruence criteria](chapters/congruence/02-triangle-congruence-criteria.md): explicit SAS foundation, justified SSS/ASA/AAS/RHS, and exact AAA/SSA counterexamples.
 - [C03: triangle and quadrilateral proofs](chapters/congruence/03-triangle-and-quadrilateral-proofs.md): isosceles converses, parallelogram properties and tests, and rectangle/rhombus/kite/square diagonal results.
+- [C04: straightedge-and-compass constructions](chapters/congruence/04-straightedge-and-compass-constructions.md): exact tool model, copied lengths/angles, bisectors, perpendiculars, parallels, triangles and rectangles.
+- [C05: why constructions work; loci](chapters/congruence/05-why-constructions-work-and-loci.md): correctness proofs, existence versus uniqueness, complete loci, combined constraints and the circumcentre.
+- [M01: area by rearrangement](chapters/measurement/01-area-by-rearrangement.md): perpendicular height, triangle proofs including external altitude feet, parallelograms, trapezia and composite regions.
+- [M02: Pythagoras and its converse](chapters/measurement/02-pythagoras-and-its-converse.md): squares/roots refresher, finite dissection, independent converse proof, exact lengths and shortest distance.
+- [M03: measuring circles](chapters/measurement/03-measuring-circles.md): ratio/fraction refresher, π, circumference, disk area with stated limiting facts, arcs, sectors and curved composite boundaries.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -47,4 +52,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Continue Part III with C04–C05: straightedge-and-compass constructions, their justifications and loci. These will use the completed congruence results to distinguish a reliable procedure from a picture that merely looks right, and to examine existence and uniqueness. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Continue Part IV with M04–M05: solids, nets, surface area, volume and capacity, followed by cylinders, pyramids, cones and spheres. These will connect views and nets to measurement and distinguish derived formulas from explicitly accepted ones. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

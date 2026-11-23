@@ -88,6 +88,20 @@ Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portal
 
 C01–C03 provide a connected proof sequence rather than reproducing the annual investigations. The choice of accepted SAS, the supporting lemma before SSS, the full placement arguments and the converse tests are this book's mathematical presentation. No one first-introduction grade is assigned to that entire proof sequence; recognition, investigation and formal proof remain distinct.
 
+<a id="construction-treatment"></a>
+## Construction procedures and their justification
+
+Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), §3.5, printed p. 30. These are specified treatments rather than an audit of the earliest use of every instrument.
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Draw circles, parallels and perpendiculars with the listed drawing instruments | 7 | [C04](../chapters/congruence/04-straightedge-and-compass-constructions.md) |
+| Bisect lines and angles; construct perpendiculars at or from a point | 8 | [C04](../chapters/congruence/04-straightedge-and-compass-constructions.md#perpendicular-constructions) |
+| Construct 30°, 45°, 60° and their multiples without a protractor | 8 | [C04](../chapters/congruence/04-straightedge-and-compass-constructions.md#angle-bisector-construction) |
+| Construct triangle-angle bisectors | 9 | [C04](../chapters/congruence/04-straightedge-and-compass-constructions.md#angle-bisector-construction) |
+
+The source's instrument list includes a compass, ruler and protractor. C04 separately specifies a stricter exact straightedge-and-compass model, while distinguishing input preparation and physical accuracy checks. The particular existence foundations and C05's connected correctness/uniqueness proofs are the book's presentation. No single first-introduction grade is verified here for the locus language, all locus proofs or the circumcentre treatment.
+
 <a id="trigonometry-circles-and-proof"></a>
 ## Trigonometry, circles and formal proof
 
@@ -102,6 +116,20 @@ Source for the following entries: [DBE, CAPS Mathematics Grades 10–12](https:/
 | Formal proofs of triangle proportionality and similarity results | 12 | Grade 12, Term 3, Euclidean Geometry | S01–S03 |
 
 Similarity therefore needs separate notes for investigated criteria and the later proof treatment. The book may develop a proof earlier in its own logical sequence when the prerequisites have been established.
+
+<a id="plane-measurement"></a>
+## Plane formulas, Pythagoras and circles
+
+Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), §4.1, printed p. 31; Grade 8 clarification p. 106; Grade 9 clarification p. 138. The overview's Grade 7 entries identify specified use, not first exposure across all earlier phases.
+
+| Specific treatment | CAPS grade | Location | Book chapter |
+| --- | --- | --- | --- |
+| Use triangle-area formulas with square/rectangle formulas | 7 | §4.1, p. 31 | [M01](../chapters/measurement/01-area-by-rearrangement.md#triangle-area) |
+| Find polygon areas by decomposition | 8 | §4.1, p. 31; clarification p. 106 | [M01](../chapters/measurement/01-area-by-rearrangement.md#composite-area-formulas) |
+| Pythagoras introduced and applied | 8 | §4.3; Grade 9 p. 138 identifies the earlier introduction | [M02](../chapters/measurement/02-pythagoras-and-its-converse.md) |
+| Circumference and disk-area formulas, explicitly new relative to Grade 7 | 8 | Clarification p. 106 | [M03](../chapters/measurement/03-measuring-circles.md) |
+
+The book supplies connected proofs and explicit limiting assumptions rather than reproducing annual revision. This entry assigns no additional introduction grades to trapezium derivations, the chosen dissection/converse proofs, exact-root arguments, sectors, annuli or polygon limits. Check those treatments individually before claiming an earliest CAPS placement.
 
 ## Coverage still to verify
 

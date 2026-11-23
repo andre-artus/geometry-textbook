@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–III and plane measurement complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05 and M01–M03 are complete: eighteen chapters with matching solutions and sixty-one SVG diagrams. Solid measurement and the remaining parts are planned.
+**Current edition: Parts I–IV complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05 and M01–M05 are complete: twenty chapters with matching solutions and seventy-three SVG diagrams. Similarity and the remaining parts are planned.
 
 ## Start here
 
@@ -27,6 +27,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [M01: area by rearrangement](chapters/measurement/01-area-by-rearrangement.md): perpendicular height, triangle proofs including external altitude feet, parallelograms, trapezia and composite regions.
 - [M02: Pythagoras and its converse](chapters/measurement/02-pythagoras-and-its-converse.md): squares/roots refresher, finite dissection, independent converse proof, exact lengths and shortest distance.
 - [M03: measuring circles](chapters/measurement/03-measuring-circles.md): ratio/fraction refresher, π, circumference, disk area with stated limiting facts, arcs, sectors and curved composite boundaries.
+- [M04: solids, nets and prisms](chapters/measurement/04-solids-nets-and-prisms.md): spatial vocabulary, Platonic solids, nets and views, cubic units, right-prism proofs and capacity.
+- [M05: cylinders, pyramids, cones and spheres](chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md): perpendicular/slant heights, surface developments, explicit accepted volume/sphere facts and composite boundaries.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -52,4 +54,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Continue Part IV with M04–M05: solids, nets, surface area, volume and capacity, followed by cylinders, pyramids, cones and spheres. These will connect views and nets to measurement and distinguish derived formulas from explicitly accepted ones. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Begin Part V with S01–S02: similarity, enlargement, triangle criteria and parallel division. These will introduce scale factors and proportion carefully, then connect angle/side data to justified similarity tests and parallel-line ratios. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

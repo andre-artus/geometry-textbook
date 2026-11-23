@@ -54,6 +54,7 @@ Give theorem statements their hypotheses, conclusions, stable anchors and links 
 - Use arrowheads for continuation of lines/rays, dots for specified points, matching ticks for equal lengths, matching arrow marks for parallelism, a square for a right angle and arcs for specified angles. Explain each convention when first introduced.
 - State whether the drawing is to scale. Even a scale drawing gives measurement evidence rather than a theorem proof. If measurement is required, supply a scale bar or grid and account for display/print resizing.
 - Check that every claimed equality or right angle is stated or marked. Perspective does not establish a length or angle in a solid.
+- For solids, distinguish a perspective model, an orthographic view, a true planar section and a flat net/development. Mark hidden edges consistently. A height table is extra data, not automatically an ordinary plan view. Count internal joins separately from exposed surfaces and do not let a drawing imply a curved-surface development is a flat polygonal net.
 - Keep the SVG self-contained, without scripts, remote fonts or external images. Prefer standard fonts and basic SVG shapes.
 
 ## Review before delivery

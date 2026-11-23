@@ -167,4 +167,4 @@ E4. Why is a full disk's perimeter not C + 2r?
 
 [Check the exit answers](../../solutions/measurement/03-measuring-circles.md#exit-check).
 
-**Next planned batch:** M04–M05, solids, nets, surface area and volume. These chapters have not yet been written. See the [roadmap](../../CURRICULUM.md).
+[Next: solids, nets and prisms](04-solids-nets-and-prisms.md) · [Topic roadmap](../../CURRICULUM.md)

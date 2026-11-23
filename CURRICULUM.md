@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05 and M01–M03 are complete: Parts I–III and the plane-measurement chapters of Part IV, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05 and M01–M05 are complete: Parts I–IV, with exercises, solutions and SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -59,8 +59,8 @@ Folder: `measurement`.
 | M01 | **[Area by rearrangement](chapters/measurement/01-area-by-rearrangement.md)** — triangle, parallelogram and trapezium formulas, perpendicular height, composite areas and formula justification. | F06, A03, C03, C05 |
 | M02 | **[Pythagoras and its converse](chapters/measurement/02-pythagoras-and-its-converse.md)** — a dissection proof, tests for right triangles, exact roots, shortest distance and length/area applications. | M01, A03, C04; squares-and-roots refresher included |
 | M03 | **[Measuring circles](chapters/measurement/03-measuring-circles.md)** — circumference, π, disk area, arcs and sectors; explicit limiting assumptions and composite boundaries. | F03, M01, M02; fraction/ratio refresher included |
-| M04 | Solids, nets and prisms — faces, edges, vertices, curved surfaces, views, Platonic solids, surface area, cubic units, volume and capacity. | F03, F05, M01; unit bridge |
-| M05 | Cylinders, pyramids, cones and spheres — surface area, volume and composite solids; derive accessible formulas and identify formulas accepted without proof. | M03, M04 |
+| M04 | **[Solids, nets and prisms](chapters/measurement/04-solids-nets-and-prisms.md)** — faces, edges, vertices, curved surfaces, views, Platonic solids, surface area, cubic units, volume and capacity. | F03, F05, A04, M01; cubic-unit refresher included |
+| M05 | **[Cylinders, pyramids, cones and spheres](chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md)** — surface area, volume and composites; explicit spatial comparisons, developments and accepted measurement facts. | M02, M03, M04 |
 
 Reasoning focus: units, dimensional checks, exact and approximate values, explaining formulas and the limitations of perspective drawings. Area/volume scale laws are proved in S04 after similarity.
 
@@ -155,7 +155,7 @@ Write each short refresher before, or within, the first chapter that needs it. R
 | Equations | [A01, Section 2](chapters/angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher) | Variables, equality, substitution and simple linear equations. |
 | Fractions and ratios | [M03, Section 1](chapters/measurement/03-measuring-circles.md#fractions-ratios), extended in S01 | Fractions of a quantity and equivalent ratios supplied; scale/proportion extended later. |
 | Squares, roots and exact values | [M02, Section 1](chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) | Square roots, irrational lengths and justified approximations. |
-| Units and dimensions | M04 | Square/cubic conversions, dimensions and volume/capacity units. |
+| Units and dimensions | [M04, Sections 6–8](chapters/measurement/04-solids-nets-and-prisms.md#volume-units) | Cubic conversions, dimensional checks and volume/capacity units; square conversions already supplied in F06. |
 | Powers and formulas | S04 | Powers, proportionality and rearranging formulas. |
 | Signed numbers | K01 | Negative coordinates and signed differences. |
 | Lines and quadratics | K03, K04 | Simultaneous linear equations, quadratics and admissible solutions. |

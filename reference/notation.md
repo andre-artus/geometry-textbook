@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Definitions](definitions.md)
 
-Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04, C01–C05 and M01–M03.
+Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04, C01–C05 and M01–M05.
 
 <a id="point-labels"></a>
 ## Point labels
@@ -184,3 +184,23 @@ In [M02](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots
 In [M03](../chapters/measurement/03-measuring-circles.md#central-angle-sector), **L = (θ/360)2πr** is a length, while **A = (θ/360)πr²** is an area. For 0 < θ < 360 the sector perimeter is L + 2r; at a full turn the radii are internal, so the disk boundary is C alone. This chapter's θ/360 formulas use degrees; no radian convention is implicit.
 
 **E-MC1–E-MC3** identify the accepted [universal circle ratio](../chapters/measurement/03-measuring-circles.md#pi-circumference), [polygon limiting facts](../chapters/measurement/03-measuring-circles.md#disk-area), and [arc-length/angle-continuity facts](../chapters/measurement/03-measuring-circles.md#central-angle-sector). The limit discussion motivates and derives the formulas under those stated facts; a finite approximation is not an exact disk.
+
+<a id="solid-symbols"></a>
+## Solid measurement and cubic units
+
+| Notation | Read it as | Meaning and conditions |
+| --- | --- | --- |
+| V | “volume” | Occupied three-dimensional space in M04–M05; in other contexts V may label an apex or count vertices, so read the stated meaning. |
+| S | “surface area” | The area of the exposed boundary specified by the problem. |
+| B, p, h | “base area; base perimeter; height” | In right-prism formulas B has square units, p/h have length units, and h is the perpendicular base-plane separation. |
+| V = Bh | “volume equals base area times height” | Proved for right prisms in [M04](../chapters/measurement/04-solids-nets-and-prisms.md#right-prism-measurement). |
+| S = 2B + ph | “surface area equals twice base area plus perimeter times height” | Closed right prism. Omit only those bases actually absent from the exposed surface. |
+| s³ | “s cubed” | s × s × s; cube volume when s is the edge length. |
+| cm³, m³ | “cubic centimetres; cubic metres” | Volume units, not length or area units. The length conversion factor is cubed. |
+| L, mL | “litres; millilitres” | Capacity units: 1 L = 1 dm³; 1 mL = 1 cm³. Upper-case L in M03 instead denoted arc length. |
+| l | “ell”, meaning lower-case L | Slant height in M05. This is a length variable, distinct from the looped line label ℓ. For a pyramid it is a face altitude; for a right cone it is apex-to-rim length. |
+| θ = 360r/l | “theta equals three hundred sixty times radius divided by slant height” | The numerical degree reading of a right cone's development sector. Its sector radius is l, not r. |
+
+Dimensions check the formulas: Bh is volume, while ph and πrl are areas. **1 m = 100 cm**, **1 m² = 10 000 cm²** and **1 m³ = 1 000 000 cm³** use different powers of the length factor. A [capacity](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) calculation uses the usable interior, not automatically the outside bounding dimensions.
+
+**E-S1** records accepted [spatial perpendicular/parallel facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations). **E-V1** is the accepted real-length extension of the cuboid grid formula. **E-V2** is Cavalieri's cross-section comparison and **E-V3** the accepted pyramid/cone volume factor; **E-SM1** records surface developments and **E-SM2** the accepted sphere formulas. [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#solid-measurement-foundations) keeps these roles explicit.

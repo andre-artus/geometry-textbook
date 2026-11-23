@@ -22,6 +22,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Auxiliary line | [An extra line whose construction and properties support a proof](../chapters/angles/03-triangle-angle-theorems.md#auxiliary-line) |
 | Axiom; postulate | [An accepted starting statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#axiom) |
 | Bisect a segment; perpendicular bisector | [Divide at the midpoint; the perpendicular line through it](../chapters/congruence/01-congruence-and-correspondence.md#perpendicular-bisector) |
+| Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
 | Circle | [Points at a fixed positive distance from a centre](../chapters/foundations/03-figures-and-classification.md#circle) |
 | Central angle; sector | [An angle at the circle centre; the region bounded by two radii and the chosen arc](../chapters/measurement/03-measuring-circles.md#central-angle-sector) |
 | Circumference; disk | [Boundary length and the region including the interior](../chapters/foundations/03-figures-and-classification.md#circle-parts) |
@@ -33,6 +34,11 @@ This index links to explanations where they first appear. It will grow as chapte
 | Congruent figures | [An exact match under elementary rigid motions or their finite combinations](../chapters/congruence/01-congruence-and-correspondence.md#congruence) |
 | Congruence criterion | [Sufficient matching data for existing non-degenerate triangles](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
 | Construction; compass; straightedge | [Finite line/circle procedures and the exact tool model](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-tools) |
+| Cone, right circular; cone slant height | [Disk base, apex above its centre and apex-to-rim length](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cone) |
+| Cross-section | [The region where a cutting plane meets a solid](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cross-section) |
+| Cube; cuboid | [Equal-edge cuboid; rectangular right prism](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
+| Cubic unit; unit cube | [Volume relative to a cube with unit edge lengths](../chapters/measurement/04-solids-nets-and-prisms.md#volume-units) |
+| Cylinder, right circular | [Equal disk bases with perpendicular joining generators](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cylinder) |
 | Composite figure | [A figure made by combining simpler figures or removing parts](../chapters/foundations/05-length-and-perimeter.md#composite-boundary) |
 | Converse | [Reversing hypothesis and conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#converse) |
 | Convex; concave | [Whether every joining segment stays in the figure](../chapters/foundations/03-figures-and-classification.md#convex-concave) |
@@ -53,6 +59,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
 | Horizontal; vertical | [Orientations relative to a chosen reference](../chapters/foundations/02-angles-and-directions.md#horizontal-vertical) |
 | Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
+| Height of a solid; perpendicular to a plane | [Perpendicular base-plane separation and spatial starting facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) |
 | Hypotenuse; legs | [The side opposite a right angle and the other two sides](../chapters/congruence/02-triangle-congruence-criteria.md#rhs) |
 | If and only if | [Both directions of an implication](../chapters/foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if) |
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
@@ -73,9 +80,12 @@ This index links to explanations where they first appear. It will grow as chapte
 | Metric length units | [Millimetres, centimetres, metres and kilometres](../chapters/foundations/05-length-and-perimeter.md#metric-length) |
 | Midpoint | [A point between a segment's endpoints dividing its length equally](../chapters/congruence/01-congruence-and-correspondence.md#midpoint) |
 | Necessary; sufficient | [A requirement versus a guarantee](../chapters/foundations/04-mathematical-statements-and-reasoning.md#necessary-sufficient) |
+| Net of a polyhedron | [A face arrangement that folds into the complete surface without overlap](../chapters/measurement/04-solids-nets-and-prisms.md#net) |
 | Non-degenerate triangle | [Distinct, non-collinear vertices and positive interior angles](../chapters/angles/03-triangle-angle-theorems.md#triangle-conditions) |
 | n-gon | [A polygon with n sides, where n is a whole number at least 3](../chapters/angles/04-quadrilateral-and-polygon-angles.md#n-gon) |
 | Parallel lines | [Distinct coplanar lines that never meet](../chapters/foundations/02-angles-and-directions.md#parallel) |
+| Plan; front and side views; orthographic views | [Fixed perpendicular viewing directions and their limitations](../chapters/measurement/04-solids-nets-and-prisms.md#views) |
+| Platonic solid | [Regular convex polyhedron; the five types recorded as an accepted classification](../chapters/measurement/04-solids-nets-and-prisms.md#platonic-solids) |
 | Parallelogram | [A quadrilateral with both pairs of opposite sides parallel](../chapters/foundations/03-figures-and-classification.md#parallelogram) |
 | Perpendicular lines | [Lines intersecting at a right angle](../chapters/foundations/02-angles-and-directions.md#perpendicular) |
 | Perpendicular foot | [The point where a perpendicular from P meets the specified line](../chapters/congruence/04-straightedge-and-compass-constructions.md#perpendicular-foot) |
@@ -84,8 +94,11 @@ This index links to explanations where they first appear. It will grow as chapte
 | Pi, π | [The accepted universal circumference-to-diameter ratio](../chapters/measurement/03-measuring-circles.md#pi-circumference) |
 | Point | [An intuitive description of an exact position](../chapters/foundations/01-points-lines-segments-rays.md#point) |
 | Polygon; side; vertex | [A simple closed chain of straight sides and its interior](../chapters/foundations/03-figures-and-classification.md#polygon) |
+| Polyhedron; face; edge; spatial vertex | [A solid with flat polygonal faces, joining segments and corners](../chapters/measurement/04-solids-nets-and-prisms.md#solid-vocabulary) |
+| Prism; right prism; oblique prism; lateral surface | [Congruent parallel polygon bases and their joining faces](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
 | Quadrilateral | [A four-sided polygon and its named families](../chapters/foundations/03-figures-and-classification.md#quadrilateral-families) |
+| Pyramid; right regular pyramid; pyramid slant height | [Polygon base, common apex, perpendicular height and face altitude](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#pyramid) |
 | Ray | [Part of a line starting at one endpoint and continuing in one direction](../chapters/foundations/01-points-lines-segments-rays.md#ray) |
 | Ratio | [Comparison by division after making units compatible](../chapters/measurement/03-measuring-circles.md#fractions-ratios) |
 | Rational; irrational number | [Whether a real number is a fraction of integers with non-zero denominator](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
@@ -95,6 +108,9 @@ This index links to explanations where they first appear. It will grow as chapte
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
 | Square | [A rectangle with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#square) |
 | Square unit; unit square | [Area unit built from a unit-length square](../chapters/foundations/06-area-and-square-units.md#square-unit) |
+| Solid; surface; surface area | [Occupied three-dimensional region and its boundary](../chapters/measurement/04-solids-nets-and-prisms.md#solid-vocabulary) |
+| Sphere; ball; hemisphere; half-ball | [Fixed-radius spatial surface versus its enclosed region and half-region](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#sphere-ball) |
+| Surface development | [Flat layout of surface pieces after admissible cutting and flattening](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#surface-development) |
 | Square of a number; principal square root | [Self-product and its non-negative inverse](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
@@ -103,5 +119,6 @@ This index links to explanations where they first appear. It will grow as chapte
 | Triangle inequality, strict | [Each positive side is shorter than the sum of the other two](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) |
 | Triangulation; vertex triangulation | [An internal triangle partition with no extra vertices](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation) |
 | Vertically opposite angles | [Opposite sectors at a crossing, with opposite ray pairs](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#vertically-opposite) |
+| Volume | [Occupied space measured in cubic units, with explicit measurement properties](../chapters/measurement/04-solids-nets-and-prisms.md#volume-units) |
 
 Points, lines and planes are introduced through descriptions rather than definitions built from simpler geometric objects. [F04](../chapters/foundations/04-mathematical-statements-and-reasoning.md#axiom) explains their role as primitive objects in the geometry.

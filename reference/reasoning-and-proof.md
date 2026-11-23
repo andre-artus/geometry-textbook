@@ -119,3 +119,11 @@ The optional [√2 argument](../solutions/measurement/02-pythagoras-and-its-conv
 [M03's finite polygon identity](../chapters/measurement/03-measuring-circles.md#disk-area), area = perimeter × apothem / 2, is a proved area sum. Its passage to the disk uses explicitly accepted limiting facts. Increasingly convincing drawings alone do not prove convergence or permit replacing a finite polygon by a circle without explanation.
 
 Exact answers such as 2√13 or 14π and rounded decimals have different meanings. Bounds and squared-value checks can reveal errors, but practical approximation is not a substitute for a general proof. Domain endpoints matter too: at a full turn the radii cease to be exposed boundary, so the ordinary-sector perimeter formula needs its stated restriction.
+
+## Spatial models, views and exposed boundaries
+
+[M04](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) explicitly accepts the spatial perpendicular/plane facts it needs. Perspective screen angles are not premises about spatial angles. Likewise a connected set of six squares is not necessarily a cube net; its folding adjacency must close correctly. The [stack-view counterexample](../chapters/measurement/04-solids-nets-and-prisms.md#views) shows that even three unlabelled silhouettes can leave different internal cube counts possible.
+
+The [right-prism volume argument](../chapters/measurement/04-solids-nets-and-prisms.md#right-prism-measurement) extends a finite base partition through a common height. [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#solid-measurement-foundations) then distinguishes accepted Cavalieri comparison, accepted pyramid/cone volume factors and accepted curved-surface facts. Equal base areas at one level are not the all-level hypothesis of Cavalieri's principle. A proof of surface area is not a proof of a volume formula.
+
+For [composite solids](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#composite-solids), add occupied volumes while omitting zero-volume interfaces. Surface area instead follows the exposed boundary: a shared disk is internal, while an open pipe has two annular ends and an inner curved wall. Checking the units and naming the pieces makes these different operations visible.

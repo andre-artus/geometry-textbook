@@ -131,8 +131,27 @@ Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portal
 
 The book supplies connected proofs and explicit limiting assumptions rather than reproducing annual revision. This entry assigns no additional introduction grades to trapezium derivations, the chosen dissection/converse proofs, exact-root arguments, sectors, annuli or polygon limits. Check those treatments individually before claiming an earliest CAPS placement.
 
+<a id="solid-measurement"></a>
+## Solids, nets and spatial measurement
+
+Senior Phase source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), printed pp. 116 and 148. The notes distinguish the named comparisons and nets from earlier work with familiar solids.
+
+| Specific treatment | CAPS grade | Location | Book chapter |
+| --- | --- | --- | --- |
+| Name and compare the five Platonic solids, including face/edge/vertex counts | 8 | p. 116, explicitly distinguished from Grade 7 | [M04](../chapters/measurement/04-solids-nets-and-prisms.md#platonic-solids) |
+| Cylinder nets and revised solid properties | 9 | p. 148, specified as a development from Grade 8 | [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cylinder) |
+
+Further Education and Training source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 10 Term 3, printed p. 28.
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Revise right-prism/cylinder surface area and volume | 10, revision rather than introduction | [M04](../chapters/measurement/04-solids-nets-and-prisms.md#right-prism-measurement), [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cylinder) |
+| Measure spheres, right pyramids, right cones and composites | 10 | [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md) |
+
+The Grade 10 source restricts pyramid bases there to squares or equilateral triangles. The book's general base-area notation and wider explanations are not a claim that every variant is prescribed. Earlier first recognition, cubic-unit/capacity introductions, view reconstruction, Cavalieri's principle and the book's particular proofs remain unassigned here pending their own audits.
+
 ## Coverage still to verify
 
-As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, and to symmetry, transformations, solids, nets and volume. The angle and measurement entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.
+As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition and elementary spatial measurement, and to symmetry and transformations. The angle and measurement entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.
 
 Each chapter should use a short linked note, with the source detail kept here. Example format: **CAPS reference: explicit definitions — Grade 7**. The reference is optional reading, while the definitions and prerequisites remain part of the textbook itself.

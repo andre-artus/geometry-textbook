@@ -112,7 +112,7 @@ Source for the following entries: [DBE, CAPS Mathematics Grades 10–12](https:/
 | Right-triangle sine, cosine and tangent ratios | 10 | Grade 10, Term 1, Trigonometry | T01 |
 | Circle theorems and their proofs | 11 | Grade 11, Term 3, Euclidean Geometry; printed p. 34 | O01–O04 |
 | Sine, cosine and area rules, with proofs | 11 | Grade 11, Term 3, Trigonometry | T04 |
-| General circle equation and tangent equations | 12 | Grade 12, Term 2, Analytical Geometry; printed p. 47 | K04–K05 |
+| General circle equation and tangent equations | 12 | Grade 12, Term 2, Analytical Geometry; printed p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
 | Formal proofs of triangle proportionality and similarity results | 12 | Grade 12, Term 3, Euclidean Geometry | S01–S03 |
 
 Similarity therefore needs separate notes for investigated criteria and the later proof treatment. The book may develop a proof earlier in its own logical sequence when the prerequisites have been established.
@@ -192,8 +192,8 @@ Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portal
 | Specific treatment | CAPS grade | Book chapter |
 | --- | --- | --- |
 | Describe and perform translations, reflections and rotations of figures on squared paper | 7, specified setting rather than a verified earliest informal introduction | [X01](../chapters/transformations/01-isometries.md) |
-| Transform points/triangles using coordinates, including axis reflections, translations and rotations about the origin | 8 | Planned K05, after coordinates |
-| Extend coordinate work to reflection in y = x and identify motions from image coordinates | 9 | Planned K05 |
+| Transform points/triangles using coordinates, including axis reflections, translations and rotations about the origin | 8 | [K05](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) |
+| Extend coordinate work to reflection in y = x and identify motions from image coordinates | 9 | [K05](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#mirror-coordinate-rules) |
 
 X01 deliberately gives geometric point rules before coordinate formulas. X02's inverse-order proof, parallel/intersecting-mirror composition theorems, invariant-set distinction, glide reflections and three-point determination theorem are not assigned verified first-introduction grades. Do not infer a school grade for those proofs from the earlier placement of elementary motion activities. Earlier informal motion recognition and the book's signed-position/turn bridge remain unassigned here.
 
@@ -237,6 +237,18 @@ Further Education and Training source: [DBE, CAPS Mathematics Grades 10–12](ht
 | Circle with any centre and tangent equation at a circle point | 12, Term 2; p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
 
 These are specified treatments, not a single introduction date for all line/circle ideas. K03's dilation-based slope proof, its Pythagorean perpendicularity proof, and the optional foot-distance formula are not individually dated here. K04 supplies quadratic/completing-square bridges before using them; this note does not date those algebra concepts. Its all-points tangent proof, centre/point/empty classification, two-circle reduction and external-tangent challenge likewise remain unassigned as particular proof treatments. Trigonometric inclination of a line is deferred until the trigonometric prerequisites are available.
+
+<a id="coordinate-rules-and-proofs"></a>
+## Coordinate transformations and proof workshop
+
+Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), §3.4, printed p. 29, with Grade 8 clarification on p. 115. The [earlier transformation entries](#transformations-treatment) distinguish squared-paper motions from coordinate rules.
+
+| Specific treatment | CAPS placement | Book chapter |
+| --- | --- | --- |
+| Transform points/triangles by axis reflections, translations and rotations about the origin using coordinates | 8, specified coordinate treatment | [K05 rigid-motion rules](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) |
+| Extend coordinate reflections to y = x and identify transformations from coordinates | 9 | [K05 mirror rules](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#mirror-coordinate-rules) |
+
+The book's arbitrary-centre formulas, general reflection challenge, parameterised coordinate proofs, independent midpoint bridge, centroid formula and image-locus substitutions are not individually assigned first-introduction grades here. Positive dilation and scale have separately scoped [similarity](#similarity-treatment) and [scale](#midpoints-and-scale) notes; these do not date every general-centre coordinate formula. K05 derives right-angle rotations only; arbitrary-angle formulas remain deferred until trigonometric identities. The curriculum-neutral sequence follows mathematical prerequisites throughout.
 
 ## Coverage still to verify
 

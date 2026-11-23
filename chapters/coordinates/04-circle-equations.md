@@ -229,4 +229,4 @@ E4. Find the tangent to x² + y² = 25 at (−3, 4).
 
 [Exit answers](../../solutions/coordinates/04-circle-equations.md#exit-check).
 
-**Next planned instalment:** K05, coordinate proofs and transformation rules. It has not yet been written; see the [roadmap](../../CURRICULUM.md).
+**Next:** [K05 — coordinate proofs and transformation rules](05-coordinate-proofs-and-transformation-rules.md).

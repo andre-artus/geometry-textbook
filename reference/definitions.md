@@ -72,6 +72,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Exterior angle of a triangle; remote interior angles | [An ordinary side-extension angle and the interiors at the other vertices](../chapters/angles/03-triangle-angle-theorems.md#triangle-exterior-angle) |
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
 | Fixed point; identity transformation | [A point left in place; the rule leaving every point in place](../chapters/transformations/01-isometries.md#fixed-point) |
+| Fraction point of a segment | [A point at a stated whole-segment fraction from a chosen endpoint](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#division-points) |
 | Geometric mean | [For positive u and v, the number √(uv)](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#geometric-mean) |
 | Glide reflection | [Reflection followed by a non-zero translation parallel to its mirror](../chapters/transformations/02-composing-transformations.md#glide-reflection) |
 | Graph of a coordinate condition | [The complete set of points satisfying the condition](../chapters/coordinates/01-the-cartesian-plane.md#coordinate-graph) |
@@ -81,6 +82,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Height of a solid; perpendicular to a plane | [Perpendicular base-plane separation and spatial starting facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) |
 | Hypotenuse; legs | [The side opposite a right angle and the other two sides](../chapters/congruence/02-triangle-congruence-criteria.md#rhs) |
 | If and only if | [Both directions of an implication](../chapters/foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if) |
+| Image of a set | [The images of all points of the original set](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#image-loci) |
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
 | Included angle; included side | [The angle between two sides; the side joining two angle vertices](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
 | Integers; signed positions | [Positive and negative ruler values, zero, and integer/fractional positions](../chapters/coordinates/01-the-cartesian-plane.md#signed-numbers) |
@@ -116,6 +118,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Parallelogram | [A quadrilateral with both pairs of opposite sides parallel](../chapters/foundations/03-figures-and-classification.md#parallelogram) |
 | Perpendicular lines | [Lines intersecting at a right angle](../chapters/foundations/02-angles-and-directions.md#perpendicular) |
 | Perpendicular foot | [The point where a perpendicular from P meets the specified line](../chapters/congruence/04-straightedge-and-compass-constructions.md#perpendicular-foot) |
+| Parameter in a coordinate proof | [A free number describing a family subject to stated restrictions](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#coordinate-choices) |
 | Perimeter; outer perimeter; total boundary length | [Which boundary lengths to count](../chapters/foundations/05-length-and-perimeter.md#perimeter) |
 | Plane | [An intuitive description of an unbounded flat surface](../chapters/foundations/02-angles-and-directions.md#plane) |
 | Pi, π | [The accepted universal circumference-to-diameter ratio](../chapters/measurement/03-measuring-circles.md#pi-circumference) |

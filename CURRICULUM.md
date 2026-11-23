@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K04 are complete: Parts I–VI and the first four chapters of Part VII, thirty-two chapters with exercises, solutions and 138 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04 and K01–K05 are complete: Parts I–VII, thirty-three chapters with exercises, solutions and 146 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -100,7 +100,7 @@ Folder: `coordinates`.
 | K02 | **[Distance and midpoint](chapters/coordinates/02-distance-and-midpoint.md)** — distance from Pythagoras, midpoint from geometric parallel cuts, missing endpoints, multiple/no solutions, unit checks and coordinate proofs. | K01, M02, S03, C03 |
 | K03 | **[Slope, straight lines and intersections](chapters/coordinates/03-slope-lines-and-intersections.md)** — constant-slope and whole-line equations, proved parallel/perpendicular tests, systems and foot distances with exceptional cases. | K02, S01, X01, M02, C05; equation bridge included |
 | K04 | **[Circle equations](chapters/coordinates/04-circle-equations.md)** — distance loci, completing squares, quadratic formula, line/circle and circle/circle systems, tangent-radius equivalence and tangent equations. | K03, K02, F03, M02, C05; quadratic bridge included |
-| K05 | Coordinate proofs and transformation rules — choose coordinates efficiently; express earlier transformations algebraically; compare synthetic and analytic arguments. | K04, X03, C03, S02 |
+| K05 | **[Coordinate proofs and transformation rules](chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md)** — derive rigid-motion/dilation rules; retain general parameters and exceptions; independently justify midpoint averages, prove centroid concurrency and the rectangle test; find image equations by inverse substitution. | K04, X03, C03, S01; S03 for comparison |
 
 Reasoning focus: turning a geometric condition into an equation, keeping exceptional cases visible and choosing coordinates without assuming the desired result.
 

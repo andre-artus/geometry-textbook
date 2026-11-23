@@ -310,3 +310,17 @@ Absolute-value bars differ from the parallel symbol ∥. SVG axes use mathematic
 | (p − h)(x − p) + (q − k)(y − q) = 0 | Tangent equation derived from the perpendicular radius, with vertical/horizontal cases included. For an origin circle it is px + qy = r². |
 
 Two linear equations may be different strings but have the same graph. Likewise subtracting two circle equations supplies a line condition while retaining an original circle equation. A cancellation to 0 = 0 does not remove that remaining geometric condition. The named [secant/tangent definitions](../chapters/coordinates/04-circle-equations.md#tangent-secant) concern a complete infinite line, not just a drawn segment.
+
+## Coordinate motion and proof conventions
+
+| Notation | Meaning and conditions |
+| --- | --- |
+| P(x, y) → P′(x′, y′) | Original and image point/coordinates; a prime marks an image here, not a derivative. |
+| $x_A$, $y_A$; $x_H$, $y_H$ | Horizontal/vertical coordinates of the named point. The subscript is a point name, not a multiplication. |
+| Translation by (a, b) | Signed changes: x′ = x + a, y′ = y + b. The pair describes displacement, not an absolute point position. |
+| H(h, k); λ > 0 | Chosen centre and positive scale factor “lambda”; k is a coordinate in this context. D(H, λ) sends (x, y) to (h + λ(x − h), k + λ(y − k)). |
+| b > 0, v > 0, u any real | General triangle/parallelogram frame in [K05](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#coordinate-choices). The apex/offset need not project inside the base. |
+| t; AP : PB | A fraction 0 ≤ t ≤ 1 from A to B gives $P((1-t)x_A+tx_B,\,(1-t)y_A+ty_B)$. For interior P the part ratio is t : (1 − t), not simply t. |
+| x, y written in terms of x′, y′ | Express the old coordinates using an invertible rule's inverse; for translation (a, b), x = x′ − a and y = y′ − b. Substitute these into the original locus equation to find its image. |
+
+[K05's derivations](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) explain the signs and centres. Its centroid calculation uses ordinary arithmetic separately on coordinate numbers; no vector arithmetic is assumed. Arbitrary-angle rotation formulas await trigonometric identities.

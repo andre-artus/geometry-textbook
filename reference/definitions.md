@@ -22,6 +22,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Auxiliary line | [An extra line whose construction and properties support a proof](../chapters/angles/03-triangle-angle-theorems.md#auxiliary-line) |
 | Axiom; postulate | [An accepted starting statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#axiom) |
 | Bisect a segment; perpendicular bisector | [Divide at the midpoint; the perpendicular line through it](../chapters/congruence/01-congruence-and-correspondence.md#perpendicular-bisector) |
+| Bounded figure; periodic pattern | [A figure inside a finite circle; an infinite pattern with non-zero translation symmetry](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#periodic-pattern) |
 | Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
 | Centroid | [The common point of a triangle's three medians, with proved 2 : 1 division](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#centroid) |
 | Circle | [Points at a fixed positive distance from a centre](../chapters/foundations/03-figures-and-classification.md#circle) |
@@ -86,6 +87,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Length addition | [Accepted rule for adjacent non-overlapping intervals](../chapters/foundations/05-length-and-perimeter.md#length-addition) |
 | Line | [An intuitive description of a straight object continuing in both directions](../chapters/foundations/01-points-lines-segments-rays.md#line) |
 | Line segment; segment | [Part of a line with two endpoints](../chapters/foundations/01-points-lines-segments-rays.md#segment) |
+| Line symmetry; mirror axis; rotational symmetry | [Reflections or rotations preserving the whole figure](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#line-rotational-symmetry) |
 | Linear pair; outer arms | [Adjacent angles whose outer arms are opposite rays](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#linear-pair) |
 | Locus; loci | [The complete set of points satisfying a stated condition](../chapters/congruence/05-why-constructions-work-and-loci.md#locus) |
 | Measurement resolution; accuracy | [Instrument interval size, closeness and the limits of a reading](../chapters/foundations/05-length-and-perimeter.md#measurement-precision) |
@@ -121,7 +123,9 @@ This index links to explanations where they first appear. It will grow as chapte
 | Regular polygon | [Equal side lengths and equal interior angles](../chapters/foundations/03-figures-and-classification.md#regular-polygon) |
 | Rhombus | [A parallelogram with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#rhombus) |
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
+| Rotational order | [Number of distinct rotational symmetries about a centre, including identity once](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#rotational-order) |
 | Similar solids; spatial dilation | [Spatial rigid motions and positive centre-ray dilations](../chapters/similarity/04-length-area-and-volume-scale.md#spatial-dilation) |
+| Similarity transformation | [A whole-plane composition of rigid motions and positive dilations](../chapters/transformations/03-similarity-transformations.md#similarity-transformation) |
 | Square | [A rectangle with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#square) |
 | Similar figures; similarity | [Whole-figure matching by rigid motions and positive dilations](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
 | Square unit; unit square | [Area unit built from a unit-length square](../chapters/foundations/06-area-and-square-units.md#square-unit) |
@@ -130,6 +134,8 @@ This index links to explanations where they first appear. It will grow as chapte
 | Surface development | [Flat layout of surface pieces after admissible cutting and flattening](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#surface-development) |
 | Square of a number; principal square root | [Self-product and its non-negative inverse](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
+| Symmetry | [An isometry mapping the complete specified figure onto itself](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#symmetry) |
+| Tessellation; edge-to-edge tiling; regular tessellation | [Whole-plane tiles without gaps or interior overlap, with stated edge and polygon restrictions](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#tessellation) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
 | Transformation; image; preimage | [A point rule, its output point and an input giving that output](../chapters/transformations/01-isometries.md#transformation-image) |
 | Transversal | [A line meeting two other lines at distinct points](../chapters/angles/02-parallel-lines-and-transversals.md#transversal) |

@@ -190,4 +190,4 @@ E4. A square's vertex set is invariant under a 90° rotation about its centre. I
 
 [Exit answers](../../solutions/transformations/02-composing-transformations.md#exit-check).
 
-**Next planned batch:** X03–X04, similarity transformations, symmetry, patterns and tessellations. These chapters have not yet been written; see the [roadmap](../../CURRICULUM.md).
+[Next: similarity transformations](03-similarity-transformations.md).

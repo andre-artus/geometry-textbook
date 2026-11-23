@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–V and the first two transformation chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X02 are complete: twenty-six chapters with matching solutions and 105 SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–VI complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X04 are complete: twenty-eight chapters with matching solutions and 116 SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -35,6 +35,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [S04: length, area and volume scale](chapters/similarity/04-length-area-and-volume-scale.md): measure factors, spatial similarity, pyramid/cone/ball volume proofs, inverse factors and scale drawings/models.
 - [X01: isometries](chapters/transformations/01-isometries.md): precise translation/reflection/rotation rules, image constructions, fixed points, candidate motion checks and geometric invariants.
 - [X02: composing transformations](chapters/transformations/02-composing-transformations.md): order and inverses, parallel/intersecting-mirror proofs, invariant sets, glide reflections and three-point determination.
+- [X03: similarity transformations](chapters/transformations/03-similarity-transformations.md): factor products/inverses, scale and isometry separation, reciprocal-centre translations, centre changes and verified correspondence.
+- [X04: symmetry, patterns and tessellations](chapters/transformations/04-symmetry-patterns-and-tessellations.md): exact symmetry counts, a regular-polygon central-fan proof, finite/infinite patterns, regular tilings and constructive triangle/square–octagon examples.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -60,4 +62,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Complete Part VI with X03–X04: similarity transformations, symmetry, patterns and tessellations. These will combine the proved dilation and isometry properties, then distinguish exact symmetry from visual repetition. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Begin Part VII with K01–K02: the Cartesian plane, signed coordinates, distance and midpoint. These will connect the earlier synthetic geometry to algebraic descriptions, with the needed number/equation refreshers. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

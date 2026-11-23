@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X02 are complete: Parts I–V and the first two chapters of Part VI, twenty-six chapters with exercises, solutions and 105 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04 and X01–X04 are complete: Parts I–VI, twenty-eight chapters with exercises, solutions and 116 SVG diagrams. Every other chapter is planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -85,8 +85,8 @@ Folder: `transformations`.
 | --- | --- | --- |
 | X01 | **[Isometries](chapters/transformations/01-isometries.md)** — precise point rules and constructions for translations, reflections and rotations; fixed points, candidate-motion checks and line/midpoint/parallel invariants. | C01, C05, F02; M02 for a displacement check |
 | X02 | **[Composing transformations](chapters/transformations/02-composing-transformations.md)** — order, inverses, reflection-pair proofs, invariant sets, glide reflections and three-point determination. | X01, C05; signed-position/turn bridge included |
-| X03 | Similarity transformations — dilations and combinations with isometries; correspondence and scale. | X02, S01, S04 |
-| X04 | Symmetry, patterns and tessellations — line/rotational symmetry and geometric pattern arguments. | X02, A04, F03 |
+| X03 | **[Similarity transformations](chapters/transformations/03-similarity-transformations.md)** — factor/inverse rules, scale-isometry separation, different-centre effects, centre change and determination. | X02, S01, S03, S04 |
+| X04 | **[Symmetry, patterns and tessellations](chapters/transformations/04-symmetry-patterns-and-tessellations.md)** — regular-polygon central fan and symmetry counts, bounded/infinite patterns, regular tiling classification and global constructions. | X02, A04, C03, C05, F03 |
 
 This part develops the elementary rigid motions used in C01. Coordinate rules are supplied in K05 after coordinates have been introduced.
 

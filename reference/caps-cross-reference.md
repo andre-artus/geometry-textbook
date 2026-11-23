@@ -197,6 +197,17 @@ Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portal
 
 X01 deliberately gives geometric point rules before coordinate formulas. X02's inverse-order proof, parallel/intersecting-mirror composition theorems, invariant-set distinction, glide reflections and three-point determination theorem are not assigned verified first-introduction grades. Do not infer a school grade for those proofs from the earlier placement of elementary motion activities. Earlier informal motion recognition and the book's signed-position/turn bridge remain unassigned here.
 
+<a id="symmetry-and-tiling"></a>
+## Symmetry, patterns and tessellation
+
+Source: [DBE, CAPS Mathematics Grades 4–6](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20IP%20%20MATHEMATICS%20GR%204-6%20web.pdf?ver=2015-01-27-161430-553), Grade 4 Term 4, §3.4, printed p. 116. It specifies packing plane shapes into tiling patterns, including some with line symmetry, and describing patterns in familiar settings. That Grade 4 activity does not require generating the pattern by reflecting, translating or rotating one traced shape.
+
+| Specific treatment | CAPS placement verified here | Book chapter |
+| --- | --- | --- |
+| Pack plane shapes to make tessellating patterns and describe their line symmetry | 4, specified activity; earliest precursor across earlier phases not audited | [X04](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#tessellation) |
+
+The book connects those earlier visual activities to exact symmetry definitions and proofs suitable for an older reader. No verified first-introduction grade is assigned here to rotational-order counts, the regular-polygon central-fan proof, the three regular-tessellation classification, boundedness arguments, the every-triangle construction or the square–octagon construction. These proof treatments extend beyond the cited practical activity. X03's similarity-composition and centre-change results also remain unassigned; existing [similarity notes](#similarity-treatment) date different treatments separately.
+
 ## Coverage still to verify
 
 As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, elementary spatial measurement and informal motions, and to the particular symmetry treatments. The angle, measurement and transformation entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.

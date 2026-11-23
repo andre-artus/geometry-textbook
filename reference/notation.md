@@ -260,3 +260,16 @@ The four-vertex notation [A,B,C,A₁] in S04 names a tetrahedral solid. The thre
 | α; θ; 2θ − α | Turn bearings in degrees | In the [intersecting-mirror proof](../chapters/transformations/02-composing-transformations.md#intersecting-reflections), CCW is positive, CW negative; bearings differing by 360° name the same ray. Ordinary smaller angle sizes remain non-negative. |
 
 Equality of transformations means equality of their image rules **at every point**. [Three non-collinear agreements](../chapters/transformations/02-composing-transformations.md#three-point-determination) determine a rule only when the compared transformations are already known isometries. A fixed point condition f(P) = P is different from an invariant length, invariant area or invariant set.
+
+## Similarity compositions, symmetry and tiling
+
+| Notation | Meaning and conditions |
+| --- | --- |
+| D(O, k); $D_{O,k}$ | Positive dilation about O with k > 0. O is part of the rule, not recoverable from the factor alone. |
+| F(O) | The image of a dilation centre under isometry F. In F ∘ D(O, k) = D(F(O), k) ∘ F, the centre moves when the order changes. |
+| H = f ∘ D(O, 1/k) | The isometry obtained by first removing f's length factor; f = H ∘ D(O, k). The chosen O need not be fixed by f. |
+| n; θ in symmetry counts | n is a regular polygon's number of sides; θ = 360°/n is its least positive symmetry turn. Rotational order counts identity once. |
+| α; n; q in regular tilings | α = (n − 2)180°/n is a regular n-gon's corner angle, and q is the integer number of whole corners at a vertex. The condition is qα = 360°. |
+| L; x in corner cutting | Original square-grid side L and positive cut leg x, chosen with L = (2 + √2)x. Each new square/octagon edge has length √2x. |
+
+In [X04](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#symmetry), f(S) = S includes any markings explicitly belonging to the figure. Reference letters on a diagram do not constrain its symmetry unless declared permanent labels. A finite cropped image and its stated infinite continuation are different objects; the continuation rule supplies the pattern beyond the crop.

@@ -225,3 +225,19 @@ Dimensions check the formulas: Bh is volume, while ph and πrl are areas. **1 m 
 In a [parallel ray fan](../chapters/similarity/02-similarity-criteria-and-parallel-division.md#parallel-intercepts), q = OB₃/OA₃ is a constant comparison between the two rays. In the converse section q instead names AD/DB. These are local uses with stated meanings, not a requirement that one q value govern unrelated problems. A [1 : 50 drawing scale](../chapters/similarity/01-similarity-and-enlargement.md#similarity-relation) compares drawing/actual lengths in matching units.
 
 The proof order is **area lemma → dilation properties → AA → further criteria and division theorems**. No new similarity axiom is accepted in S01–S02. The [theorem register](theorems.md) records the earlier Euclidean, area and congruence facts used in that derivation.
+
+## Midpoints, medians and measure factors
+
+| Notation | Meaning and conditions |
+| --- | --- |
+| D, E, F; G in S03 | In the centroid sections D, E, F are the midpoints opposite A, B, C; G is the centroid. These labels are reset after the first section's midpoint configuration. |
+| GDE ∼ GAB | Ordered crossed-triangle match G ↔ G, D ↔ A, E ↔ B in the [centroid proof](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#centroid). |
+| a, b, c; p, q, h | In the [right-altitude section](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#right-altitude-relations), a = BC, b = CA, c = AB, p = AH, q = HB, h = CH; C is right and c = p + q. |
+| k²; k³ | The square and cube of the positive length factor k; corresponding area and volume factors in [S04](../chapters/similarity/04-length-area-and-volume-scale.md#solid-scale-laws). |
+| ∛u; $\sqrt[3]{u}$ | The [positive cube root](../chapters/similarity/04-length-area-and-volume-scale.md#cube-root) for u > 0; unlike √u, it undoes cubing. |
+| t²B | A pyramid/cone section area at apex-to-section fraction t of the full height; B is base area. Here 0 ≤ t ≤ 1. |
+| z; x in the hemisphere proof | z is height **above the base plane**, x the section radius; x² + z² = r². This height convention differs from t measured from a pyramid's apex. |
+| T₁, T₂, T₃; A₁, B₁, C₁ | Subscripts identify the three tetrahedra and upper prism vertices in [the volume proof](../chapters/similarity/04-length-area-and-volume-scale.md#pyramid-cone-volume-proof). They are labels, not multiplication. |
+| 1 : n | [Drawing/model length to actual corresponding length](../chapters/similarity/04-length-area-and-volume-scale.md#scale-drawings-models), using the same unit. Actual/model area and volume ratios are n² and n³ when similarity holds. |
+
+The four-vertex notation [A,B,C,A₁] in S04 names a tetrahedral solid. The three-vertex notation [XYZ] in S01–S03 denotes a triangle's area. The local explanation determines which is intended; neither notation asserts that a drawing is to scale.

@@ -165,6 +165,25 @@ Formal-proof source: [DBE, CAPS Mathematics Grades 10–12](https://www.educatio
 
 Thus **Grade 12 dates that formal-proof treatment**, not first recognition of similarity. S01–S02 develop the arguments earlier in the book's own dependency route. No separate first-introduction grade is assigned here to each AA/SAS/SSS formulation, the positive-dilation derivation, the exact auxiliary-ray division proof or the particular counterexamples.
 
+<a id="midpoints-and-scale"></a>
+## Midpoints, medians, right-triangle relationships and scale
+
+Formal-proof source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 12 Term 3, printed p. 48 (PDF page 53).
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Midpoint theorem in the formal proof of parallel proportional division | 12, formal proof rather than first informal use | [S03](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#midpoint-theorem) |
+| Pythagoras proved using similar triangles | 12, specified proof method | [S03](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#right-altitude-relations) |
+
+Scale source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20SP%20%20MATHEMATICS%20GR%207-9.pdf?ver=2015-01-27-160141-373), §3.4, printed p. 29, confirmed by the Grade 8 clarification at p. 115. Grade 7's listed squared-paper enlargements compare shape and size; Grade 8 explicitly uses proportions for area and perimeter effects. The [FET source](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 10 Term 3, printed p. 28, asks for effects on volume/surface area when any dimension is multiplied by a constant factor.
+
+| Specific treatment | CAPS grade | Book chapter |
+| --- | --- | --- |
+| Proportional effects of enlargement/reduction on plane area and perimeter | 8 | [S04](../chapters/similarity/04-length-area-and-volume-scale.md#area-scale) |
+| Effects of dimension changes on volume and surface area | 10 | [S04](../chapters/similarity/04-length-area-and-volume-scale.md#solid-scale-laws) |
+
+The Grade 10 dimension-change wording includes changes that need not preserve similarity. S04 distinguishes changing one dimension from scaling every dimension together. This cross-reference does not claim that the book's spatial-dilation proof, centroid concurrency, six-area partition, geometric-mean identities, hypotenuse-median converse, cube-root bridge or Cavalieri volume proofs each have a verified first-introduction grade. Those remain unassigned/enrichment until individually checked.
+
 ## Coverage still to verify
 
 As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition and elementary spatial measurement, and to symmetry and transformations. The angle and measurement entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.

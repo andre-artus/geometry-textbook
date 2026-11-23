@@ -28,6 +28,8 @@ The right-prism proof used a finite partition. Curved surfaces and general pyram
 
 > **Accepted volume fact E-V3 — pyramids and cones.** A pyramid with base area B and perpendicular height h has volume Bh/3. A cone with disk base area B and perpendicular height h also has volume Bh/3. The general one-third factor is accepted here; it is not proved just by drawing one pyramid in a prism. Similarity later explains cross-section scaling, but is not silently used as an earlier prerequisite.
 
+**Later proof:** [S04, T-S04-04](../similarity/04-length-area-and-volume-scale.md#pyramid-cone-volume-proof) now derives both formulas from section-area scaling, a three-tetrahedron prism partition and accepted Cavalieri. Read it after similarity; M05's first reading may use the explicit acceptance above.
+
 > **Accepted surface facts E-SM1.** Cutting a right circular cylinder along a joining straight line allows its lateral surface to unroll into a rectangle without stretching. A right circular cone's lateral surface similarly develops into a circular sector. These developments preserve surface area, and the sector's joining arc equals the cone base circumference.
 
 <a id="surface-development"></a>
@@ -116,6 +118,8 @@ The development's degree reading is **θ = 360r/l**, from its arc fraction. This
 Ordinary phrases such as “volume of a sphere” mean the enclosed ball volume. State whether a hemisphere question asks for curved area alone or the complete boundary of a half-ball. A sphere has no flat polygonal faces or polyhedron edges.
 
 > **Accepted sphere formulas E-SM2.** A radius-r sphere has surface area **S = 4πr²**, and its enclosed ball has volume **V = 4πr³/3**. We accept these formulas here. No finite flat net or outline drawing is presented as their proof.
+
+**Later proof:** [S04, T-S04-05](../similarity/04-length-area-and-volume-scale.md#ball-volume-proof) now proves the **ball volume** by Cavalieri after proving cone volume. The sphere's **surface area remains accepted**; the volume comparison does not establish it.
 
 Reflection symmetry and finite additivity give half the ball volume, **2πr³/3**. The hemispherical curved area is **2πr²**; adding its exposed disk base gives complete half-ball surface area **3πr²**.
 

@@ -186,4 +186,4 @@ E4. What lengths result from dividing a 20 cm segment in ratio 3 : 2?
 
 [Check the exit answers](../../solutions/similarity/02-similarity-criteria-and-parallel-division.md#exit-check).
 
-**Next planned batch:** S03–S04, midpoints, medians, right-triangle relationships and length/area/volume scale laws. These chapters have not yet been written. See the [roadmap](../../CURRICULUM.md).
+[Next: midpoints, medians and right triangles](03-midpoints-medians-and-right-triangles.md).

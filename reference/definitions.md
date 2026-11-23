@@ -23,6 +23,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Axiom; postulate | [An accepted starting statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#axiom) |
 | Bisect a segment; perpendicular bisector | [Divide at the midpoint; the perpendicular line through it](../chapters/congruence/01-congruence-and-correspondence.md#perpendicular-bisector) |
 | Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
+| Centroid | [The common point of a triangle's three medians, with proved 2 : 1 division](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#centroid) |
 | Circle | [Points at a fixed positive distance from a centre](../chapters/foundations/03-figures-and-classification.md#circle) |
 | Central angle; sector | [An angle at the circle centre; the region bounded by two radii and the chosen arc](../chapters/measurement/03-measuring-circles.md#central-angle-sector) |
 | Circumference; disk | [Boundary length and the region including the interior](../chapters/foundations/03-figures-and-classification.md#circle-parts) |
@@ -30,12 +31,14 @@ This index links to explanations where they first appear. It will grow as chapte
 | Co-interior; same-side interior angles | [Interior sectors on the same side of a transversal](../chapters/angles/02-parallel-lines-and-transversals.md#co-interior) |
 | Circumcentre; circumcircle; inscribed triangle | [The unique equal-distance centre and the circle through three triangle vertices](../chapters/congruence/05-why-constructions-work-and-loci.md#circumcentre) |
 | Complementary; supplementary angles | [Measures summing to 90° or 180°, irrespective of position](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#complementary-supplementary) |
+| Concurrent lines | [Three or more lines passing through one point](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#concurrent-lines) |
 | Conjecture | [A proposed claim not yet established](../chapters/foundations/04-mathematical-statements-and-reasoning.md#conjecture) |
 | Congruent figures | [An exact match under elementary rigid motions or their finite combinations](../chapters/congruence/01-congruence-and-correspondence.md#congruence) |
 | Congruence criterion | [Sufficient matching data for existing non-degenerate triangles](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
 | Construction; compass; straightedge | [Finite line/circle procedures and the exact tool model](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-tools) |
 | Cone, right circular; cone slant height | [Disk base, apex above its centre and apex-to-rim length](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cone) |
 | Cross-section | [The region where a cutting plane meets a solid](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cross-section) |
+| Cube root, positive | [The positive number whose cube is the given positive number](../chapters/similarity/04-length-area-and-volume-scale.md#cube-root) |
 | Cube; cuboid | [Equal-edge cuboid; rectangular right prism](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
 | Cubic unit; unit cube | [Volume relative to a cube with unit edge lengths](../chapters/measurement/04-solids-nets-and-prisms.md#volume-units) |
 | Cylinder, right circular | [Equal disk bases with perpendicular joining generators](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cylinder) |
@@ -58,6 +61,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Equiangular and equilateral polygons | [Equality of interior angles versus equality of side lengths](../chapters/angles/04-quadrilateral-and-polygon-angles.md#equiangular-equilateral) |
 | Exterior angle of a triangle; remote interior angles | [An ordinary side-extension angle and the interiors at the other vertices](../chapters/angles/03-triangle-angle-theorems.md#triangle-exterior-angle) |
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
+| Geometric mean | [For positive u and v, the number √(uv)](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#geometric-mean) |
 | Horizontal; vertical | [Orientations relative to a chosen reference](../chapters/foundations/02-angles-and-directions.md#horizontal-vertical) |
 | Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
 | Height of a solid; perpendicular to a plane | [Perpendicular base-plane separation and spatial starting facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) |
@@ -108,6 +112,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Regular polygon | [Equal side lengths and equal interior angles](../chapters/foundations/03-figures-and-classification.md#regular-polygon) |
 | Rhombus | [A parallelogram with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#rhombus) |
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
+| Similar solids; spatial dilation | [Spatial rigid motions and positive centre-ray dilations](../chapters/similarity/04-length-area-and-volume-scale.md#spatial-dilation) |
 | Square | [A rectangle with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#square) |
 | Similar figures; similarity | [Whole-figure matching by rigid motions and positive dilations](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
 | Square unit; unit square | [Area unit built from a unit-length square](../chapters/foundations/06-area-and-square-units.md#square-unit) |

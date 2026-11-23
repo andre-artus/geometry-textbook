@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–IV and the first similarity chapters complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05 and S01–S02 are complete: twenty-two chapters with matching solutions and eighty-three SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–V complete, 23 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05 and S01–S04 are complete: twenty-four chapters with matching solutions and ninety-four SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -31,6 +31,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [M05: cylinders, pyramids, cones and spheres](chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md): perpendicular/slant heights, surface developments, explicit accepted volume/sphere facts and composite boundaries.
 - [S01: similarity and enlargement](chapters/similarity/01-similarity-and-enlargement.md): proportion refresher, area-first parallel ratios, positive dilations, ordered correspondence and a justified AA criterion.
 - [S02: similarity criteria and parallel division](chapters/similarity/02-similarity-criteria-and-parallel-division.md): SAS/SSS and right-triangle tests, division theorem/converse, parallel intervals, exact segment division and indirect/crossed applications.
+- [S03: midpoints, medians and right triangles](chapters/similarity/03-midpoints-medians-and-right-triangles.md): midpoint theorem, centroid concurrency and six equal areas, right-altitude products, a second Pythagoras proof and the hypotenuse-median converse.
+- [S04: length, area and volume scale](chapters/similarity/04-length-area-and-volume-scale.md): measure factors, spatial similarity, pyramid/cone/ball volume proofs, inverse factors and scale drawings/models.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -56,4 +58,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Continue Part V with S03–S04: midpoints, medians, right-triangle relationships and length/area/volume scale laws. These will use the proved triangle criteria and proportional division rather than introducing those results as unexplained shortcuts. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Begin Part VI with X01–X02: precise translations, reflections and rotations, followed by composition, order, inverses and fixed points. These develop the rigid motions already used in congruence and similarity. Each batch should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

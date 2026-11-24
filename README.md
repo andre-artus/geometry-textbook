@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–VIII complete; Part IX through T02, 24 November 2026.** The book has 41 completed chapters with matching solutions and 195 SVG diagrams. 7 chapters remain planned.
+**Current edition: Parts I–VIII complete; Part IX through T04, 24 November 2026.** The book has 43 completed chapters with matching solutions and 207 SVG diagrams. 5 chapters remain planned.
 
 ## Start here
 
@@ -50,6 +50,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [O06: circle proof workshop](chapters/circles/06-circle-proof-workshop.md): dependency maps, contact chords, altitude circles, mixed proofs and tangential quadrilaterals.
 - [T01: Right-triangle trigonometry](chapters/trigonometry/01-right-triangle-trigonometry.md): worked examples, proofs and complete practice solutions.
 - [T02: Unit circle and directed angles](chapters/trigonometry/02-unit-circle-and-directed-angles.md): worked examples, proofs and complete practice solutions.
+- [T03: Exact values and identities](chapters/trigonometry/03-exact-values-and-identities.md): worked examples, proofs and complete practice solutions.
+- [T04: General triangle rules](chapters/trigonometry/04-general-triangle-rules.md): worked examples, proofs and complete practice solutions.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -75,4 +77,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Continue with T03–T04: exact values and identities, then general-triangle rules and the ambiguous SSA case.
+Finish Part IX with T05: bearings, heights, spatial sections and measurement bounds, then begin the synthesis chapters.

@@ -154,4 +154,4 @@ E2. Is tangent defined at 270°?
 E3. If α is acute and sin α = 0.6, name the second positive half-turn solution.  
 E4. What is the unit-circle coordinate order?
 
-[Exit answers](../../solutions/trigonometry/02-unit-circle-and-directed-angles.md#exit-check). **Next planned:** T03, exact values and identities; see the [roadmap](../../CURRICULUM.md).
+[Exit answers](../../solutions/trigonometry/02-unit-circle-and-directed-angles.md#exit-check). [Next: exact values and identities](03-exact-values-and-identities.md).

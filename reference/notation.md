@@ -323,7 +323,7 @@ Two linear equations may be different strings but have the same graph. Likewise 
 | t; AP : PB | A fraction 0 ≤ t ≤ 1 from A to B gives $P((1-t)x_A+tx_B,\,(1-t)y_A+ty_B)$. For interior P the part ratio is t : (1 − t), not simply t. |
 | x, y written in terms of x′, y′ | Express the old coordinates using an invertible rule's inverse; for translation (a, b), x = x′ − a and y = y′ − b. Substitute these into the original locus equation to find its image. |
 
-[K05's derivations](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) explain the signs and centres. Its centroid calculation uses ordinary arithmetic separately on coordinate numbers; no vector arithmetic is assumed. Arbitrary-angle rotation formulas await trigonometric identities.
+[K05's derivations](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) explain the signs and centres. Its centroid calculation uses ordinary arithmetic separately on coordinate numbers; no vector arithmetic is assumed. [T03 derives arbitrary-angle rotations](../chapters/trigonometry/03-exact-values-and-identities.md#double-angles) after proving compound identities independently.
 
 ## Chords and circle-angle readings
 
@@ -368,3 +368,7 @@ The [power convention](../chapters/circles/05-products-and-power-of-a-point.md#p
 ## Trigonometric input and inverse notation
 
 sin θ, cos θ and tan θ are function values, with tan θ = sin θ/cos θ only when cos θ ≠ 0. The point on the unit circle is (cos θ, sin θ). [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md#inverse-trig) distinguishes sin⁻¹ from 1/sin; [T02](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#principal-inverses) gives principal inverse ranges and interval-solution rules. DEG and RAD select different angle units. In θ + 360°n or θ + 180°n, n is any integer. Square brackets include interval endpoints; a parenthesis excludes that endpoint. Radians, in the optional bridge, use θ_rad = πθ_deg/180.
+
+## Exact identities and general triangles
+
+sin²θ means (sin θ)². Sec, csc and cot are reciprocal functions with stated domains, not inverse angle readings. [T03](../chapters/trigonometry/03-exact-values-and-identities.md#compound-angles) uses α and β as real angle inputs. For [T04](../chapters/trigonometry/04-general-triangle-rules.md#triangle-notation), a, b, c are opposite A, B, C, K is triangle area and R circumradius. SSA branch subscripts keep each complete angle/side tuple together; values from different branches cannot be mixed.

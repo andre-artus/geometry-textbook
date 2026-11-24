@@ -215,3 +215,7 @@ The [inside product converse](../chapters/circles/05-products-and-power-of-a-poi
 ## Trigonometric definitions before calculator rules
 
 [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md#trig-ratios) uses AA to establish size-independent ratios. A fixed-adjacent-leg argument proves acute monotonicity before inverse readings are treated as unique. [T02](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#standard-position) extends the definitions through signed coordinates while preserving acute values. Axis cases, principal inverse ranges and interval endpoints must be checked separately; a calculator's single output is not automatically the full solution set.
+
+## Identity domains and triangle existence
+
+[T03's chord proof](../chapters/trigonometry/03-exact-values-and-identities.md#compound-angles) establishes cosine difference using a geometric rotation and coordinate distance; the arbitrary-angle coordinate rule is derived afterwards. Cancelling an expression preserves equality only on the original domain. Factoring trigonometric equations keeps zero branches that division might remove. [T04's SSA analysis](../chapters/trigonometry/04-general-triangle-rules.md#ssa-ambiguity) counts positive-ray intersections, with zero roots and angle-sum failures excluded. A principal inverse sine is a candidate, not a triangle-existence theorem.

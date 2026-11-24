@@ -154,6 +154,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Rhombus | [A parallelogram with four equal side lengths](../chapters/foundations/03-figures-and-classification.md#rhombus) |
 | Rigid motion; translation; rotation; reflection | [Distance-preserving movement and its elementary forms](../chapters/congruence/01-congruence-and-correspondence.md#rigid-motion) |
 | Rotational order | [Number of distinct rotational symmetries about a centre, including identity once](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#rotational-order) |
+| Secant, cosecant and cotangent functions | [Reciprocal functions and their denominator restrictions](../chapters/trigonometry/03-exact-values-and-identities.md#identities-domains) |
 | Secant; tangent; point of contact | [A line with two circle points or exactly one, and that unique contact](../chapters/coordinates/04-circle-equations.md#tangent-secant) |
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
 | Similar figures; similarity | [Whole-figure matching by rigid motions and positive dilations](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
@@ -179,6 +180,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Trapezium; trapezoid | [At least one pair of parallel opposite sides in this book](../chapters/foundations/03-figures-and-classification.md#trapezium) |
 | Triangle inequality, strict | [Each positive side is shorter than the sum of the other two](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) |
 | Triangulation; vertex triangulation | [An internal triangle partition with no extra vertices](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation) |
+| Trigonometric identity | [Equality on an explicitly stated input domain, distinguished from an equation](../chapters/trigonometry/03-exact-values-and-identities.md#identities-domains) |
 | Unit circle; general-angle sine and cosine | [Radius-one circle and coordinate definitions](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#standard-position) |
 | Vertically opposite angles | [Opposite sectors at a crossing, with opposite ray pairs](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#vertically-opposite) |
 | Volume | [Occupied space measured in cubic units, with explicit measurement properties](../chapters/measurement/04-solids-nets-and-prisms.md#volume-units) |

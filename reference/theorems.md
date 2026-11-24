@@ -160,6 +160,13 @@ This register lists named results whose proofs have been written. Definitions, s
 | T-T01-02 | [Tangent quotient and complementary-angle relations](../chapters/trigonometry/01-right-triangle-trigonometry.md#trig-ratios) | Ratio definitions and swapping opposite/adjacent legs; denominators positive in the acute setting. |
 | T-T02-01 | [General terminal-ray coordinate ratios](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#standard-position) | Positive dilation to radius one, K02 distance and T01 acute agreement; tangent excludes x = 0. |
 | T-T02-02 | [Periods and half-turn/reflection rules](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#periods-symmetry) | Unit-circle coordinates and geometric full/half turns and reflection; axis zeros establish the least positive periods. |
+| T-T03-01 | [Exact special-angle table](../chapters/trigonometry/03-exact-values-and-identities.md#exact-values) | Isosceles right and bisected equilateral triangles, Pythagoras, T01 ratios and T02 axis values. |
+| T-T03-02 | [Pythagorean, quotient and reciprocal identities](../chapters/trigonometry/03-exact-values-and-identities.md#identities-domains) | Unit-circle equation and explicitly non-zero denominators. |
+| T-T03-03 | [Compound-angle identities](../chapters/trigonometry/03-exact-values-and-identities.md#compound-angles) | K02 distance between unit points, T-T03-02 and a common geometric rotation preserving the chord; sine uses proved quarter-turn/complement rules. |
+| T-T03-04 | [Double angles and arbitrary-angle coordinate rotation](../chapters/trigonometry/03-exact-values-and-identities.md#double-angles) | T-T03-03 substitution and coordinate definitions; origin fixed directly; tangent forms retain their domains. |
+| T-T04-01 | [Triangle area rule](../chapters/trigonometry/04-general-triangle-rules.md#area-rule) | Unit-ray coordinates and M01 base–height theorem, including external feet. |
+| T-T04-02 | [Cosine rule](../chapters/trigonometry/04-general-triangle-rules.md#cosine-rule) | K02 coordinate distance and sin² + cos² = 1; all interior-angle positions covered. |
+| T-T04-03 | [Sine rule and circumradius constant](../chapters/trigonometry/04-general-triangle-rules.md#sine-rule) | T-T04-01, positive sides/interior sines; 2R extension uses O02's diameter and same/opposite-arc angles. |
 
 The first entry is deliberately short: it demonstrates how a general proof makes every dependency visible. The completed register now includes coordinate transformation rules, general analytic proofs, chord relationships, cyclic converses, tangent theorems, product/power results and mixed circle proofs. Definitions and accepted foundations retain their separate roles below.
 

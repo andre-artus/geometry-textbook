@@ -8,7 +8,7 @@
 
 **CAPS reference:** coordinate axis motions and reflection in y = x have separately mapped Grade 8 and Grade 9 treatments. The arbitrary-centre formulas, dependency audit and proof workshop have no single assigned introduction grade. See the [source notes](../../reference/caps-cross-reference.md#coordinate-rules-and-proofs).
 
-Suggested sessions: Sections 1–3 for frames and rigid motions, Sections 4–6 for division and general proofs, then Section 7 for image equations. Right-angle rotation rules are derived here. Arbitrary-angle coordinate rotations await the trigonometric identities in the [later roadmap](../../CURRICULUM.md).
+Suggested sessions: Sections 1–3 for frames and rigid motions, Sections 4–6 for division and general proofs, then Section 7 for image equations. Right-angle rotation rules are derived here. [T03 now derives arbitrary-angle coordinate rotations](../trigonometry/03-exact-values-and-identities.md#double-angles) from the trigonometric identities.
 
 ## Diagnostic — choose your route
 

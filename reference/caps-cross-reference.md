@@ -111,7 +111,7 @@ Source for the following entries: [DBE, CAPS Mathematics Grades 10–12](https:/
 | --- | --- | --- | --- |
 | Right-triangle sine, cosine and tangent ratios | 10 | Grade 10, Term 1, Trigonometry | [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md) |
 | Circle theorems and their proofs | 11 | Grade 11, Term 3, Euclidean Geometry; printed p. 34 | [O01–O04](../chapters/circles/01-chords-and-the-centre.md) |
-| Sine, cosine and area rules, with proofs | 11 | Grade 11, Term 3, Trigonometry | T04 |
+| Sine, cosine and area rules, with proofs | 11 | Grade 11, Term 3, Trigonometry | [T04](../chapters/trigonometry/04-general-triangle-rules.md) |
 | General circle equation and tangent equations | 12 | Grade 12, Term 2, Analytical Geometry; printed p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
 | Formal proofs of triangle proportionality and similarity results | 12 | Grade 12, Term 3, Euclidean Geometry | S01–S03 |
 
@@ -236,7 +236,7 @@ Further Education and Training source: [DBE, CAPS Mathematics Grades 10–12](ht
 | Equations through points and parallel/perpendicular to a given line | 11, Term 1; p. 31 | [K03](../chapters/coordinates/03-slope-lines-and-intersections.md#line-equations) |
 | Circle with any centre and tangent equation at a circle point | 12, Term 2; p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
 
-These are specified treatments, not a single introduction date for all line/circle ideas. K03's dilation-based slope proof, its Pythagorean perpendicularity proof, and the optional foot-distance formula are not individually dated here. K04 supplies quadratic/completing-square bridges before using them; this note does not date those algebra concepts. Its all-points tangent proof, centre/point/empty classification, two-circle reduction and external-tangent challenge likewise remain unassigned as particular proof treatments. Trigonometric inclination of a line is deferred until the trigonometric prerequisites are available.
+These are specified treatments, not a single introduction date for all line/circle ideas. K03's dilation-based slope proof, its Pythagorean perpendicularity proof, and the optional foot-distance formula are not individually dated here. K04 supplies quadratic/completing-square bridges before using them; this note does not date those algebra concepts. Its all-points tangent proof, centre/point/empty classification, two-circle reduction and external-tangent challenge likewise remain unassigned as particular proof treatments. [T02](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#inclination) now derives trigonometric line inclination after the ratio prerequisites.
 
 <a id="coordinate-rules-and-proofs"></a>
 ## Coordinate transformations and proof workshop
@@ -248,7 +248,7 @@ Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portal
 | Transform points/triangles by axis reflections, translations and rotations about the origin using coordinates | 8, specified coordinate treatment | [K05 rigid-motion rules](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) |
 | Extend coordinate reflections to y = x and identify transformations from coordinates | 9 | [K05 mirror rules](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#mirror-coordinate-rules) |
 
-The book's arbitrary-centre formulas, general reflection challenge, parameterised coordinate proofs, independent midpoint bridge, centroid formula and image-locus substitutions are not individually assigned first-introduction grades here. Positive dilation and scale have separately scoped [similarity](#similarity-treatment) and [scale](#midpoints-and-scale) notes; these do not date every general-centre coordinate formula. K05 derives right-angle rotations only; arbitrary-angle formulas remain deferred until trigonometric identities. The curriculum-neutral sequence follows mathematical prerequisites throughout.
+The book's arbitrary-centre formulas, general reflection challenge, parameterised coordinate proofs, independent midpoint bridge, centroid formula and image-locus substitutions are not individually assigned first-introduction grades here. Positive dilation and scale have separately scoped [similarity](#similarity-treatment) and [scale](#midpoints-and-scale) notes; these do not date every general-centre coordinate formula. K05 derives right-angle rotations; [T03](../chapters/trigonometry/03-exact-values-and-identities.md#double-angles) now supplies arbitrary-angle formulas after trigonometric identities. The curriculum-neutral sequence follows mathematical prerequisites throughout.
 
 <a id="chords-and-circle-angles"></a>
 ## Chords and circle angles

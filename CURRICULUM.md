@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The roadmap groups 48 chapters into ten parts. **41 of the 48 chapters are complete, with matching solutions and 195 SVG diagrams. Parts I–VIII and T01–T02 are complete. The remaining chapters are planned.** Planned titles are plain text until their files exist.
+The roadmap groups 48 chapters into ten parts. **43 of the 48 chapters are complete, with matching solutions and 207 SVG diagrams. Parts I–VIII and T01–T04 are complete. The remaining chapters are planned.** Planned titles are plain text until their files exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -127,8 +127,8 @@ Folder: `trigonometry`.
 | --- | --- | --- |
 | T01 | **[Right-triangle trigonometry](chapters/trigonometry/01-right-triangle-trigonometry.md)** — derive sine, cosine and tangent from similarity; inverse functions, calculator use and applications. | S01, M02; calculator bridge |
 | T02 | **[Unit circle and directed angles](chapters/trigonometry/02-unit-circle-and-directed-angles.md)** — directed angles, reference angles, signs and extending the ratios beyond acute angles. | T01, K04 |
-| T03 | Exact values and identities — special angles, sin²θ + cos²θ = 1, reduction relationships, compound/double-angle identities and domain conditions. | T02; radical/algebra bridge |
-| T04 | General triangle rules — derive the sine, cosine and area rules; handle ambiguous SSA cases and choose an appropriate rule. | T03, M01 |
+| T03 | **[Exact values and identities](chapters/trigonometry/03-exact-values-and-identities.md)** — special angles, sin²θ + cos²θ = 1, reduction relationships, compound/double-angle identities and domain conditions. | T02, K02, K05; radical/algebra bridge |
+| T04 | **[General triangle rules](chapters/trigonometry/04-general-triangle-rules.md)** — derive the sine, cosine and area rules; handle ambiguous SSA cases and choose an appropriate rule. | T03, M01, K02, C05; O02 for circumradius extension |
 | T05 | Bearings, heights and spatial geometry — identify useful plane sections, apply general/right-triangle methods and assess measurement uncertainty. | T04, M05, K03 |
 
 T01 can be studied immediately after S01 and M02; finishing the circle-proof part is not a prerequisite for beginning trigonometry.
@@ -160,7 +160,7 @@ Write each short refresher before, or within, the first chapter that needs it. R
 | Signed numbers | [X02, Section 3](chapters/transformations/02-composing-transformations.md#signed-displacements-turns), extended in [K01](chapters/coordinates/01-the-cartesian-plane.md#signed-numbers) | Signed ruler positions/turn sense supplied in X02; K01 supplies ordering, signed changes, absolute value and negative plane coordinates. |
 | Lines and quadratics | [K03, Section 2](chapters/coordinates/03-slope-lines-and-intersections.md#linear-algebra-bridge), [K04, Sections 2–3](chapters/coordinates/04-circle-equations.md#completing-square) | Equivalent rearrangements, substitution/elimination, completing squares, derived quadratic formula/discriminant and admissible solutions supplied. |
 | Calculators and rounding | [T01](chapters/trigonometry/01-right-triangle-trigonometry.md#calculator-bridge) | Degree mode, inverse functions, guard digits and final rounding. |
-| Radical and trig algebra | T03, T04 | Exact values, identities, rearrangement and domain restrictions. |
+| Radical and trig algebra | [T03](chapters/trigonometry/03-exact-values-and-identities.md), [T04](chapters/trigonometry/04-general-triangle-rules.md) | Exact values, identities, rearrangement and domain restrictions. |
 
 ## CAPS information
 

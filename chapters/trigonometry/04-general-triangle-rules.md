@@ -151,4 +151,4 @@ Area uses two sides and their included angle. The cosine rule handles SAS or SSS
 
 E1. State the cosine rule for a². E2. What is the sine-rule constant in terms of R? E3. For acute A with h < a < b, how many SSA triangles exist? E4. Is a zero-length side permitted?
 
-[Exit answers](../../solutions/trigonometry/04-general-triangle-rules.md#exit-check). **Next planned:** T05, bearings, heights and spatial geometry; see the [roadmap](../../CURRICULUM.md).
+[Exit answers](../../solutions/trigonometry/04-general-triangle-rules.md#exit-check). [Next: bearings, heights and spatial geometry](05-bearings-heights-and-spatial-geometry.md).

@@ -372,3 +372,7 @@ sin θ, cos θ and tan θ are function values, with tan θ = sin θ/cos θ only 
 ## Exact identities and general triangles
 
 sin²θ means (sin θ)². Sec, csc and cot are reciprocal functions with stated domains, not inverse angle readings. [T03](../chapters/trigonometry/03-exact-values-and-identities.md#compound-angles) uses α and β as real angle inputs. For [T04](../chapters/trigonometry/04-general-triangle-rules.md#triangle-notation), a, b, c are opposite A, B, C, K is triangle area and R circumradius. SSA branch subscripts keep each complete angle/side tuple together; values from different branches cannot be mixed.
+
+## Bearings and bounded models
+
+A bearing β is clockwise from north in [000°, 360°), while a standard angle is counterclockwise from east. Horizontal components are E = d sin β and N = d cos β; signs select the quadrant before using an inverse tangent. Elevation/depression use the observer's horizontal in a vertical plane. [T05](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#measurement-bounds) uses inequalities as guaranteed model enclosures, with lower bounds rounded down and upper bounds up.

@@ -25,6 +25,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Area additivity | [Accepted rule for pieces whose interiors do not overlap](../chapters/foundations/06-area-and-square-units.md#area-foundations) |
 | Auxiliary line | [An extra line whose construction and properties support a proof](../chapters/angles/03-triangle-angle-theorems.md#auxiliary-line) |
 | Axiom; postulate | [An accepted starting statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#axiom) |
+| Bearing | [Clockwise horizontal direction from a stated north, with a three-digit convention](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#bearings) |
 | Bisect a segment; perpendicular bisector | [Divide at the midpoint; the perpendicular line through it](../chapters/congruence/01-congruence-and-correspondence.md#perpendicular-bisector) |
 | Bounded figure; periodic pattern | [A figure inside a finite circle; an infinite pattern with non-zero translation symmetry](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#periodic-pattern) |
 | Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
@@ -70,6 +71,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Direct proof | [A justified route from hypothesis to conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#direct-proof) |
 | Discriminant | [The scalar b² − 4ac controlling the number of real quadratic roots](../chapters/coordinates/04-circle-equations.md#discriminant) |
 | Distance from a point to a line | [The length to its unique perpendicular foot](../chapters/congruence/05-why-constructions-work-and-loci.md#distance-to-line) |
+| Elevation and depression angles | [Upward/downward angles from an observer's horizontal in a vertical plane](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#elevation-depression) |
 | Endpoint | [A point at the end of a segment, or the start of a ray](../chapters/foundations/01-points-lines-segments-rays.md#endpoint) |
 | Equiangular and equilateral polygons | [Equality of interior angles versus equality of side lengths](../chapters/angles/04-quadrilateral-and-polygon-angles.md#equiangular-equilateral) |
 | Equilateral, isosceles and scalene triangles | [Side-length definitions, including equilateral triangles as isosceles](../chapters/foundations/03-figures-and-classification.md#triangle-types) |
@@ -110,6 +112,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Line segment; segment | [Part of a line with two endpoints](../chapters/foundations/01-points-lines-segments-rays.md#segment) |
 | Line symmetry; mirror axis; rotational symmetry | [Reflections or rotations preserving the whole figure](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#line-rotational-symmetry) |
 | Linear pair; outer arms | [Adjacent angles whose outer arms are opposite rays](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#linear-pair) |
+| Line–plane angle | [Angle of a line to its orthogonal projection, with vertical/parallel cases stated separately](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#line-plane-angle) |
 | Locus; loci | [The complete set of points satisfying a stated condition](../chapters/congruence/05-why-constructions-work-and-loci.md#locus) |
 | Mean of two lengths | [Their sum divided by two](../chapters/measurement/01-area-by-rearrangement.md#trapezium-area) |
 | Measurement resolution; accuracy | [Instrument interval size, closeness and the limits of a reading](../chapters/foundations/05-length-and-perimeter.md#measurement-precision) |

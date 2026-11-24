@@ -219,3 +219,7 @@ The [inside product converse](../chapters/circles/05-products-and-power-of-a-poi
 ## Identity domains and triangle existence
 
 [T03's chord proof](../chapters/trigonometry/03-exact-values-and-identities.md#compound-angles) establishes cosine difference using a geometric rotation and coordinate distance; the arbitrary-angle coordinate rule is derived afterwards. Cancelling an expression preserves equality only on the original domain. Factoring trigonometric equations keeps zero branches that division might remove. [T04's SSA analysis](../chapters/trigonometry/04-general-triangle-rules.md#ssa-ambiguity) counts positive-ray intersections, with zero roots and angle-sum failures excluded. A principal inverse sine is a candidate, not a triangle-existence theorem.
+
+## Spatial sections and bounds
+
+[T05](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#line-plane-angle) identifies a horizontal projection before forming the vertical right triangle. A perspective picture cannot establish the required lengths or angles. Bounds come from stated input intervals and an all-input extremum argument such as acute tangent monotonicity; finite samples alone are not a guarantee. The model's assumptions determine what the resulting enclosure covers.

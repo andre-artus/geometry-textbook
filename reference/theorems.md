@@ -167,6 +167,7 @@ This register lists named results whose proofs have been written. Definitions, s
 | T-T04-01 | [Triangle area rule](../chapters/trigonometry/04-general-triangle-rules.md#area-rule) | Unit-ray coordinates and M01 base–height theorem, including external feet. |
 | T-T04-02 | [Cosine rule](../chapters/trigonometry/04-general-triangle-rules.md#cosine-rule) | K02 coordinate distance and sin² + cos² = 1; all interior-angle positions covered. |
 | T-T04-03 | [Sine rule and circumradius constant](../chapters/trigonometry/04-general-triangle-rules.md#sine-rule) | T-T04-01, positive sides/interior sines; 2R extension uses O02's diameter and same/opposite-arc angles. |
+| T-T05-01 | [East/north components of a bearing displacement](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#bearings) | T02 terminal-ray coordinates and T03 complementary identities, with standard angle 90° − bearing. |
 
 The first entry is deliberately short: it demonstrates how a general proof makes every dependency visible. The completed register now includes coordinate transformation rules, general analytic proofs, chord relationships, cyclic converses, tangent theorems, product/power results and mixed circle proofs. Definitions and accepted foundations retain their separate roles below.
 

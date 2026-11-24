@@ -80,8 +80,9 @@ These are manageable review batches, not estimates of calendar time. A chapter c
 | 7C — complete | O05–O06: products, power and circle proof workshop | Similarity derives segment products with inside/outside conditions; mixed proofs retain clear theorem/converse dependencies. |
 | 8A — complete | T01–T02: ratios, inverses and unit circle | Trigonometric ratios and general-triangle rules connect to similarity and spatial applications. T01 may be written earlier once its prerequisites exist. |
 | 8B — complete | T03–T04: identities and general-triangle rules | Identities and triangle rules have explicit domain restrictions; spatial applications identify the correct plane. |
-| 8C — next | T05: bearings, heights and spatial geometry | Horizontal directions, projection planes and measurement bounds are explicit. |
-| 9 | P01–P04, then a whole-book review | Integrated proofs, design problems and cumulative assessments have full solutions; reference notes and navigation are consistent. |
+| 8C — complete | T05: bearings, heights and spatial geometry | Horizontal directions, projection planes and measurement bounds are explicit. |
+| 9A — next | P01–P02: proof methods and integrated proofs | Proof methods retain their hypotheses; independent routes expose missing premises. |
+| 9B | P03–P04, then a whole-book review | Integrated proofs, design problems and cumulative assessments have full solutions; reference notes and navigation are consistent. |
 
 At the end of each batch, review mathematical accuracy, reader difficulty and visual clarity before expanding the next batch. Keep the roadmap's completion status truthful.
 
@@ -115,4 +116,4 @@ Useful feedback after the sample: whether the pace feels right, whether solution
 
 ## Current status
 
-Instalment 8B adds exact values, identities and general-triangle rules with 44 fully solved exercises, eight exit checks and twelve SVG diagrams. A distance-preserving chord proof establishes compound angles before deriving arbitrary-angle coordinate rotations. Area and distance derive the triangle rules; positive-ray intersections establish the complete SSA count. There are 43 completed chapters, 43 matching solution files and 207 SVG diagrams. Parts I–VIII and T01–T04 are complete. Next: Finish Part IX with T05: bearings, heights, spatial sections and measurement bounds, then begin the synthesis chapters. Status: 24 November 2026.
+Instalment 8C completes trigonometry with bearings, vertical angles, spatial projections and bounded measurements. T05 has 20 fully solved exercises, four exit checks and six SVG diagrams. Plan views and true sections distinguish floor diagonals, face altitudes and corner edges; endpoint monotonicity justifies outward-rounded measurement enclosures. There are 44 completed chapters, 44 matching solution files and 213 SVG diagrams. Parts I–IX are complete. Next: Begin Part X with P01–P02: proof methods, foundations audits and integrated proofs. Status: 24 November 2026.

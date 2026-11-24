@@ -4,7 +4,7 @@
 
 CAPS notes provide background information about where a concept or skill enters the South African school sequence. They do not determine this book's chapter order, the reader's age or the depth of an explanation.
 
-**Status, 23 November 2026:** this is a verified starter reference for selected treatments, not a complete audit of every geometry concept. Entries refer to the official CAPS documents linked below, rather than a particular year's teaching plan or examination scope. Unchecked first-introduction grades remain unassigned.
+**Status, 24 November 2026:** this is a verified starter reference for selected treatments, not a complete audit of every geometry concept. Entries refer to the official CAPS documents linked below, rather than a particular year's teaching plan or examination scope. Unchecked first-introduction grades remain unassigned.
 
 ## How to interpret a grade
 
@@ -249,6 +249,19 @@ Source: [DBE, CAPS Mathematics Grades 7–9](https://www.education.gov.za/Portal
 | Extend coordinate reflections to y = x and identify transformations from coordinates | 9 | [K05 mirror rules](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#mirror-coordinate-rules) |
 
 The book's arbitrary-centre formulas, general reflection challenge, parameterised coordinate proofs, independent midpoint bridge, centroid formula and image-locus substitutions are not individually assigned first-introduction grades here. Positive dilation and scale have separately scoped [similarity](#similarity-treatment) and [scale](#midpoints-and-scale) notes; these do not date every general-centre coordinate formula. K05 derives right-angle rotations only; arbitrary-angle formulas remain deferred until trigonometric identities. The curriculum-neutral sequence follows mathematical prerequisites throughout.
+
+<a id="chords-and-circle-angles"></a>
+## Chords and circle angles
+
+Source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 11, Term 3, Euclidean Geometry, printed p. 34 (PDF page 39).
+
+| Verified treatment | CAPS placement | Book chapter |
+| --- | --- | --- |
+| Investigate and prove that a centre perpendicular bisects a chord, and that its perpendicular bisector contains the centre | 11, Term 3 | [O01](../chapters/circles/01-chords-and-the-centre.md#perpendicular-chord) |
+| Investigate and prove the centre/circumference angle relationship and equality of chord angles with vertices on the same side | 11, Term 3 | [O02](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#centre-circumference) |
+| Apply the listed circle theorems and applicable converses in connected geometry problems | 11, Term 3 | [O01–O02](../chapters/circles/01-chords-and-the-centre.md), extended in planned O03–O04 |
+
+These entries date explicit proof/application requirements, rather than the earliest circle vocabulary. The source's centre-angle wording includes a side condition; O02 uses an intercepted-arc formulation and explicitly handles reflex central readings. O01's distance ordering and diameter-exception audit, and O02's particular independent converse/locus proof, are not individually assigned first-introduction grades here. The source's chord-distance numerical example supports the application scope; it does not separately date every equality or ordering theorem in O01.
 
 ## Coverage still to verify
 

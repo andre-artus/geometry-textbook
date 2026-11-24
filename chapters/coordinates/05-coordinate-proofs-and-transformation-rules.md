@@ -269,4 +269,4 @@ E4. A radius-3 circle centred at (0, 0) is dilated by 2 about H(1, 1). Find its 
 
 [Exit answers](../../solutions/coordinates/05-coordinate-proofs-and-transformation-rules.md#exit-check).
 
-**Next planned batch:** O01–O02, chords, centres and circle-angle theorems. These chapters have not yet been written; see the [roadmap](../../CURRICULUM.md).
+[Next: chords and the centre](../circles/01-chords-and-the-centre.md).

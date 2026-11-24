@@ -324,3 +324,16 @@ Two linear equations may be different strings but have the same graph. Likewise 
 | x, y written in terms of x′, y′ | Express the old coordinates using an invertible rule's inverse; for translation (a, b), x = x′ − a and y = y′ − b. Substitute these into the original locus equation to find its image. |
 
 [K05's derivations](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules) explain the signs and centres. Its centroid calculation uses ordinary arithmetic separately on coordinate numbers; no vector arithmetic is assumed. Arbitrary-angle rotation formulas await trigonometric identities.
+
+## Chords and circle-angle readings
+
+| Notation or phrase | Meaning and conditions |
+| --- | --- |
+| r, c, h = c/2, d | In [O01](../chapters/circles/01-chords-and-the-centre.md#chord-length-distance), radius, whole chord, half-chord and perpendicular centre-to-chord distance; r > 0, 0 < c ≤ 2r, 0 ≤ d < r. Elsewhere d can mean diameter; name its role locally. |
+| $\widehat{AXB}$ | Arc from A through X to B; the intermediate circle point selects the route. Degree measure and length are different quantities. |
+| α, β | “Alpha” and “beta”; in [O02](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#inscribed-angle), intercepted-arc degree measure and inscribed-angle measure, with α = 2β. |
+| ∠APB | Interior angle at P, with 0° < its measure < 180° for three distinct circle points. It intercepts the arc AB not containing P. |
+| Reflex central angle AOB | The >180° reading along a major arc; use it when that is the intercepted arc. Plain ∠AOB normally selects the non-reflex reading. |
+| c₁, c₂; d₁, d₂ | Subscripts identify two chord lengths/distances, rather than powers. Equality/order comparisons require a common radius. |
+
+“Angles in the same segment” requires a common known circle and common chord endpoints, with angle vertices on the same open arc. It does not mean any two angles appearing inside a curved region. [O02](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#same-segment) distinguishes a circular segment from a straight line segment.

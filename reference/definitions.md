@@ -27,9 +27,11 @@ This index links to explanations where they first appear. It will grow as chapte
 | Bounded figure; periodic pattern | [A figure inside a finite circle; an infinite pattern with non-zero translation symmetry](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#periodic-pattern) |
 | Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
 | Cartesian axes; origin | [Two calibrated perpendicular lines and their zero intersection](../chapters/coordinates/01-the-cartesian-plane.md#cartesian-plane) |
+| Centre-to-chord distance | [Perpendicular distance to the chord line, attained at its midpoint](../chapters/circles/01-chords-and-the-centre.md#chord-distance) |
 | Centroid | [The common point of a triangle's three medians, with proved 2 : 1 division](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#centroid) |
 | Circle | [Points at a fixed positive distance from a centre](../chapters/foundations/03-figures-and-classification.md#circle) |
 | Central angle; sector | [An angle at the circle centre; the region bounded by two radii and the chosen arc](../chapters/measurement/03-measuring-circles.md#central-angle-sector) |
+| Circular segment | [Disk region bounded by a chord and one specified arc](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#same-segment) |
 | Circumference; disk | [Boundary length and the region including the interior](../chapters/foundations/03-figures-and-classification.md#circle-parts) |
 | Claim | [A statement that may be true or false](reasoning-and-proof.md#claim) |
 | Co-interior; same-side interior angles | [Interior sectors on the same side of a transversal](../chapters/angles/02-parallel-lines-and-transversals.md#co-interior) |
@@ -85,6 +87,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Image of a set | [The images of all points of the original set](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#image-loci) |
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
 | Included angle; included side | [The angle between two sides; the side joining two angle vertices](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
+| Inscribed angle; intercepted arc; subtend | [Angle at a circle point and the opposite arc not containing its vertex](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#inscribed-angle) |
 | Integers; signed positions | [Positive and negative ruler values, zero, and integer/fractional positions](../chapters/coordinates/01-the-cartesian-plane.md#signed-numbers) |
 | Intercepts | [Points where a graph meets the axes, with axis coordinates as intercept values](../chapters/coordinates/03-slope-lines-and-intersections.md#intercepts) |
 | Interior angle | [An angle measured on the inside of a polygon](../chapters/foundations/03-figures-and-classification.md#interior-angle) |
@@ -108,6 +111,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Median of a triangle | [A segment from a vertex to the opposite side's midpoint](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-median) |
 | Metric length units | [Millimetres, centimetres, metres and kilometres](../chapters/foundations/05-length-and-perimeter.md#metric-length) |
 | Midpoint | [A point between a segment's endpoints dividing its length equally](../chapters/congruence/01-congruence-and-correspondence.md#midpoint) |
+| Minor arc; major arc; arc degree measure | [Connecting arcs distinguished by central-turn readings below or above 180°](../chapters/circles/01-chords-and-the-centre.md#minor-major-arcs) |
 | Necessary; sufficient | [A requirement versus a guarantee](../chapters/foundations/04-mathematical-statements-and-reasoning.md#necessary-sufficient) |
 | Net of a polyhedron | [A face arrangement that folds into the complete surface without overlap](../chapters/measurement/04-solids-nets-and-prisms.md#net) |
 | Non-degenerate triangle | [Distinct, non-collinear vertices and positive interior angles](../chapters/angles/03-triangle-angle-theorems.md#triangle-conditions) |

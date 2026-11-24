@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Definitions](definitions.md)
 
-Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide includes notation introduced in the completed chapters F01–F06, A01–A04, C01–C05, M01–M05 and S01–S02.
+Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide follows notation introduced across all ten parts, from point labels to trigonometry, proof methods and the optional extensions. Symbols can have different local meanings; check the chapter’s stated convention.
 
 <a id="point-labels"></a>
 ## Point labels

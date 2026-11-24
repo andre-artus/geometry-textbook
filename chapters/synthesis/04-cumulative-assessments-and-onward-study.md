@@ -147,7 +147,7 @@ This does not contradict A03, whose parallel-line proof concerns Euclidean strai
 
 ## 9. End-of-book review and next studies
 
-You have reached all 48 chapters of the planned main route. The [definitions](../../reference/definitions.md), [notation](../../reference/notation.md), [proof reference](../../reference/reasoning-and-proof.md) and [theorem register](../../reference/theorems.md) support revision without treating every remembered formula as an axiom. The CAPS notes remain supplementary and scoped; topic mastery is not determined by a grade label.
+You have reached all 48 chapters of the main route. The [definitions](../../reference/definitions.md), [notation](../../reference/notation.md), [proof reference](../../reference/reasoning-and-proof.md) and [theorem register](../../reference/theorems.md) support revision without treating every remembered formula as an axiom. The CAPS notes remain supplementary and scoped; topic mastery is not determined by a grade label.
 
 Useful next projects include proving a vector version of the midpoint and centroid formulas, developing the planar-graph facts behind Euler's relation, studying Euclid's parallel postulate in other models, or building a measured design with a documented uncertainty analysis. Choose one, state its assumptions, and keep conjecture, evidence and proof distinct.
 

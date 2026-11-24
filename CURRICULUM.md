@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The roadmap groups 48 chapters into ten parts. **All 48 chapters in Parts I–X are complete, with matching solutions and 236 SVG diagrams.** Planned titles are plain text until their files exist.
+The roadmap groups 48 chapters into ten parts. **All 48 chapters in Parts I–X are complete, with matching solutions and 236 SVG diagrams.** Every topic below links to its chapter.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -148,7 +148,7 @@ Further proof methods build on the direct arguments used throughout the book. Op
 
 ## Prerequisite bridges
 
-Write each short refresher before, or within, the first chapter that needs it. Refresh existing arithmetic where necessary without treating the reader as a young child.
+The following refreshers appear before, or within, the first chapter that needs them. Follow their links whenever an arithmetic or algebra gap interrupts the geometry.
 
 | Bridge | First needed | Required content |
 | --- | --- | --- |

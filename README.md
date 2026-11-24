@@ -2,14 +2,15 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Complete draft, Parts I–X, 24 November 2026.** The book has 48 completed chapters with matching solutions and 236 SVG diagrams. All 48 planned chapters are complete.
+**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 945 numbered exercises and assessment questions, 192 exit-check questions and 236 SVG diagrams. The chapter sequence and whole-book consistency review are complete.
 
 ## Start here
 
 - [Topic roadmap](CURRICULUM.md): the learning sequence, prerequisites and proof progression.
-- [Project plan](PROJECT-PLAN.md): scope, staged delivery and completion standards.
-- [Sample: points, lines, segments and rays](chapters/foundations/01-points-lines-segments-rays.md).
-- [Sample solutions](solutions/foundations/01-points-lines-segments-rays.md): complete answers and reasons.
+- [Project plan](PROJECT-PLAN.md): scope, completed installments and editorial standards.
+- [Edition review](REVIEW.md): coverage, checks and accepted mathematical starting facts.
+- [F01: points, lines, segments and rays](chapters/foundations/01-points-lines-segments-rays.md).
+- [F01 solutions](solutions/foundations/01-points-lines-segments-rays.md): complete answers and reasons.
 - [F02: angles and directions](chapters/foundations/02-angles-and-directions.md): angle notation, turns, protractor use and line relationships.
 - [F03: figures and classification](chapters/foundations/03-figures-and-classification.md): polygons, triangle types, inclusive quadrilateral families and circle vocabulary.
 - [F04: mathematical statements and reasoning](chapters/foundations/04-mathematical-statements-and-reasoning.md): implication, converse, counterexamples and direct proof.
@@ -57,7 +58,7 @@ A connected geometry textbook for an **older student studying independently**. T
 - [P02: Integrated proof workshop](chapters/synthesis/02-integrated-proof-workshop.md): worked examples, proofs and complete practice solutions.
 - [P03: Loci, design and modelling](chapters/synthesis/03-loci-design-and-modelling.md): worked examples, proofs and complete practice solutions.
 - [P04: Cumulative assessments and onward study](chapters/synthesis/04-cumulative-assessments-and-onward-study.md): worked examples, proofs and complete practice solutions.
-- [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
+- [Reasoning and proof](reference/reasoning-and-proof.md): claims, proof structure, methods and foundation audits.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
 - [Theorem register](reference/theorems.md): proved results and their dependencies.
@@ -82,4 +83,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Further study
 
-Complete the whole-book consistency audit, resolve stale planning references and commit the reviewed edition.
+Use [P04](chapters/synthesis/04-cumulative-assessments-and-onward-study.md) to choose a revision route, attempt four cumulative assessments, or explore optional vectors, Euler’s relation and spherical geometry. The [roadmap](CURRICULUM.md) links every chapter and its prerequisites.

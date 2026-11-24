@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Notation](notation.md) · [Reasoning and proof](reasoning-and-proof.md)
 
-This index links to explanations where they first appear. It will grow as chapters are written. It is not yet a glossary for the whole planned textbook.
+This index links to terms at their first full explanations across Parts I–X. Use the linked chapter for examples, notation and conditions; the index does not replace those explanations.
 
 | Term | Explanation |
 | --- | --- |

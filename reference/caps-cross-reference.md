@@ -4,7 +4,7 @@
 
 CAPS notes provide background information about where a concept or skill enters the South African school sequence. They do not determine this book's chapter order, the reader's age or the depth of an explanation.
 
-**Status, 24 November 2026:** this is a verified starter reference for selected treatments, not a complete audit of every geometry concept. Entries refer to the official CAPS documents linked below, rather than a particular year's teaching plan or examination scope. Unchecked first-introduction grades remain unassigned.
+**Status, 24 November 2026:** this is a verified cross-reference for selected treatments, not a complete audit of every geometry concept. Entries refer to the official CAPS documents linked below, rather than a particular year's teaching plan or examination scope. Unchecked first-introduction grades remain unassigned.
 
 ## How to interpret a grade
 
@@ -291,6 +291,6 @@ Source: [DBE FET CAPS Mathematics](https://www.education.gov.za/Portals/0/CD/Nat
 
 ## Coverage still to verify
 
-As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, elementary spatial measurement and informal motions, and to the particular symmetry treatments. The angle, measurement and transformation entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.
+This is a selective cross-reference, not a complete CAPS alignment. First-introduction grades for early shape recognition, elementary spatial measurement, informal motions and particular symmetry treatments remain unverified here and are left unassigned. The verified entries above apply only to their specified treatments. Enrichment topics also remain unassigned unless explicitly sourced; their presence in this book does not assert prescription in CAPS.
 
 Each chapter should use a short linked note, with the source detail kept here. Example format: **CAPS reference: explicit definitions — Grade 7**. The reference is optional reading, while the definitions and prerequisites remain part of the textbook itself.

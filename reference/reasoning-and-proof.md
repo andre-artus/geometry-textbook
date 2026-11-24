@@ -1,8 +1,8 @@
-# Reasoning and proof: the first steps
+# Reasoning and proof
 
-[Home](../README.md) · [Definitions](definitions.md) · [Sample lesson](../chapters/foundations/01-points-lines-segments-rays.md)
+[Home](../README.md) · [Definitions](definitions.md) · [First lesson](../chapters/foundations/01-points-lines-segments-rays.md)
 
-Geometry asks you to explain why an answer follows. This reference starts with the objects in F01. [F04: mathematical statements and reasoning](../chapters/foundations/04-mathematical-statements-and-reasoning.md) develops definitions, axioms, implications, converses and direct proof. [P01](../chapters/synthesis/01-further-proof-methods.md) now develops contrapositive, contradiction, cases and existence/uniqueness audits.
+Geometry asks you to explain why an answer follows. This reference starts with the objects in F01. [F04: mathematical statements and reasoning](../chapters/foundations/04-mathematical-statements-and-reasoning.md) develops definitions, axioms, implications, converses and direct proof. [P01](../chapters/synthesis/01-further-proof-methods.md) develops contrapositive, contradiction, cases and existence/uniqueness audits.
 
 <a id="claim"></a>
 ## Claims and their conditions
@@ -17,7 +17,7 @@ Read conditions carefully. “For every pair of distinct points” excludes choo
 
 - **A definition** tells us how a word is being used. A segment has two endpoints because that is part of its definition.
 - **Given information** supplies facts for a particular problem. If a question states that AB is 4 cm, use that value even when the displayed picture is smaller.
-- **An accepted foundation** is a starting rule for the geometry. In the sample we accept that two distinct points determine exactly one straight line.
+- **An accepted foundation** is a starting rule for the geometry. In F01 we accept that two distinct points determine exactly one straight line.
 - **An established result** is a statement already justified using the foundations and earlier results. We will link to such results as they are proved.
 
 Looking at a picture can help you find an idea. Its appearance alone cannot establish an unmarked equality or an exact angle. A drawing on paper is a representation of the mathematical objects, not the objects themselves.
@@ -96,7 +96,7 @@ The [whole-number rectangle investigation](../solutions/foundations/06-area-and-
 
 A property follows from family membership. A test gives sufficient conditions for that membership. Each converse needs proof and retains all its stated hypotheses. For example, [equal diagonals characterise rectangles **within parallelograms**](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#rectangle-diagonals). The [kite counterexample](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#kite-diagonals) has equal, perpendicular diagonals yet fails to be a square because one diagonal is not bisected.
 
-Likewise [C02's SSA example](../chapters/congruence/02-triangle-congruence-criteria.md#insufficient-data) disproves general SSA sufficiency with exact angle data. One valid counterexample defeats a universal claim; it does not say every SSA data set has two solutions. Further proof methods remain planned; the same habit continues throughout: identify what is known, check every hypothesis and explain each implication.
+Likewise [C02's SSA example](../chapters/congruence/02-triangle-congruence-criteria.md#insufficient-data) disproves general SSA sufficiency with exact angle data. One valid counterexample defeats a universal claim; it does not say every SSA data set has two solutions. The [further proof methods in P01](../chapters/synthesis/01-further-proof-methods.md) extend the same habit: identify what is known, check every hypothesis and explain each implication.
 
 ## Construction proofs and complete loci
 

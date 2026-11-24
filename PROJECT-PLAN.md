@@ -14,7 +14,7 @@ The main route includes plane and solid geometry, measurement, constructions and
 
 Include metric units, exact and approximate answers, estimation and dimensional checks. Introduce real-world tasks alongside abstract problems. Teach a three-dimensional object through several views and nets, so perspective drawings do not carry the explanation alone.
 
-Optional extensions, clearly separated from the main route, may include vectors, Euler's formula for convex polyhedra, alternative geometries and additional construction problems. No required lesson may depend on an optional extension.
+Optional extensions, clearly separated from the main route, include vectors, Euler's relation for convex polyhedra and a spherical geometry example in P04, alongside challenges within earlier chapters. No required lesson may depend on an optional extension.
 
 ## Organising principles
 
@@ -51,7 +51,7 @@ geometry-textbook/
   templates/chapter-template.md
 ```
 
-Other topics follow the same matching-folder pattern: `congruence`, `measurement`, `similarity`, `transformations`, `coordinates`, `circles`, `trigonometry` and `synthesis`. Use topic identifiers such as F01 and A01. The first plan's grade identifiers have been replaced throughout. If a chapter grows too long, split it into short linked lessons while preserving its identifier in the catalogue. The theorem register tracks proved results and accepted starting facts separately. Add a bridge directory when its content is first written; avoid empty reference files that look complete.
+Other topics follow the same matching-folder pattern: `congruence`, `measurement`, `similarity`, `transformations`, `coordinates`, `circles`, `trigonometry` and `synthesis`. Use topic identifiers such as F01 and A01. The first plan's grade identifiers have been replaced throughout. If a chapter grows too long, split it into short linked lessons while preserving its identifier in the catalogue. The theorem register tracks proved results and accepted starting facts separately. Arithmetic and algebra bridges are embedded in their first-use chapters and indexed in the roadmap.
 
 ## Staged delivery
 
@@ -78,13 +78,14 @@ These are manageable review batches, not estimates of calendar time. A chapter c
 | 7A — complete | O01–O02: chords/centres and circle angles | Congruence supports chord results; the centre/circumference theorem includes positional cases and valid converses. |
 | 7B — complete | O03–O04: cyclic quadrilaterals and tangents | Independent angle converses establish circles/tangents; external-tangent construction covers existence, correctness and completeness. |
 | 7C — complete | O05–O06: products, power and circle proof workshop | Similarity derives segment products with inside/outside conditions; mixed proofs retain clear theorem/converse dependencies. |
-| 8A — complete | T01–T02: ratios, inverses and unit circle | Trigonometric ratios and general-triangle rules connect to similarity and spatial applications. T01 may be written earlier once its prerequisites exist. |
-| 8B — complete | T03–T04: identities and general-triangle rules | Identities and triangle rules have explicit domain restrictions; spatial applications identify the correct plane. |
+| 8A — complete | T01–T02: ratios, inverses and unit circle | Similarity establishes the ratios; acute inverse readings, directed angles, quadrant signs and axis exceptions are explicit. |
+| 8B — complete | T03–T04: identities and general-triangle rules | Exact values, identities and triangle rules have proofs and domain restrictions; SSA retains every admissible branch. |
 | 8C — complete | T05: bearings, heights and spatial geometry | Horizontal directions, projection planes and measurement bounds are explicit. |
 | 9A — complete | P01–P02: proof methods and integrated proofs | Proof methods retain their hypotheses; independent routes expose missing premises. |
 | 9B — complete | P03–P04: design and cumulative assessments | Integrated proofs, design problems and cumulative assessments have full solutions; reference notes and navigation are consistent. |
+| 10 — complete | Whole-book consistency review | All 48 chapter/solution pairs, exercise numbering, links, theorem identifiers and SVG conventions checked; completed-edition navigation and references reconciled. |
 
-At the end of each batch, review mathematical accuracy, reader difficulty and visual clarity before expanding the next batch. Keep the roadmap's completion status truthful.
+The [edition review](REVIEW.md) records the final coverage and verification. Future revisions should preserve these standards.
 
 ## Chapter delivery standard
 
@@ -108,12 +109,12 @@ Normal chapters should include several worked examples and enough varied practic
 - Check that diagram labels, equality marks, angle arcs and coordinates match the prose. Use markings or stated data, not appearance, as premises.
 - Check every exercise against its solution, all local links and anchors, SVG validity and diagram readability at normal reading size and in monochrome.
 
-## Decisions deliberately left open
+## Edition choices and future formats
 
 The agreed defaults are English, metric units, topic organisation, an older independent reader, full solutions and supplementary CAPS information. Use a decimal point and state that some schools use a decimal comma. Use inclusive shape classifications, with local vocabulary alternatives explained.
 
-Useful feedback after the sample: whether the pace feels right, whether solutions should offer hints before the full answer, and whether diagrams need larger labels. These choices do not block the foundation work. A printable edition or an interactive website would be a separate later output; the Markdown and SVG source remains the primary book.
+Reader feedback can guide later revisions to pace, hints and diagram size. A printable edition or an interactive website would be a separate output; the Markdown and SVG source is the completed book for this project.
 
 ## Current status
 
-Instalment 9B completes the chapter sequence with design/modelling and cumulative assessments. P03 has 20 solved exercises and P04 has 40 assessment questions with full answers, four optional extension checks and an explicit diagnostic/revision route. Twelve SVGs distinguish metric plans, true sections, perspective models and an orthographic spherical projection. Optional vectors and a conditional Euler proof introduce onward study without becoming main-route prerequisites. There are 48 completed chapters, 48 matching solution files and 236 SVG diagrams. All 48 planned chapters are written and reviewed by installment; the final whole-book audit follows. Next: Complete the whole-book consistency audit, resolve stale planning references and commit the reviewed edition. Status: 24 November 2026.
+All ten parts and all delivery installments are complete. The book contains 48 chapters, 48 matching solution files, 945 numbered exercises and assessment questions, 192 exit-check questions, four optional extension checks, 168 registered theorems/lemmas and 236 SVG diagrams. The whole-book review reconciled navigation, reference coverage and completion notes, and checked the structural and mathematical cases described in [REVIEW.md](REVIEW.md). CAPS metadata remains selectively sourced; unverified introduction grades are deliberately unassigned. Status: 24 November 2026.

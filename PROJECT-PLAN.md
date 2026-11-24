@@ -82,7 +82,7 @@ These are manageable review batches, not estimates of calendar time. A chapter c
 | 8B — complete | T03–T04: identities and general-triangle rules | Identities and triangle rules have explicit domain restrictions; spatial applications identify the correct plane. |
 | 8C — complete | T05: bearings, heights and spatial geometry | Horizontal directions, projection planes and measurement bounds are explicit. |
 | 9A — complete | P01–P02: proof methods and integrated proofs | Proof methods retain their hypotheses; independent routes expose missing premises. |
-| 9B — next | P03–P04, then a whole-book review | Integrated proofs, design problems and cumulative assessments have full solutions; reference notes and navigation are consistent. |
+| 9B — complete | P03–P04: design and cumulative assessments | Integrated proofs, design problems and cumulative assessments have full solutions; reference notes and navigation are consistent. |
 
 At the end of each batch, review mathematical accuracy, reader difficulty and visual clarity before expanding the next batch. Keep the roadmap's completion status truthful.
 
@@ -116,4 +116,4 @@ Useful feedback after the sample: whether the pace feels right, whether solution
 
 ## Current status
 
-Instalment 9A adds proof methods and integrated synthesis, with 40 fully solved exercises, eight exit checks and eleven SVG diagrams. Methods distinguish negation, converse, contrapositive, contradiction, exhaustive cases and construction tasks. Integrated proofs establish a midpoint parallelogram, unique incircle, fixed-perimeter rectangle maximum, common chord structure and compatible area calculations. There are 46 completed chapters, 46 matching solution files and 224 SVG diagrams. Parts I–IX and P01–P02 are complete. Next: Complete Part X with P03–P04: design/modelling, cumulative assessments and optional onward-study extensions; then review the whole book. Status: 24 November 2026.
+Instalment 9B completes the chapter sequence with design/modelling and cumulative assessments. P03 has 20 solved exercises and P04 has 40 assessment questions with full answers, four optional extension checks and an explicit diagnostic/revision route. Twelve SVGs distinguish metric plans, true sections, perspective models and an orthographic spherical projection. Optional vectors and a conditional Euler proof introduce onward study without becoming main-route prerequisites. There are 48 completed chapters, 48 matching solution files and 236 SVG diagrams. All 48 planned chapters are written and reviewed by installment; the final whole-book audit follows. Next: Complete the whole-book consistency audit, resolve stale planning references and commit the reviewed edition. Status: 24 November 2026.

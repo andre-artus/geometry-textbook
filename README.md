@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–IX complete; Part X through P02, 24 November 2026.** The book has 46 completed chapters with matching solutions and 224 SVG diagrams. 2 chapters remain planned.
+**Current edition: Complete draft, Parts I–X, 24 November 2026.** The book has 48 completed chapters with matching solutions and 236 SVG diagrams. All 48 planned chapters are complete.
 
 ## Start here
 
@@ -55,6 +55,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [T05: Bearings, heights and spatial geometry](chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md): worked examples, proofs and complete practice solutions.
 - [P01: Further proof methods](chapters/synthesis/01-further-proof-methods.md): worked examples, proofs and complete practice solutions.
 - [P02: Integrated proof workshop](chapters/synthesis/02-integrated-proof-workshop.md): worked examples, proofs and complete practice solutions.
+- [P03: Loci, design and modelling](chapters/synthesis/03-loci-design-and-modelling.md): worked examples, proofs and complete practice solutions.
+- [P04: Cumulative assessments and onward study](chapters/synthesis/04-cumulative-assessments-and-onward-study.md): worked examples, proofs and complete practice solutions.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -78,6 +80,6 @@ Use a Markdown reader that supports relative links, SVG images, HTML anchors and
 
 Keep the folder together when copying it. Chapters, solutions and diagrams use matching topic folders and relative links. SVGs are separate editable files with accessible titles and descriptions. The [editorial conventions](AUTHORING.md) explain the format.
 
-## Suggested next instalment
+## Further study
 
-Complete Part X with P03–P04: design/modelling, cumulative assessments and optional onward-study extensions; then review the whole book.
+Complete the whole-book consistency audit, resolve stale planning references and commit the reviewed edition.

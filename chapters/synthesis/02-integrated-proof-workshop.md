@@ -146,4 +146,4 @@ Midpoints, perpendicular bisectors and angle bisectors expose hidden structure. 
 
 E1. What fraction of a convex quadrilateral's area lies in its midpoint parallelogram? E2. State K in terms of inradius and semiperimeter. E3. What rectangle maximises area for fixed perimeter? E4. Is the shared chord halfway between unequal circle centres in general?
 
-[Exit answers](../../solutions/synthesis/02-integrated-proof-workshop.md#exit-check) · **Next planned:** P03, design and modelling; see the [roadmap](../../CURRICULUM.md).
+[Exit answers](../../solutions/synthesis/02-integrated-proof-workshop.md#exit-check) · [Next: loci, design and modelling](03-loci-design-and-modelling.md).

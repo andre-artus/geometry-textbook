@@ -227,3 +227,7 @@ The [inside product converse](../chapters/circles/05-products-and-power-of-a-poi
 ## Further methods and integrated arguments
 
 [P01](../chapters/synthesis/01-further-proof-methods.md) formalises methods already used in the book. A contrapositive retains the original implication's truth; a converse needs a separate proof. Negating an inequality retains its boundary, and case partitions must be exhaustive. Ordinary classical two-valued logic underlies the contradiction arguments. [P02's incircle proof](../chapters/synthesis/02-integrated-proof-workshop.md#incentre) constructs the bisector intersection, establishes equal side-line distances, shows the disk and contact feet lie inside the triangle, and only then proves concurrency and uniqueness. Its area-maximum argument proves a bound for the entire rectangle family rather than selecting the best sample.
+
+## Model decisions, assessments and onward study
+
+[P03](../chapters/synthesis/03-loci-design-and-modelling.md) checks the whole feasible centre locus, distinguishes capacity from material and footprint from surface, and changes the objective explicitly before choosing a different design. A cost model uses supplied fictional prices, rather than implying current market facts. [P04](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md) supplies forty cumulative tasks and full solutions. Its Euler argument is conditional on separately stated topological facts; its spherical triangle changes the model rather than contradicting Euclidean angle sums.

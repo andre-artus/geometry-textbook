@@ -72,6 +72,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Direct proof | [A justified route from hypothesis to conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#direct-proof) |
 | Discriminant | [The scalar b² − 4ac controlling the number of real quadratic roots](../chapters/coordinates/04-circle-equations.md#discriminant) |
 | Distance from a point to a line | [The length to its unique perpendicular foot](../chapters/congruence/05-why-constructions-work-and-loci.md#distance-to-line) |
+| Dot product | [Component scalar product with a non-zero-vector angle interpretation](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-vectors) |
 | Elevation and depression angles | [Upward/downward angles from an observer's horizontal in a vertical plane](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#elevation-depression) |
 | Endpoint | [A point at the end of a segment, or the start of a ray](../chapters/foundations/01-points-lines-segments-rays.md#endpoint) |
 | Equiangular and equilateral polygons | [Equality of interior angles versus equality of side lengths](../chapters/angles/04-quadrilateral-and-polygon-angles.md#equiangular-equilateral) |
@@ -85,6 +86,8 @@ This index links to explanations where they first appear. It will grow as chapte
 | Geometric mean | [For positive u and v, the number √(uv)](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#geometric-mean) |
 | Glide reflection | [Reflection followed by a non-zero translation parallel to its mirror](../chapters/transformations/02-composing-transformations.md#glide-reflection) |
 | Graph of a coordinate condition | [The complete set of points satisfying the condition](../chapters/coordinates/01-the-cartesian-plane.md#coordinate-graph) |
+| Graph; connected graph; cycle; tree; planar face; leaf | [Finite graph vocabulary used in the optional Euler argument](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-euler) |
+| Great circle | [Sphere intersection with a centre-plane in the optional spherical model](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-spherical) |
 | Handedness of a labelled triangle | [Clockwise or counterclockwise vertex traversal](../chapters/transformations/01-isometries.md#handedness) |
 | Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
 | Height of a solid; perpendicular to a plane | [Perpendicular base-plane separation and spatial starting facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) |
@@ -116,6 +119,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Linear pair; outer arms | [Adjacent angles whose outer arms are opposite rays](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#linear-pair) |
 | Line–plane angle | [Angle of a line to its orthogonal projection, with vertical/parallel cases stated separately](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#line-plane-angle) |
 | Locus; loci | [The complete set of points satisfying a stated condition](../chapters/congruence/05-why-constructions-work-and-loci.md#locus) |
+| Mathematical model; constraint; objective; feasible candidate | [Selected representation, conditions and comparison goal](../chapters/synthesis/03-loci-design-and-modelling.md#model-cycle) |
 | Mean of two lengths | [Their sum divided by two](../chapters/measurement/01-area-by-rearrangement.md#trapezium-area) |
 | Measurement resolution; accuracy | [Instrument interval size, closeness and the limits of a reading](../chapters/foundations/05-length-and-perimeter.md#measurement-precision) |
 | Median of a triangle | [A segment from a vertex to the opposite side's midpoint](../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-median) |
@@ -190,6 +194,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Trigonometric identity | [Equality on an explicitly stated input domain, distinguished from an equation](../chapters/trigonometry/03-exact-values-and-identities.md#identities-domains) |
 | Unit circle; general-angle sine and cosine | [Radius-one circle and coordinate definitions](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#standard-position) |
 | Universal and existential statements; quantifiers | [For every and there exists, with their correct negations](../chapters/synthesis/01-further-proof-methods.md#quantifiers-negation) |
+| Vector; displacement components; zero vector | [Directed displacement independent of starting position, an optional extension](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-vectors) |
 | Vertically opposite angles | [Opposite sectors at a crossing, with opposite ray pairs](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#vertically-opposite) |
 | Volume | [Occupied space measured in cubic units, with explicit measurement properties](../chapters/measurement/04-solids-nets-and-prisms.md#volume-units) |
 

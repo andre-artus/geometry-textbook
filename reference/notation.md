@@ -380,3 +380,7 @@ A bearing β is clockwise from north in [000°, 360°), while a standard angle i
 ## Logical and synthesis notation
 
 ∀ means for every; ∃ means there exists; ¬ means not; ⇒ denotes implication. [P01](../chapters/synthesis/01-further-proof-methods.md#contrapositive) treats P/Q as statements when using logical formulas, rather than point names. In [P02](../chapters/synthesis/02-integrated-proof-workshop.md#incentre), r is inradius, R circumradius, s semiperimeter and K area: K = rs and R = abc/(4K). A logical inverse, an inverse function and an inverse transformation are different uses of the word inverse.
+
+## Modelling and optional extensions
+
+[P03](../chapters/synthesis/03-loci-design-and-modelling.md#model-cycle) distinguishes a feasible candidate from an optimal one for a specified objective. Physical drawing scale does not automatically survive screen resizing. [P04](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-vectors) optionally uses bold vector letters, components (u₁,u₂), magnitude |u| and scalar dot product u · v. In the Euler extension, V, E, F count graph/polyhedron vertices, edges and faces, with the planar outer face included. These uses are local and distinct from vertex labels or triangle-area symbols.

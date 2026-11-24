@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The roadmap groups 48 chapters into ten parts. **46 of the 48 chapters are complete, with matching solutions and 224 SVG diagrams. Parts I–IX and P01–P02 are complete. The remaining chapters are planned.** Planned titles are plain text until their files exist.
+The roadmap groups 48 chapters into ten parts. **All 48 chapters in Parts I–X are complete, with matching solutions and 236 SVG diagrams.** Planned titles are plain text until their files exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -141,8 +141,8 @@ Folder: `synthesis`.
 | --- | --- | --- |
 | P01 | **[Further proof methods](chapters/synthesis/01-further-proof-methods.md)** — contradiction, contrapositive, cases, existence and uniqueness; audit the foundations used in earlier results. | F04, C05, S03, O04 |
 | P02 | **[Integrated proof workshop](chapters/synthesis/02-integrated-proof-workshop.md)** — unfamiliar diagrams, working backwards to plan a forward proof, error analysis and alternative solutions. | P01, K05, O06, T04, S03 |
-| P03 | Loci, construction, design and modelling — combine geometric conditions, constraints, scale and spatial reasoning; justify and evaluate a design. | P02, S04, T05 |
-| P04 | Cumulative assessments and onward study — diagnostics, full solutions, projects and optional introductions to vectors, Euler's formula and other geometries. | P03 |
+| P03 | **[Loci, design and modelling](chapters/synthesis/03-loci-design-and-modelling.md)** — combine geometric conditions, constraints, scale and spatial reasoning; justify and evaluate a design. | P02, S04, T05 |
+| P04 | **[Cumulative assessments and onward study](chapters/synthesis/04-cumulative-assessments-and-onward-study.md)** — diagnostics, full solutions, projects and optional introductions to vectors, Euler's formula and other geometries. | P03 |
 
 Further proof methods build on the direct arguments used throughout the book. Optional extensions are not prerequisites for the main route.
 

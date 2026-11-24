@@ -11,6 +11,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Acute, right, obtuse, straight, reflex and zero angles; full turn | [Definitions by turn size](../chapters/foundations/02-angles-and-directions.md#angle-types) |
 | Adjacent angles | [A common vertex and arm, with non-overlapping interiors](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#adjacent-angles) |
 | Alternate interior and exterior angles | [Interior or exterior sectors on opposite sides of a transversal](../chapters/angles/02-parallel-lines-and-transversals.md#alternate) |
+| Alternate segment | [Circular segment opposite a selected tangent ray across its chord line](../chapters/circles/04-tangents.md#tangent-chord) |
 | Angle; arms; angle vertex | [Rays, common endpoint and intended turn](../chapters/foundations/02-angles-and-directions.md#angle) |
 | Angle addition | [Accepted rule for consecutive turns partitioning an intended total](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#angle-addition) |
 | Angle bisector | [An internal ray dividing an angle into equal measures](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#angle-bisector) |
@@ -41,6 +42,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Completing the square | [Rewrite a quadratic by adding and compensating the squared half-coefficient](../chapters/coordinates/04-circle-equations.md#completing-square) |
 | Composition of transformations | [Applying one point rule after another](../chapters/transformations/02-composing-transformations.md#composition) |
 | Concurrent lines | [Three or more lines passing through one point](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#concurrent-lines) |
+| Concyclic points; cyclic quadrilateral | [A common circle through distinct points; four joined in circular boundary order](../chapters/circles/03-cyclic-quadrilaterals.md#cyclic) |
 | Conjecture | [A proposed claim not yet established](../chapters/foundations/04-mathematical-statements-and-reasoning.md#conjecture) |
 | Congruent figures | [An exact match under elementary rigid motions or their finite combinations](../chapters/congruence/01-congruence-and-correspondence.md#congruence) |
 | Congruence criterion | [Sufficient matching data for existing non-degenerate triangles](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
@@ -158,6 +160,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Square of a number; principal square root | [Self-product and its non-negative inverse](../chapters/measurement/02-pythagoras-and-its-converse.md#squares-roots) |
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
 | Symmetry | [An isometry mapping the complete specified figure onto itself](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#symmetry) |
+| Tangent segment; tangent length | [Finite segment from an external point to its contact on a tangent line](../chapters/circles/04-tangents.md#equal-tangents) |
 | Tessellation; edge-to-edge tiling; regular tessellation | [Whole-plane tiles without gaps or interior overlap, with stated edge and polygon restrictions](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#tessellation) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
 | Transformation; image; preimage | [A point rule, its output point and an input giving that output](../chapters/transformations/01-isometries.md#transformation-image) |

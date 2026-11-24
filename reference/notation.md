@@ -337,3 +337,17 @@ Two linear equations may be different strings but have the same graph. Likewise 
 | c₁, c₂; d₁, d₂ | Subscripts identify two chord lengths/distances, rather than powers. Equality/order comparisons require a common radius. |
 
 “Angles in the same segment” requires a common known circle and common chord endpoints, with angle vertices on the same open arc. It does not mean any two angles appearing inside a curved region. [O02](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#same-segment) distinguishes a circular segment from a straight line segment.
+
+## Cyclic order and tangent rays
+
+| Notation or phrase | Meaning and conditions |
+| --- | --- |
+| Cyclic ABCD | Four distinct circle vertices in circular boundary order; the quadrilateral is simple and convex. A crossed reordering has different angles. |
+| A–B–E | Collinear order, with E beyond B on the extension of AB; ∠EBC is then exterior to convex ABCD. |
+| P′ in O03 | Reflection of P across AB. The prime names an image point; the reflected-circle proof distinguishes it from a fourth arbitrary point Q. |
+| PA = PB | In the external-tangent setting, equality of finite tangent lengths from the **same** P, not lengths of infinite lines or equality with the radius. |
+| θ, φ | “Theta” and “phi”; in O04 Figure 3, non-reflex central contact-angle measure and tangent-angle measure, with θ + φ = 180°. |
+| AT as a ray; line AT | A and T specify the chosen ray for an angle, or its complete supporting line when testing tangency. ∠TAB uses the ray AT, so reversing it changes the reading to its supplement. |
+| Opposite sides of AB | A half-plane condition relative to the complete **chord line** AB. In the [tangent–chord theorem/converse](../chapters/circles/04-tangents.md#tangent-chord), the tangent-ray point T and inscribed-angle vertex C must lie on opposite sides. |
+
+[O03](../chapters/circles/03-cyclic-quadrilaterals.md#concyclicity-tests) uses same-side **equal** viewing angles or opposite-side **supplementary** viewing angles to establish a common circle. [O04](../chapters/circles/04-tangents.md#tangent-chord-converse) distinguishes testing a candidate line from using a tangent already given.

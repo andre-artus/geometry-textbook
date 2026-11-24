@@ -110,7 +110,7 @@ Source for the following entries: [DBE, CAPS Mathematics Grades 10–12](https:/
 | Specific treatment | CAPS grade | Location | Book chapter |
 | --- | --- | --- | --- |
 | Right-triangle sine, cosine and tangent ratios | 10 | Grade 10, Term 1, Trigonometry | T01 |
-| Circle theorems and their proofs | 11 | Grade 11, Term 3, Euclidean Geometry; printed p. 34 | O01–O04 |
+| Circle theorems and their proofs | 11 | Grade 11, Term 3, Euclidean Geometry; printed p. 34 | [O01–O04](../chapters/circles/01-chords-and-the-centre.md) |
 | Sine, cosine and area rules, with proofs | 11 | Grade 11, Term 3, Trigonometry | T04 |
 | General circle equation and tangent equations | 12 | Grade 12, Term 2, Analytical Geometry; printed p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
 | Formal proofs of triangle proportionality and similarity results | 12 | Grade 12, Term 3, Euclidean Geometry | S01–S03 |
@@ -259,9 +259,23 @@ Source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Port
 | --- | --- | --- |
 | Investigate and prove that a centre perpendicular bisects a chord, and that its perpendicular bisector contains the centre | 11, Term 3 | [O01](../chapters/circles/01-chords-and-the-centre.md#perpendicular-chord) |
 | Investigate and prove the centre/circumference angle relationship and equality of chord angles with vertices on the same side | 11, Term 3 | [O02](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#centre-circumference) |
-| Apply the listed circle theorems and applicable converses in connected geometry problems | 11, Term 3 | [O01–O02](../chapters/circles/01-chords-and-the-centre.md), extended in planned O03–O04 |
+| Apply the listed circle theorems and applicable converses in connected geometry problems | 11, Term 3 | [O01–O02](../chapters/circles/01-chords-and-the-centre.md), extended in [O03–O04](../chapters/circles/03-cyclic-quadrilaterals.md) |
 
 These entries date explicit proof/application requirements, rather than the earliest circle vocabulary. The source's centre-angle wording includes a side condition; O02 uses an intercepted-arc formulation and explicitly handles reflex central readings. O01's distance ordering and diameter-exception audit, and O02's particular independent converse/locus proof, are not individually assigned first-introduction grades here. The source's chord-distance numerical example supports the application scope; it does not separately date every equality or ordering theorem in O01.
+
+<a id="cyclic-figures-and-tangents"></a>
+## Cyclic figures and tangents
+
+Source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), Grade 11, Term 3, Euclidean Geometry, printed p. 34 (PDF page 39).
+
+| Verified treatment | CAPS placement | Book chapter |
+| --- | --- | --- |
+| Investigate and prove supplementary opposite angles of cyclic quadrilaterals | 11, Term 3 | [O03](../chapters/circles/03-cyclic-quadrilaterals.md#cyclic-angle-theorems) |
+| Accept radius–tangent perpendicularity as a starting fact for circle geometry | 11, Term 3 | [O04](../chapters/circles/04-tangents.md#radius-tangent) proves it independently |
+| Investigate and prove equal external tangent lengths and the tangent–chord theorem | 11, Term 3 | [O04](../chapters/circles/04-tangents.md) |
+| Apply the listed circle theorems and applicable converses in connected problems | 11, Term 3 | [O03–O04](../chapters/circles/03-cyclic-quadrilaterals.md) |
+
+These entries date the specified treatments, not first informal vocabulary. O03's reflected-centre proof and O04's complete construction argument are not separately assigned introduction grades. The curriculum accepts tangent perpendicularity here; this book supplies a proof. Its choice to prove converses supports independent study and is not a claim about which converse proofs are examined.
 
 ## Coverage still to verify
 

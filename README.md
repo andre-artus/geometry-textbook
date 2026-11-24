@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–VII complete; Part VIII begun, 24 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04, K01–K05 and O01–O02 are complete: thirty-five chapters with matching solutions and 158 SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–VII complete; Part VIII through O04, 24 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04, K01–K05 and O01–O04 are complete: thirty-seven chapters with matching solutions and 170 SVG diagrams. The remaining chapters are planned.
 
 ## Start here
 
@@ -44,6 +44,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [K05: coordinate proofs and transformation rules](chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md): derived motion formulas, general coordinate frames, midpoint/centroid proofs, a rectangle test and inverse-substitution image equations.
 - [O01: chords and the centre](chapters/circles/01-chords-and-the-centre.md): chord-bisector proofs, diameter exceptions, length/distance comparisons and specified arcs.
 - [O02: angles subtended by arcs and chords](chapters/circles/02-angles-subtended-by-arcs-and-chords.md): positional centre–circumference proof, same-segment results, semicircle theorem and converse.
+- [O03: cyclic quadrilaterals](chapters/circles/03-cyclic-quadrilaterals.md): opposite/exterior angles, independently proved concyclicity tests and cyclic special quadrilaterals.
+- [O04: tangents](chapters/circles/04-tangents.md): perpendicular-radius tests, all external tangents, equal tangent lengths and tangent–chord theorem/converse.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -69,4 +71,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Continue Part VIII with O03–O04: cyclic quadrilaterals and tests for concyclicity, then tangent results and the tangent–chord theorem. Keep converse proofs and the choice of angle or side explicit. Each instalment should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Complete Part VIII with O05–O06: intersecting-chord and secant products, power of a point, then a mixed circle-proof workshop. Derive the product relations from similarity and keep inside/outside distances and tangent cases explicit. Each instalment should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.

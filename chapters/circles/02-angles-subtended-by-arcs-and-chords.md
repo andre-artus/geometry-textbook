@@ -106,13 +106,13 @@ Their vertices lie on the same open arc AB, so both angles intercept the other a
 
 *Figure 4. P and Q give equal 70° angles. R, on the opposite arc, gives 110°. A common chord alone is insufficient for equality. Schematic.*
 
-**Opposite sides:** if P and R lie on opposite open arcs, their intercepted arcs together make the full circle. Thus their angles total **360°/2 = 180°**. This follows from the arc theorem directly. The next chapter will develop it as the opposite-angle theorem for cyclic quadrilaterals, with converse tests.
+**Opposite sides:** if P and R lie on opposite open arcs, their intercepted arcs together make the full circle. Thus their angles total **360°/2 = 180°**. This follows from the arc theorem directly. [O03](03-cyclic-quadrilaterals.md) develops it as the opposite-angle theorem for cyclic quadrilaterals, with converse tests.
 
 ### Worked example 3 — solve and validate an angle equation
 
 P and Q are on the same open arc AB of a known circle. Let ∠APB = (3x + 7)° and ∠AQB = (5x − 19)°. Same-segment equality gives **3x + 7 = 5x − 19**, so **x = 13** and each angle is **46°**. Both measures lie strictly between 0° and 180°. Their common intercepted arc measures **92°**.
 
-Without the information that all four points lie on the circle, the same-segment theorem cannot supply the equation. If instead one is trying to prove that four points are on a circle, a suitable **converse** is needed. That converse is deferred to O03; using this forward theorem would assume the conclusion.
+Without the information that all four points lie on the circle, the same-segment theorem cannot supply the equation. If instead one is trying to prove that four points are on a circle, a suitable **converse** is needed. [O03 proves that converse separately](03-cyclic-quadrilaterals.md#concyclicity-tests); using this forward theorem to establish its own circle hypothesis would assume the conclusion.
 
 <a id="semicircle-angle"></a>
 ## 5. A diameter gives a right angle — and conversely
@@ -179,4 +179,4 @@ E4. Why can the same-segment theorem not itself prove that four previously unrel
 
 Check the [exit answers](../../solutions/circles/02-angles-subtended-by-arcs-and-chords.md#exit-check).
 
-**Next planned:** O03, cyclic quadrilaterals and tests for concyclicity; see the [roadmap](../../CURRICULUM.md). [Revise triangle angles](../angles/03-triangle-angle-theorems.md).
+[Next: cyclic quadrilaterals](03-cyclic-quadrilaterals.md). [Revise triangle angles](../angles/03-triangle-angle-theorems.md).

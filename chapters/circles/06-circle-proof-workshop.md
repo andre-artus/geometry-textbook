@@ -170,4 +170,4 @@ E4. Does the tangential-quadrilateral proof establish its converse?
 
 [Exit answers](../../solutions/circles/06-circle-proof-workshop.md#exit-check).
 
-**Part VIII is complete. Next planned:** T01, right-triangle trigonometry. It begins with similarity-based ratios and calculator conventions; see the [roadmap](../../CURRICULUM.md).
+**Part VIII is complete.** [Next: right-triangle trigonometry](../trigonometry/01-right-triangle-trigonometry.md).

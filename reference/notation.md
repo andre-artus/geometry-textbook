@@ -364,3 +364,7 @@ Two linear equations may be different strings but have the same graph. Likewise 
 | x, y, z, w in a tangential quadrilateral | Four positive vertex-based tangent lengths, each paired only with the other tangent from the same vertex. They need not all be equal. |
 
 The [power convention](../chapters/circles/05-products-and-power-of-a-point.md#power-of-a-point) is signed without assigning negative values to ordinary segment lengths. At a point on the circle, power zero is a separate boundary case, not a licence to use external formulas with undefined tangent directions.
+
+## Trigonometric input and inverse notation
+
+sin θ, cos θ and tan θ are function values, with tan θ = sin θ/cos θ only when cos θ ≠ 0. The point on the unit circle is (cos θ, sin θ). [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md#inverse-trig) distinguishes sin⁻¹ from 1/sin; [T02](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#principal-inverses) gives principal inverse ranges and interval-solution rules. DEG and RAD select different angle units. In θ + 360°n or θ + 180°n, n is any integer. Square brackets include interval endpoints; a parenthesis excludes that endpoint. Radians, in the optional bridge, use θ_rad = πθ_deg/180.

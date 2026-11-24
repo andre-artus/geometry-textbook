@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–VIII complete, 24 November 2026.** The roadmap proposes 48 chapters in ten thematic parts. F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04, K01–K05 and O01–O06 are complete: thirty-nine chapters with matching solutions and 183 SVG diagrams. The remaining chapters are planned.
+**Current edition: Parts I–VIII complete; Part IX through T02, 24 November 2026.** The book has 41 completed chapters with matching solutions and 195 SVG diagrams. 7 chapters remain planned.
 
 ## Start here
 
@@ -48,6 +48,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [O04: tangents](chapters/circles/04-tangents.md): perpendicular-radius tests, all external tangents, equal tangent lengths and tangent–chord theorem/converse.
 - [O05: products and power of a point](chapters/circles/05-products-and-power-of-a-point.md): similarity proofs of chord/secant/tangent products, signed power and converse tests.
 - [O06: circle proof workshop](chapters/circles/06-circle-proof-workshop.md): dependency maps, contact chords, altitude circles, mixed proofs and tangential quadrilaterals.
+- [T01: Right-triangle trigonometry](chapters/trigonometry/01-right-triangle-trigonometry.md): worked examples, proofs and complete practice solutions.
+- [T02: Unit circle and directed angles](chapters/trigonometry/02-unit-circle-and-directed-angles.md): worked examples, proofs and complete practice solutions.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -73,4 +75,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Begin Part IX with T01–T02: right-triangle trigonometric ratios and calculator conventions, then unit-circle definitions and directed angles. Establish the ratios from similarity, explain inverse-function and degree-mode notation, and keep sign/domain conventions explicit. Each instalment should deliver finished chapters and solutions, update shared references and CAPS notes, and check its links and diagrams.
+Continue with T03–T04: exact values and identities, then general-triangle rules and the ambiguous SSA case.

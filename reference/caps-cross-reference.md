@@ -109,7 +109,7 @@ Source for the following entries: [DBE, CAPS Mathematics Grades 10–12](https:/
 
 | Specific treatment | CAPS grade | Location | Book chapter |
 | --- | --- | --- | --- |
-| Right-triangle sine, cosine and tangent ratios | 10 | Grade 10, Term 1, Trigonometry | T01 |
+| Right-triangle sine, cosine and tangent ratios | 10 | Grade 10, Term 1, Trigonometry | [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md) |
 | Circle theorems and their proofs | 11 | Grade 11, Term 3, Euclidean Geometry; printed p. 34 | [O01–O04](../chapters/circles/01-chords-and-the-centre.md) |
 | Sine, cosine and area rules, with proofs | 11 | Grade 11, Term 3, Trigonometry | T04 |
 | General circle equation and tangent equations | 12 | Grade 12, Term 2, Analytical Geometry; printed p. 47 | [K04](../chapters/coordinates/04-circle-equations.md) |
@@ -283,6 +283,11 @@ These entries date the specified treatments, not first informal vocabulary. O03'
 The [official FET CAPS source](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253) places reasoned circle problems in Grade 11 (overview printed p. 14; detailed Term 3 list p. 34) and specified proportionality/similarity proofs in Grade 12 (Term 3, printed p. 48). These are separately scoped treatments, already mapped above.
 
 [O05](../chapters/circles/05-products-and-power-of-a-point.md) extends that connected geometry with similarity-derived segment products, signed power and product converses. [O06](../chapters/circles/06-circle-proof-workshop.md) consolidates the established tools and adds a contact-chord formula and tangential-quadrilateral side sums. No first-introduction grade or claim of prescription is assigned here to those particular extensions. Their logical place in this curriculum-neutral book follows from their prerequisites.
+
+<a id="trigonometry-treatment"></a>
+## Trigonometry: separately scoped treatments
+
+Source: [DBE FET CAPS Mathematics](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253), overview printed p. 15 and the relevant term statements. Right-triangle ratios and extension over 0°–360° have Grade 10 treatments; general-triangle sine, cosine and area rules with proofs have Grade 11 treatment; compound/double-angle proof work has Grade 12 treatment. The book's broader directed turns, optional radians, inverse-domain explanations and particular proof routes are not individually assigned introduction grades. [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md) and [T02](../chapters/trigonometry/02-unit-circle-and-directed-angles.md) follow mathematical prerequisites.
 
 ## Coverage still to verify
 

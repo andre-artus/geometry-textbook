@@ -131,8 +131,10 @@ This index links to explanations where they first appear. It will grow as chapte
 | Point | [An intuitive description of an exact position](../chapters/foundations/01-points-lines-segments-rays.md#point) |
 | Polygon; side; vertex | [A simple closed chain of straight sides and its interior](../chapters/foundations/03-figures-and-classification.md#polygon) |
 | Polyhedron; face; edge; spatial vertex | [A solid with flat polygonal faces, joining segments and corners](../chapters/measurement/04-solids-nets-and-prisms.md#solid-vocabulary) |
+| Power of a point | [Signed squared-distance difference OP² − r² relative to a specified circle](../chapters/circles/05-products-and-power-of-a-point.md#power-of-a-point) |
 | Prism; right prism; oblique prism; lateral surface | [Congruent parallel polygon bases and their joining faces](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
+| Proof dependency map | [A record of which premises and established results justify each proof step](../chapters/circles/06-circle-proof-workshop.md#proof-dependency-map) |
 | Proportion; proportional lengths; linear scale factor | [One consistently directed common ratio for positive corresponding lengths](../chapters/similarity/01-similarity-and-enlargement.md#proportion-bridge) |
 | Quadrants | [The four open sign regions, excluding both axes](../chapters/coordinates/01-the-cartesian-plane.md#quadrants) |
 | Quadratic equation; root | [An equation with non-zero squared leading term; a value satisfying it](../chapters/coordinates/04-circle-equations.md#quadratic-bridge) |
@@ -161,6 +163,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
 | Symmetry | [An isometry mapping the complete specified figure onto itself](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#symmetry) |
 | Tangent segment; tangent length | [Finite segment from an external point to its contact on a tangent line](../chapters/circles/04-tangents.md#equal-tangents) |
+| Tangential quadrilateral; circumscribed quadrilateral | [Convex quadrilateral surrounding a circle tangent to all four side segments](../chapters/circles/06-circle-proof-workshop.md#tangential-quadrilateral) |
 | Tessellation; edge-to-edge tiling; regular tessellation | [Whole-plane tiles without gaps or interior overlap, with stated edge and polygon restrictions](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#tessellation) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
 | Transformation; image; preimage | [A point rule, its output point and an input giving that output](../chapters/transformations/01-isometries.md#transformation-image) |

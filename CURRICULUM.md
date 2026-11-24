@@ -4,7 +4,7 @@
 
 This book is organised by mathematical ideas and their prerequisites, for an older student studying independently. It develops the geometry broadly associated with Grades 5–12, including earlier foundations where needed. School grades do not determine the chapter order, reading level or pace.
 
-The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04, K01–K05 and O01–O04 are complete: Parts I–VII and Part VIII through O04, thirty-seven chapters with exercises, solutions and 170 SVG diagrams. The remaining chapters are planned.** Planned titles are plain text because their files do not yet exist.
+The 48 proposed chapters are grouped into ten parts. Repeated school-year treatments have been combined into connected topic sequences. **F01–F06, A01–A04, C01–C05, M01–M05, S01–S04, X01–X04, K01–K05 and O01–O06 are complete: Parts I–VIII, thirty-nine chapters with exercises, solutions and 183 SVG diagrams. The remaining chapters are planned.** Planned titles are plain text because their files do not yet exist.
 
 Read the parts in order for one complete route. Once the foundations are secure, the prerequisite column also supports alternative routes. Mathematical reasoning begins in F01, becomes explicit in F04, and continues throughout. Each chapter may contain several study sessions.
 
@@ -114,8 +114,8 @@ Folder: `circles`.
 | O02 | **[Angles subtended by arcs and chords](chapters/circles/02-angles-subtended-by-arcs-and-chords.md)** — intercepted arcs and reflex readings, all centre/circumference proof positions, same-segment results and the semicircle theorem/converse. | O01, A03, C03, S03; K02–K03 for coordinate comparison |
 | O03 | **[Cyclic quadrilaterals](chapters/circles/03-cyclic-quadrilaterals.md)** — opposite/exterior angle results, circumradius lemma and independently proved same-chord converse tests, cyclic rectangles and rhombi. | O02, A04, C02, C05, F04 |
 | O04 | **[Tangents](chapters/circles/04-tangents.md)** — geometric radius–tangent equivalence, existence/completeness of external tangents, equal lengths, tangent–chord theorem and converse with ray/side conditions. | O03, C02, C04, M02, F04 |
-| O05 | Intersecting chords, secants and power of a point — derive product relations by similarity and state inside/outside conditions. | O04, S02, M02 |
-| O06 | Circle proof workshop — mixed problems, auxiliary constructions, converse reasoning and theorem dependency maps. | O05, C05, S03 |
+| O05 | **[Products and power of a point](chapters/circles/05-products-and-power-of-a-point.md)** — AA proofs of chord/secant/tangent products, signed power, inside/outside/boundary cases and membership/order-sensitive converse tests. | O04, S02, M02; K04 quadratic bridge for selected exercises |
+| O06 | **[Circle proof workshop](chapters/circles/06-circle-proof-workshop.md)** — dependency maps, contact-chord formula, altitude circles, parallel tangent equivalence, product converses and tangential-quadrilateral side sums. | O05, C05, S03, A02 |
 
 The proofs use congruence and similarity already established. Circle equations in K04 provide another approach, but this part's core synthetic proofs do not require analytic geometry.
 

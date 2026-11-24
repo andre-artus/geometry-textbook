@@ -351,3 +351,16 @@ Two linear equations may be different strings but have the same graph. Likewise 
 | Opposite sides of AB | A half-plane condition relative to the complete **chord line** AB. In the [tangent–chord theorem/converse](../chapters/circles/04-tangents.md#tangent-chord), the tangent-ray point T and inscribed-angle vertex C must lie on opposite sides. |
 
 [O03](../chapters/circles/03-cyclic-quadrilaterals.md#concyclicity-tests) uses same-side **equal** viewing angles or opposite-side **supplementary** viewing angles to establish a common circle. [O04](../chapters/circles/04-tangents.md#tangent-chord-converse) distinguishes testing a candidate line from using a tangent already given.
+
+## Circle products and signed power
+
+| Notation | Meaning and conditions |
+| --- | --- |
+| $PA\cdot PB$ | Multiplication of lengths, with squared-length units. Inside P it uses two chord portions; with P–A–B outside it uses near and whole far distances. |
+| P–A–B; PB = PA + AB | External secant order. AB is the interior chord, while PB starts at P and ends at the far point B. |
+| $\operatorname{Pow}_{\Gamma}(P)$ | “Power of P relative to gamma”; Γ names the circle. Defined as OP² − r², so negative inside, zero on the circle and positive outside. Ordinary inside products equal **minus power**. |
+| D′ in the product converse | The constructed other intersection of a line with a known circumcircle; equality of positive distances on the same ray proves D′ = D. |
+| OM · OP = r² | Contact-chord formula for external P, with M the midpoint of its two-contact chord and O–M–P. It implies 0 < OM < r. |
+| x, y, z, w in a tangential quadrilateral | Four positive vertex-based tangent lengths, each paired only with the other tangent from the same vertex. They need not all be equal. |
+
+The [power convention](../chapters/circles/05-products-and-power-of-a-point.md#power-of-a-point) is signed without assigning negative values to ordinary segment lengths. At a point on the circle, power zero is a separate boundary case, not a licence to use external formulas with undefined tangent directions.

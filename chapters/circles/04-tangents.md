@@ -179,4 +179,4 @@ E4. Which extra placement condition accompanies equal angles in the tangent–ch
 
 [Exit answers](../../solutions/circles/04-tangents.md#exit-check).
 
-**Next planned:** O05–O06, chord/secant products, power of a point and a circle proof workshop; see the [roadmap](../../CURRICULUM.md).
+[Next: products and power of a point](05-products-and-power-of-a-point.md).

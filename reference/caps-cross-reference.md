@@ -277,6 +277,13 @@ Source: [DBE, CAPS Mathematics Grades 10–12](https://www.education.gov.za/Port
 
 These entries date the specified treatments, not first informal vocabulary. O03's reflected-centre proof and O04's complete construction argument are not separately assigned introduction grades. The curriculum accepts tangent perpendicularity here; this book supplies a proof. Its choice to prove converses supports independent study and is not a claim about which converse proofs are examined.
 
+<a id="circle-products-and-workshop"></a>
+## Circle products and the proof workshop
+
+The [official FET CAPS source](https://www.education.gov.za/Portals/0/CD/National%20Curriculum%20Statements%20and%20Vocational/CAPS%20FET%20_%20MATHEMATICS%20_%20GR%2010-12%20_%20Web_1133.pdf?ver=2015-01-27-154314-253) places reasoned circle problems in Grade 11 (overview printed p. 14; detailed Term 3 list p. 34) and specified proportionality/similarity proofs in Grade 12 (Term 3, printed p. 48). These are separately scoped treatments, already mapped above.
+
+[O05](../chapters/circles/05-products-and-power-of-a-point.md) extends that connected geometry with similarity-derived segment products, signed power and product converses. [O06](../chapters/circles/06-circle-proof-workshop.md) consolidates the established tools and adds a contact-chord formula and tangential-quadrilateral side sums. No first-introduction grade or claim of prescription is assigned here to those particular extensions. Their logical place in this curriculum-neutral book follows from their prerequisites.
+
 ## Coverage still to verify
 
 As chapters are written, extend this reference to the earlier CAPS phases for first shape recognition, elementary spatial measurement and informal motions, and to the particular symmetry treatments. The angle, measurement and transformation entries above remain scoped to the specified treatments. Record separate dates where a familiar idea develops into a new result. Check enrichment topics individually rather than assuming every planned extension is prescribed in CAPS.

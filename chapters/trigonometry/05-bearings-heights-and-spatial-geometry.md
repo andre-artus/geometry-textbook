@@ -122,4 +122,4 @@ Bearings are clockwise from north, with signed components d sin β east and d co
 
 E1. Reverse of 300°? E2. Which horizontal side is used under the 8–6–3 box diagonal? E3. Face altitude or corner edge: which uses the base half-diagonal? E4. In a guaranteed enclosure, which way is a lower bound rounded?
 
-[Exit answers](../../solutions/trigonometry/05-bearings-heights-and-spatial-geometry.md#exit-check). **Part IX is complete. Next planned:** P01, further proof methods; see the [roadmap](../../CURRICULUM.md).
+[Exit answers](../../solutions/trigonometry/05-bearings-heights-and-spatial-geometry.md#exit-check). **Part IX is complete.** [Next: further proof methods](../synthesis/01-further-proof-methods.md).

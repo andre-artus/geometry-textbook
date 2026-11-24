@@ -168,6 +168,11 @@ This register lists named results whose proofs have been written. Definitions, s
 | T-T04-02 | [Cosine rule](../chapters/trigonometry/04-general-triangle-rules.md#cosine-rule) | K02 coordinate distance and sin² + cos² = 1; all interior-angle positions covered. |
 | T-T04-03 | [Sine rule and circumradius constant](../chapters/trigonometry/04-general-triangle-rules.md#sine-rule) | T-T04-01, positive sides/interior sines; 2R extension uses O02's diameter and same/opposite-arc angles. |
 | T-T05-01 | [East/north components of a bearing displacement](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#bearings) | T02 terminal-ray coordinates and T03 complementary identities, with standard angle 90° − bearing. |
+| T-P02-01 | [Midpoint parallelogram and half-area relation](../chapters/synthesis/02-integrated-proof-workshop.md#midpoint-parallelogram) | S03 midpoint theorem and S04 area scale on four corner triangles; original quadrilateral convex. |
+| L-P02-01 | [Internal-bisector point has equal perpendicular arm-line distances](../chapters/synthesis/02-integrated-proof-workshop.md#incentre) | Acute half-angles, unique perpendicular feet and AAS with common hypotenuse. |
+| T-P02-02 | [Unique incentre/incircle and K = rs](../chapters/synthesis/02-integrated-proof-workshop.md#incentre) | E-CX3 bisector meeting, L-P02-01, disk/half-plane containment, unique tangent, RHS and finite triangle-area partition. |
+| T-P02-03 | [Maximum rectangle area for a fixed perimeter](../chapters/synthesis/02-integrated-proof-workshop.md#rectangle-maximum) | Area/perimeter formulas and completing the square over 0 < x < p/2; equality uniquely at a square up to congruence. |
+| T-P02-04 | [Centre line is common-chord perpendicular bisector](../chapters/synthesis/02-integrated-proof-workshop.md#common-chord) | C05 equal-distance locus and distinct-centre line uniqueness; two distinct intersections required. |
 
 The first entry is deliberately short: it demonstrates how a general proof makes every dependency visible. The completed register now includes coordinate transformation rules, general analytic proofs, chord relationships, cyclic converses, tangent theorems, product/power results and mixed circle proofs. Definitions and accepted foundations retain their separate roles below.
 

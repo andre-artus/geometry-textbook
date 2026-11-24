@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Definitions](definitions.md) · [Sample lesson](../chapters/foundations/01-points-lines-segments-rays.md)
 
-Geometry asks you to explain why an answer follows. This reference starts with the objects in F01. [F04: mathematical statements and reasoning](../chapters/foundations/04-mathematical-statements-and-reasoning.md) develops definitions, axioms, implications, converses and direct proof. Further proof methods will be added later.
+Geometry asks you to explain why an answer follows. This reference starts with the objects in F01. [F04: mathematical statements and reasoning](../chapters/foundations/04-mathematical-statements-and-reasoning.md) develops definitions, axioms, implications, converses and direct proof. [P01](../chapters/synthesis/01-further-proof-methods.md) now develops contrapositive, contradiction, cases and existence/uniqueness audits.
 
 <a id="claim"></a>
 ## Claims and their conditions
@@ -223,3 +223,7 @@ The [inside product converse](../chapters/circles/05-products-and-power-of-a-poi
 ## Spatial sections and bounds
 
 [T05](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#line-plane-angle) identifies a horizontal projection before forming the vertical right triangle. A perspective picture cannot establish the required lengths or angles. Bounds come from stated input intervals and an all-input extremum argument such as acute tangent monotonicity; finite samples alone are not a guarantee. The model's assumptions determine what the resulting enclosure covers.
+
+## Further methods and integrated arguments
+
+[P01](../chapters/synthesis/01-further-proof-methods.md) formalises methods already used in the book. A contrapositive retains the original implication's truth; a converse needs a separate proof. Negating an inequality retains its boundary, and case partitions must be exhaustive. Ordinary classical two-valued logic underlies the contradiction arguments. [P02's incircle proof](../chapters/synthesis/02-integrated-proof-workshop.md#incentre) constructs the bisector intersection, establishes equal side-line distances, shows the disk and contact feet lie inside the triangle, and only then proves concurrency and uniqueness. Its area-maximum argument proves a bound for the entire rectangle family rather than selecting the best sample.

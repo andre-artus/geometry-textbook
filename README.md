@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**Current edition: Parts I–IX complete, 24 November 2026.** The book has 44 completed chapters with matching solutions and 213 SVG diagrams. 4 chapters remain planned.
+**Current edition: Parts I–IX complete; Part X through P02, 24 November 2026.** The book has 46 completed chapters with matching solutions and 224 SVG diagrams. 2 chapters remain planned.
 
 ## Start here
 
@@ -53,6 +53,8 @@ A connected geometry textbook for an **older student studying independently**. T
 - [T03: Exact values and identities](chapters/trigonometry/03-exact-values-and-identities.md): worked examples, proofs and complete practice solutions.
 - [T04: General triangle rules](chapters/trigonometry/04-general-triangle-rules.md): worked examples, proofs and complete practice solutions.
 - [T05: Bearings, heights and spatial geometry](chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md): worked examples, proofs and complete practice solutions.
+- [P01: Further proof methods](chapters/synthesis/01-further-proof-methods.md): worked examples, proofs and complete practice solutions.
+- [P02: Integrated proof workshop](chapters/synthesis/02-integrated-proof-workshop.md): worked examples, proofs and complete practice solutions.
 - [Reasoning and proof](reference/reasoning-and-proof.md): an introductory reference that will grow with the book.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
@@ -78,4 +80,4 @@ Keep the folder together when copying it. Chapters, solutions and diagrams use m
 
 ## Suggested next instalment
 
-Begin Part X with P01–P02: proof methods, foundations audits and integrated proofs.
+Complete Part X with P03–P04: design/modelling, cumulative assessments and optional onward-study extensions; then review the whole book.

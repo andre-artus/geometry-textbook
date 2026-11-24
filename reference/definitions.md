@@ -51,6 +51,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Congruent figures | [An exact match under elementary rigid motions or their finite combinations](../chapters/congruence/01-congruence-and-correspondence.md#congruence) |
 | Conjecture | [A proposed claim not yet established](../chapters/foundations/04-mathematical-statements-and-reasoning.md#conjecture) |
 | Construction; compass; straightedge | [Finite line/circle procedures and the exact tool model](../chapters/congruence/04-straightedge-and-compass-constructions.md#construction-tools) |
+| Contrapositive; inverse implication | [Logical relatives of an implication, distinguished from its converse](../chapters/synthesis/01-further-proof-methods.md#contrapositive) |
 | Converse | [Reversing hypothesis and conclusion](../chapters/foundations/04-mathematical-statements-and-reasoning.md#converse) |
 | Convex; concave | [Whether every joining segment stays in the figure](../chapters/foundations/03-figures-and-classification.md#convex-concave) |
 | Coordinate differences; delta x and delta y | [Signed changes between the corresponding entries of two points](../chapters/coordinates/02-distance-and-midpoint.md#coordinate-differences) |
@@ -92,6 +93,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | If and only if | [Both directions of an implication](../chapters/foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if) |
 | Image of a set | [The images of all points of the original set](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#image-loci) |
 | Implication; hypothesis; conclusion | [The conditions and conclusion of an “if, then” statement](../chapters/foundations/04-mathematical-statements-and-reasoning.md#implication) |
+| Incentre; incircle; inradius; semiperimeter | [Internal-bisector centre, side-tangent circle and K = rs notation](../chapters/synthesis/02-integrated-proof-workshop.md#incentre) |
 | Inclination of a line | [Direction angle in [0°, 180°), with slope equal to tangent when non-vertical](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#inclination) |
 | Included angle; included side | [The angle between two sides; the side joining two angle vertices](../chapters/congruence/02-triangle-congruence-criteria.md#included-information) |
 | Inscribed angle; intercepted arc; subtend | [Angle at a circle point and the opposite arc not containing its vertex](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#inscribed-angle) |
@@ -141,6 +143,8 @@ This index links to explanations where they first appear. It will grow as chapte
 | Power of a point | [Signed squared-distance difference OP² − r² relative to a specified circle](../chapters/circles/05-products-and-power-of-a-point.md#power-of-a-point) |
 | Prism; right prism; oblique prism; lateral surface | [Congruent parallel polygon bases and their joining faces](../chapters/measurement/04-solids-nets-and-prisms.md#prism) |
 | Proof | [An argument that establishes a claim under its stated conditions](reasoning-and-proof.md#proof) |
+| Proof by cases | [An exhaustive partition of the allowed inputs with a proof for each case](../chapters/synthesis/01-further-proof-methods.md#cases) |
+| Proof by contradiction | [Assume the negated conclusion and derive an explicit incompatibility](../chapters/synthesis/01-further-proof-methods.md#contradiction) |
 | Proof dependency map | [A record of which premises and established results justify each proof step](../chapters/circles/06-circle-proof-workshop.md#proof-dependency-map) |
 | Proportion; proportional lengths; linear scale factor | [One consistently directed common ratio for positive corresponding lengths](../chapters/similarity/01-similarity-and-enlargement.md#proportion-bridge) |
 | Pyramid; right regular pyramid; pyramid slant height | [Polygon base, common apex, perpendicular height and face altitude](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#pyramid) |
@@ -185,6 +189,7 @@ This index links to explanations where they first appear. It will grow as chapte
 | Triangulation; vertex triangulation | [An internal triangle partition with no extra vertices](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation) |
 | Trigonometric identity | [Equality on an explicitly stated input domain, distinguished from an equation](../chapters/trigonometry/03-exact-values-and-identities.md#identities-domains) |
 | Unit circle; general-angle sine and cosine | [Radius-one circle and coordinate definitions](../chapters/trigonometry/02-unit-circle-and-directed-angles.md#standard-position) |
+| Universal and existential statements; quantifiers | [For every and there exists, with their correct negations](../chapters/synthesis/01-further-proof-methods.md#quantifiers-negation) |
 | Vertically opposite angles | [Opposite sectors at a crossing, with opposite ray pairs](../chapters/angles/01-angles-at-a-point-and-on-a-line.md#vertically-opposite) |
 | Volume | [Occupied space measured in cubic units, with explicit measurement properties](../chapters/measurement/04-solids-nets-and-prisms.md#volume-units) |
 

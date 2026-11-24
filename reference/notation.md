@@ -376,3 +376,7 @@ sin²θ means (sin θ)². Sec, csc and cot are reciprocal functions with stated 
 ## Bearings and bounded models
 
 A bearing β is clockwise from north in [000°, 360°), while a standard angle is counterclockwise from east. Horizontal components are E = d sin β and N = d cos β; signs select the quadrant before using an inverse tangent. Elevation/depression use the observer's horizontal in a vertical plane. [T05](../chapters/trigonometry/05-bearings-heights-and-spatial-geometry.md#measurement-bounds) uses inequalities as guaranteed model enclosures, with lower bounds rounded down and upper bounds up.
+
+## Logical and synthesis notation
+
+∀ means for every; ∃ means there exists; ¬ means not; ⇒ denotes implication. [P01](../chapters/synthesis/01-further-proof-methods.md#contrapositive) treats P/Q as statements when using logical formulas, rather than point names. In [P02](../chapters/synthesis/02-integrated-proof-workshop.md#incentre), r is inradius, R circumradius, s semiperimeter and K area: K = rs and R = abc/(4K). A logical inverse, an inverse function and an inverse transformation are different uses of the word inverse.

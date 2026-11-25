@@ -47,8 +47,10 @@ Give theorem statements their hypotheses, conclusions, stable anchors and links 
 ## SVG diagrams
 
 - Store each SVG separately under the chapter's topic directory in `diagrams/`. Use meaningful numbered filenames.
-- Set a `viewBox`, an explicit white background, `role="img"`, and linked `title` and `desc` elements. Include useful Markdown alt text and a caption.
+- Set a `viewBox`, an explicit white background as the light-mode fallback, `role="img"`, and linked `title` and `desc` elements. Include useful Markdown alt text and a caption.
 - Use readable labels, clear line weights, high contrast and generous space. Colour may reinforce meaning; line patterns, labels or marks must carry it without colour.
+- Embed the shared light/dark palette with `python tools/theme_diagrams.py` after creating or regenerating diagrams. It adds a self-contained `prefers-color-scheme` stylesheet while preserving every original paint attribute, label, font and geometric value. The palette lives in [tools/theme_diagrams.py](tools/theme_diagrams.py); add a deliberate dark counterpart there when introducing a new colour. Avoid automatic colour inversion.
+- Keep dark overrides inside `@media screen and (prefers-color-scheme: dark)`. Printing retains the original light palette. Viewers that ignore the stylesheet retain the light fallback. Run `python tools/theme_diagrams.py --check` and `python tools/check_diagram_themes.py`, and inspect the [theme comparison](DIAGRAM-THEMES.html) in a browser. The book checker also rejects missing or stale theme styles.
 - Set ordinary diagram text, point labels, measurements and headings in `Cambria, Cambria Math, STIX Two Text, DejaVu Serif, serif`. Cambria is the preferred family; the fallbacks cover other readers. The installed Cambria regular and bold fonts include subscript digits ₀–₉ and the subscript letters used here, so indexed labels such as A₁ and Xᵢ keep a consistent appearance. Check rendered subscripts whenever changing fonts; do not substitute normal-height digits for indices.
 - Match mathematical symbols to the chapter text: use the actual character ℓ for `$\ell$`, and α, β, γ for the corresponding Greek letters. SVG text does not interpret LaTeX. Keep spoken names such as “ell” in pronunciation explanations or accessible descriptions, rather than substituting them for visible symbol labels. Check the rendered glyphs in the diagram font.
 - Set line labels in conventional mathematical lettering: looped ℓ with mathematical italic 𝑘, 𝑡, 𝑝 and 𝑞, using `Cambria Math, STIX Two Math, DejaVu Serif, serif`. Use the same glyphs in diagram equations containing those labels. Keep explanatory sentences and numerical measurements in the ordinary diagram font. The approved comparison is a looped ell with mathematical italic lowercase variables, not script versions of every letter.
@@ -61,3 +63,9 @@ Give theorem statements their hypotheses, conclusions, stable anchors and links 
 ## Review before delivery
 
 Check the mathematics, prerequisites, solution coverage, links, anchors and diagram labels. Inspect rendered diagrams at reading size. Read the chapter as a learner who has only the stated prerequisites. Update the roadmap status only when the chapter and its answers meet the project standard.
+
+## Reader colour-scheme integration
+
+The chapter images remain ordinary external SVG images. Browsers can pass the embedding element’s `color-scheme` into the SVG’s `prefers-color-scheme` query; a reader that uses its own theme switch should set `color-scheme: light` or `dark` on the relevant page/image container. A dark background by itself does not communicate that choice. Standalone SVGs can follow the browser/system preference. This behaviour is specified in [CSS Color Adjustment](https://drafts.csswg.org/css-color-adjust/#color-scheme-prop) and illustrated in [MDN’s embedded SVG example](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme#embedded_elements).
+
+The implementation uses a media query rather than requiring `light-dark()` or CSS custom properties. Literal light colours remain available to simpler SVG renderers. Raster exports capture whichever palette the exporting tool renders; they cannot switch themes afterwards. No scripts, remote stylesheets or external fonts are added to the diagrams.

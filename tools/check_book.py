@@ -8,6 +8,7 @@ from collections import Counter
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
+from theme_diagrams import theme_style
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -191,6 +192,10 @@ for path in svgs:
     labelled = element.get("aria-labelledby", "").split()
     check(len(labelled) >= 2 and all(key in ids for key in labelled), f"SVG accessibility: {path}")
     check("Arial" not in read(path), f"Unexpected Arial font: {path}")
+    style = element.find('s:style[@id="diagram-theme"]', NS)
+    expected_style = ET.fromstring(theme_style(read(path))).text
+    check(style is not None and style.text == expected_style,
+          f"SVG light/dark theme missing or stale: {path}")
     for node in element.iter():
         check(node.tag.rsplit("}", 1)[-1] not in ("script", "foreignObject"), f"SVG active content: {path}")
         for key, value in node.attrib.items():

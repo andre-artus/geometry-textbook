@@ -79,6 +79,8 @@ The main route runs from foundations through angles, congruence and construction
 
 Use a Markdown reader that supports relative links, SVG images, HTML anchors and LaTeX mathematics between `$...$` and `$$...$$`. New notation also receives a plain-language explanation. Some basic previews show mathematical source instead of typesetting it.
 
+All 244 diagrams include light and dark palettes. Compatible readers switch them through `prefers-color-scheme`; printing and simpler SVG viewers retain light colours. A reader’s own theme switch needs to expose its colour scheme to embedded images. [Compare the two palettes](DIAGRAM-THEMES.html) in a browser.
+
 Keep the folder together when copying it. Chapters, solutions and diagrams use matching topic folders and relative links. SVGs are separate editable files with accessible titles and descriptions. The [editorial conventions](AUTHORING.md) explain the format.
 
 ## Further study

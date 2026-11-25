@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Geometry diagrams — light and dark</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+    body { margin: 0; padding: 2rem; background: #e9edf2; color: #172b4d; }
+    main { max-width: 1080px; margin: auto; }
+    h1 { margin-bottom: .5rem; font-size: 1.9rem; }
+    p { line-height: 1.6; max-width: 78ch; }
+    a { color: inherit; }
+    section { margin-top: 2rem; }
+    h2 { font-size: 1.1rem; margin-bottom: .65rem; }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    figure { margin: 0; border-radius: .6rem; overflow: hidden; }
+    figcaption { padding: .75rem 1rem; font-weight: 600; font-size: .85rem; }
+    .light { color-scheme: light; background: white; color: #172b4d; }
+    .dark { color-scheme: dark; background: #111827; color: #e5edf8; }
+    img { display: block; width: 100%; height: auto; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0b1220; color: #e5edf8; }
+    }
+    @media (max-width: 700px) {
+      body { padding: 1rem; }
+      .pair { grid-template-columns: 1fr; }
+    }
+    @media print {
+      :root { color-scheme: light; }
+      body { background: white; color: #172b4d; }
+      .pair { grid-template-columns: 1fr; }
+      .dark { display: none; }
+      section { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Geometry diagrams in light and dark</h1>
+  <p>Each pair displays the same SVG file. The two columns request different colour schemes,
+    so you can compare lettering, line patterns and shaded regions together.
+    In the textbook, compatible readers choose the scheme automatically. Printing uses light colours.</p>
+  <p><a href="README.md">Back to the textbook</a></p>
+
+  <section>
+    <h2>Exterior circle angles</h2>
+    <div class="pair">
+      <figure class="light"><figcaption>Light</figcaption><img src="diagrams/circles/04-two-secant-angle.svg" alt="Two external secants and their intercepted arcs in light mode"></figure>
+      <figure class="dark"><figcaption>Dark</figcaption><img src="diagrams/circles/04-two-secant-angle.svg" alt="The same secant diagram in dark mode"></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Cavalieri's principle</h2>
+    <div class="pair">
+      <figure class="light"><figcaption>Light</figcaption><img src="diagrams/measurement/05-cavalieri-shear.svg" alt="Right and sheared prisms in light mode"></figure>
+      <figure class="dark"><figcaption>Dark</figcaption><img src="diagrams/measurement/05-cavalieri-shear.svg" alt="The same prisms in dark mode"></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Mathematical line labels</h2>
+    <div class="pair">
+      <figure class="light"><figcaption>Light</figcaption><img src="diagrams/angles/02-transversal-positions.svg" alt="A transversal and labelled lines in light mode"></figure>
+      <figure class="dark"><figcaption>Dark</figcaption><img src="diagrams/angles/02-transversal-positions.svg" alt="The same line labels and angles in dark mode"></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Shaded area partitions</h2>
+    <div class="pair">
+      <figure class="light"><figcaption>Light</figcaption><img src="diagrams/similarity/03-centroid-areas.svg" alt="Six equal-area triangles around a centroid in light mode"></figure>
+      <figure class="dark"><figcaption>Dark</figcaption><img src="diagrams/similarity/03-centroid-areas.svg" alt="The same six shaded triangles in dark mode"></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Solid geometry</h2>
+    <div class="pair">
+      <figure class="light"><figcaption>Light</figcaption><img src="diagrams/similarity/04-three-tetrahedra.svg" alt="A prism partitioned into tetrahedra in light mode"></figure>
+      <figure class="dark"><figcaption>Dark</figcaption><img src="diagrams/similarity/04-three-tetrahedra.svg" alt="The same tetrahedron partition in dark mode"></figure>
+    </div>
+  </section>
+</main>
+</body>
+</html>

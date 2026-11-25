@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 955 numbered exercises and assessment questions, 192 exit-check questions and 240 SVG diagrams. The chapter sequence and whole-book consistency review are complete. Updated 25 November 2026 with an expanded Cavalieri study.
+**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 973 numbered exercises and assessment questions, 192 exit-check questions and 244 SVG diagrams. The chapter sequence and whole-book consistency review are complete. Updated 25 November 2026 with expanded Cavalieri and circle-angle studies.
 
 ## Start here
 
@@ -44,9 +44,9 @@ A connected geometry textbook for an **older student studying independently**. T
 - [K04: circle equations](chapters/coordinates/04-circle-equations.md): distance loci, completing squares, a derived quadratic formula, line/circle intersections, tangent proofs/equations and circle/circle systems.
 - [K05: coordinate proofs and transformation rules](chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md): derived motion formulas, general coordinate frames, midpoint/centroid proofs, a rectangle test and inverse-substitution image equations.
 - [O01: chords and the centre](chapters/circles/01-chords-and-the-centre.md): chord-bisector proofs, diameter exceptions, length/distance comparisons and specified arcs.
-- [O02: angles subtended by arcs and chords](chapters/circles/02-angles-subtended-by-arcs-and-chords.md): positional centre–circumference proof, same-segment results, semicircle theorem and converse.
+- [O02: angles subtended by arcs and chords](chapters/circles/02-angles-subtended-by-arcs-and-chords.md): positional centre–circumference proof, same-segment results, semicircle theorem/converse and the interior chord-angle half-sum.
 - [O03: cyclic quadrilaterals](chapters/circles/03-cyclic-quadrilaterals.md): opposite/exterior angles, independently proved concyclicity tests and cyclic special quadrilaterals.
-- [O04: tangents](chapters/circles/04-tangents.md): perpendicular-radius tests, all external tangents, equal tangent lengths and tangent–chord theorem/converse.
+- [O04: tangents and exterior circle angles](chapters/circles/04-tangents.md): perpendicular-radius tests, all external tangents, equal tangent lengths, tangent–chord theorem/converse and exterior arc-angle half-differences.
 - [O05: products and power of a point](chapters/circles/05-products-and-power-of-a-point.md): similarity proofs of chord/secant/tangent products, signed power and converse tests.
 - [O06: circle proof workshop](chapters/circles/06-circle-proof-workshop.md): dependency maps, contact chords, altitude circles, mixed proofs and tangential quadrilaterals.
 - [T01: Right-triangle trigonometry](chapters/trigonometry/01-right-triangle-trigonometry.md): worked examples, proofs and complete practice solutions.

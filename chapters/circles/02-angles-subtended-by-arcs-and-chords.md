@@ -4,11 +4,11 @@
 
 **Place in the book:** Part VIII, circle geometry.  
 **Prerequisites:** [O01's chords and specified arcs](01-chords-and-the-centre.md), [A03's triangle angle theorems](../angles/03-triangle-angle-theorems.md), [C03's isosceles theorem](../congruence/03-triangle-and-quadrilateral-proofs.md), and [S03's hypotenuse-midpoint result](../similarity/03-midpoints-medians-and-right-triangles.md#hypotenuse-median) for the semicircle converse. [K02–K03](../coordinates/03-slope-lines-and-intersections.md) support the coordinate comparison in Worked example 5 and Exercise 21.  
-**You will learn to:** identify the arc intercepted by an angle, prove the centre–circumference relationship in all positions, use same-segment and semicircle results, and distinguish a theorem from a test that needs its converse.
+**You will learn to:** identify the arc intercepted by an angle, prove the centre–circumference relationship in all positions, prove the interior intersecting-chord angle formula, use same-segment and semicircle results, and distinguish a theorem from a test that needs its converse.
 
 **CAPS reference:** centre/circumference and same-side chord-angle theorems have an explicit Grade 11 proof treatment. Our intercepted-arc formulation includes reflex central readings. See the [scoped source notes](../../reference/caps-cross-reference.md#chords-and-circle-angles).
 
-Suggested sessions: Section 1 for the language, Sections 2–3 for the proof and arc choices, then Sections 4–5 for consequences and mixed applications. Read the proof even if the numerical rule is familiar.
+Suggested sessions: Section 1 for the language, Sections 2–3 for the proof and arc choices, then Sections 4–6 for consequences, interior intersections and mixed applications. Read the proof even if the numerical rule is familiar.
 
 ## Diagnostic — choose your route
 
@@ -16,7 +16,7 @@ Suggested sessions: Section 1 for the language, Sections 2–3 for the proof and
 2. Two arcs share endpoints and have total degree measure 360°. One measures 130°. What does the other measure?
 3. In an isosceles triangle with vertex angle 100°, find each base angle.
 
-**Answers:** P; 230°; 40°. If secure, concentrate on the positional cases, then attempt Exercises 9–22.
+**Answers:** P; 230°; 40°. If secure, concentrate on the positional cases, then attempt Exercises 9–28.
 
 <a id="inscribed-angle"></a>
 ## 1. Name the endpoints, vertex and arc
@@ -32,6 +32,18 @@ We say the chord or arc **subtends** this angle at P: its endpoints determine th
 *Figure 1. With P on the major arc, the intercepted minor arc has measure 120°. With Q on the minor arc, the intercepted major arc has measure 240°. The angles at P and Q will differ. Schematic.*
 
 Write α (alpha) for the intercepted arc's degree measure and β (beta) for the inscribed angle's measure. These letters describe numbers measured in degrees. For an α > 180°, the corresponding angle at O is the **reflex** central angle. Plain ∠AOB normally means the non-reflex reading, so attach the word “reflex” or specify the arc whenever necessary.
+
+
+<a id="arc-measure-notation"></a>
+### Central, inscribed and inside: distinguish the vertex
+
+Write $m\angle APB$ for the **measure** of the angle, and $m\widehat{AB}$ for the **degree measure of a specified arc**. Read the hat as “arc”; $m$ means “measure”. Two letters alone can be ambiguous because A and B bound two arcs. Add “minor”, “major”, “the arc not containing P”, or a third point: $\widehat{ACB}$ is the arc from A to B **through C**. Arc degree measure is an angle measure, not the arc length in centimetres. The relation to length is explained in [M03](../measurement/03-measuring-circles.md#central-angle-sector).
+
+A **[central angle](../measurement/03-measuring-circles.md#central-angle-sector)** has its vertex at O and arms along radii. The degree measure of its chosen arc is **defined by the central turn following that arc**. Thus a central turn along a 72° arc measures 72°; a turn following the other arc measures 288°. No halving is involved. Ordinary non-reflex $\angle AOB$ selects the reading at most 180°, so a larger specified turn must be called reflex.
+
+An **[inscribed angle](#inscribed-angle)** has its vertex P **on the circle**, with distinct endpoints A and B. Its intercepted arc excludes P. The claim that its measure is **half** the arc measure requires proof; Section 2 supplies it. For the same 72° minor arc, a vertex on the other arc gives 36°. A vertex on that 72° arc instead intercepts 288° and gives 144°.
+
+An angle with vertex **strictly inside** the circle, away from O in general, is not an inscribed angle. When its arms are parts of intersecting chords, it uses **two opposite intercepted arcs**, as proved in [Section 6](#interior-chord-angle). A central angle is a special inside case, but it has the simpler direct arc convention above. An angle with vertex **outside** the circle uses a different formula, developed after tangents in [O04](04-tangents.md#exterior-circle-angle). These positions are hypotheses, not interchangeable labels.
 
 <a id="centre-circumference"></a>
 ## 2. Why the angle at the circumference is half the intercepted arc
@@ -141,9 +153,45 @@ Fix AB = 10 cm. Find P with ∠APB = 90° and AP = 6 cm. The converse places P o
 
 *Figure 6. P and Q are the two intersections. Specifying one side of AB would retain one of them. Equal horizontal and vertical scales; schematic.*
 
-## 6. Exercises
 
-Identify the intercepted arc before calculating. Exercises 1–8 are direct applications; 9–21 include proofs and error analysis. Exercise 22 is optional. [Full solutions](../../solutions/circles/02-angles-subtended-by-arcs-and-chords.md) include reasons.
+<a id="interior-chord-angle"></a>
+## 6. Two chords intersect strictly inside the circle
+
+> **Definition — interior chord-intersection angle.** Two distinct chords AB and CD cross at P strictly inside the disk. The four endpoints are distinct and alternate around the circle. For the angle $\angle APC$, the intercepted arcs are the arc AC between its arms and the opposite arc BD between the arms of its vertically opposite angle. Specify them as the arcs AC and BD containing none of the other two endpoints.
+
+Here the boundary order is **A, C, B, D**, or its reverse; the segment orders are **A–P–B** and **C–P–D**. These orders select the angle and its arcs. Since CD crosses AB at an interior point, C and D are on opposite sides of line AB and hence on opposite open arcs AB; this explains the alternating endpoint order. The orders do not say that P is the centre.
+
+### Theorem T-O02-04 — interior angle is half the sum of opposite intercepted arcs
+
+Let those specified arc measures be $\alpha=m\widehat{AC}$ and $\beta=m\widehat{BD}$. Then
+
+$$m\angle APC=\frac{\alpha+\beta}{2}.$$
+
+This is the **arithmetic mean of the two arc measures**. The adjacent angle uses the other two arcs, CB and DA. Do not choose the arcs AB and CD simply because those are the chord names.
+
+**Proof:** join A to D. In triangle APD, ray PC continues side DP beyond P. Thus $\angle APC$ is the [exterior angle of that triangle](../angles/03-triangle-angle-theorems.md#exterior-angle-theorem):
+
+$$m\angle APC=m\angle PAD+m\angle ADP.$$
+
+Since ray AP follows ray AB, $\angle PAD=\angle BAD$. This inscribed angle intercepts arc BD not containing A, of measure $\beta$. Since ray DP follows ray DC, $\angle ADP=\angle ADC$, which intercepts arc AC not containing D, of measure $\alpha$. The proved [inscribed-angle theorem](#centre-circumference) therefore gives
+
+$$m\angle APC=\frac{\beta}{2}+\frac{\alpha}{2}=\frac{\alpha+\beta}{2}.$$
+
+All three vertices of triangle APD are distinct and non-collinear because the two chord lines are distinct. No tangent or product theorem has been used.
+
+![Two chords intersect inside a circle; the selected angle is half the sum of the two opposite intercepted arcs.](../../diagrams/circles/02-interior-chord-angle.svg)
+
+*Figure 7. The opposite intercepted arcs AC and BD measure 90° and 100°. The chosen angle is 95°, its vertical opposite also 95°, and each adjacent angle 85°. Dashed AD is the auxiliary chord used in the proof. The circle uses one planar scale.*
+
+### Worked example 6 — use both opposite arcs
+
+Suppose arc AC measures 80° and arc BD measures 140°. Then **$m\angle APC=(80^\circ+140^\circ)/2=110^\circ$**. The remaining two arcs total $360^\circ-220^\circ=140^\circ$, so their adjacent angle is $140^\circ/2=70^\circ$. This also follows from the linear pair $180^\circ-110^\circ$. Agreement checks the arc choice.
+
+The result is not “half of whichever nearby arc looks relevant”. If P happens to be O, both chords are diameters and the two opposite arcs have equal measure $\alpha$. The formula reduces to $(\alpha+\alpha)/2=\alpha$, consistent with the central-angle convention.
+
+## 7. Exercises
+
+Identify the intercepted arc before calculating. Exercises 1–8 are direct applications; 9–21 include proofs and error analysis. Exercises 22 and 28 are optional; 23–28 consolidate central, inscribed and interior arc-angle choices. [Full solutions](../../solutions/circles/02-angles-subtended-by-arcs-and-chords.md) include reasons.
 
 1. Minor arc AB measures 98° and P lies on the major arc. Find ∠APB.
 2. The minor central angle AOB is 142°. Find ∠APB for P on the major arc and ∠AQB for Q on the minor arc.
@@ -168,13 +216,24 @@ Identify the intercepted arc before calculating. Exercises 1–8 are direct appl
 21. A and B are fixed 10 cm apart. Find every P with ∠APB = 90° and AP = 8 cm, using coordinates A(0, 0), B(10, 0). Explain the number of solutions and what happens if “P above AB” is added.
 22. **Optional challenge — same angle, different radii.** Two equal-length non-diameter chords lie in circles of different radii. A vertex on each major arc gives the same inscribed angle. Prove that the radii must in fact be equal, contradicting the proposed arrangement. Use isosceles triangle base angles and a congruence criterion, without trigonometry.
 
-## 7. Recap and exit check
 
-An inscribed angle is half the arc **not containing its vertex**. The auxiliary diameter proves the theorem by addition, subtraction or a single isosceles calculation. Same-segment equality needs one circle, common endpoints and vertices on the same side of the chord. A diameter gives a right angle; the independently proved hypotenuse-midpoint theorem establishes the converse.
+23. A minor arc AB measures 72°. Find the central turn along it, the reflex turn along the other arc, an inscribed angle with vertex on the major arc, and an inscribed angle with vertex on the minor arc. Explain why arc degree measure is not arc length.
+24. An inscribed angle measures 129°. Find its intercepted arc and the smaller central angle with the same endpoints. Which central reading is twice the inscribed angle?
+25. In the configuration of Section 6, arcs AC and BD measure 90° and 100°. Find $\angle APC$, its vertically opposite angle and both adjacent angles.
+26. Chords AB and CD cross at P inside the circle, in orders A–P–B and C–P–D. The specified opposite arc AC measures 70° and $\angle APC=112^\circ$. Find opposite arc BD and the combined measure of the other two arcs. Find the adjacent angle.
+27. **Error analysis.** An interior chord-intersection angle uses opposite arcs 80° and 140°. A learner calculates $(140-80)/2=30^\circ$. Explain the mistaken rule, and give the correct angle and its adjacent angle.
+28. **Optional compatibility proof.** Suppose the two chords in T-O02-04 are diameters, so P = O. Use vertically opposite central angles to explain why the opposite intercepted arcs are equal. Show that the interior formula agrees with the central convention in this special case.
 
-E1. Intercepted arc: 250°. Find the inscribed angle and the smaller central reading.  
-E2. On the same circle and same open arc AB, P sees AB under 57°. What does Q see?  
-E3. A right triangle has hypotenuse 14 cm. What radius does its circumcircle have?  
+## 8. Recap and exit check
+
+An inscribed angle is half the arc **not containing its vertex**. The auxiliary diameter proves the theorem by addition, subtraction or a single isosceles calculation. Same-segment equality needs one circle, common endpoints and vertices on the same side of the chord. A diameter gives a right angle; the independently proved hypotenuse-midpoint theorem establishes the converse. At a strict interior chord intersection, use half the sum of the two opposite intercepted arcs.
+
+E1. Intercepted arc: 250°. Find the inscribed angle and the smaller central reading.
+
+E2. Interior chords give opposite intercepted arcs of 50° and 64°. Find the angle between their selected arms.
+
+E3. A right triangle has hypotenuse 14 cm. What radius does its circumcircle have?
+
 E4. Why can the same-segment theorem not itself prove that four previously unrelated points lie on one circle?
 
 Check the [exit answers](../../solutions/circles/02-angles-subtended-by-arcs-and-chords.md#exit-check).

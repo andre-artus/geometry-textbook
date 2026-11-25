@@ -80,7 +80,9 @@ This index links to terms at their first full explanations across Parts I–X. U
 | Equilateral, isosceles and scalene triangles | [Side-length definitions, including equilateral triangles as isosceles](../chapters/foundations/03-figures-and-classification.md#triangle-types) |
 | Equivalent equations; substitution; elimination | [Algebraic rearrangements and methods that preserve a common solution condition](../chapters/coordinates/03-slope-lines-and-intersections.md#linear-algebra-bridge) |
 | Exterior angle of a triangle; remote interior angles | [An ordinary side-extension angle and the interiors at the other vertices](../chapters/angles/03-triangle-angle-theorems.md#triangle-exterior-angle) |
+| Exterior circle angle | [Outside vertex with selected secant/tangent rays toward the circle](../chapters/circles/04-tangents.md#exterior-circle-angle) |
 | Exterior turning angle of a convex polygon | [A consistent boundary-traversal choice](../chapters/angles/04-quadrilateral-and-polygon-angles.md#polygon-exterior-angle) |
+| Far and near intercepted arcs | [Arcs selected by the far and near intersections of external secant rays](../chapters/circles/04-tangents.md#two-secant-angle) |
 | Fixed point; identity transformation | [A point left in place; the rule leaving every point in place](../chapters/transformations/01-isometries.md#fixed-point) |
 | Fraction point of a segment | [A point at a stated whole-segment fraction from a chosen endpoint](../chapters/coordinates/05-coordinate-proofs-and-transformation-rules.md#division-points) |
 | Function; domain; range | [One output per allowed input, input set and actual output set](../chapters/trigonometry/01-right-triangle-trigonometry.md#calculator-bridge) |
@@ -105,6 +107,7 @@ This index links to terms at their first full explanations across Parts I–X. U
 | Intercepts | [Points where a graph meets the axes, with axis coordinates as intercept values](../chapters/coordinates/03-slope-lines-and-intersections.md#intercepts) |
 | Interior and exterior angles at a transversal | [Sectors facing the other intersection, or facing away](../chapters/angles/02-parallel-lines-and-transversals.md#interior-exterior) |
 | Interior angle | [An angle measured on the inside of a polygon](../chapters/foundations/03-figures-and-classification.md#interior-angle) |
+| Interior chord-intersection angle | [Inside vertex, with opposite intercepted arcs between alternating chord endpoints](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#interior-chord-angle) |
 | Invariant | [A property unchanged under the stated transformations](../chapters/congruence/01-congruence-and-correspondence.md#invariant) |
 | Invariant set; fixed pointwise | [Mapping a whole set onto itself versus keeping each point in place](../chapters/transformations/02-composing-transformations.md#invariant-set) |
 | Inverse transformation | [The rule undoing a bijection](../chapters/transformations/02-composing-transformations.md#inverse) |

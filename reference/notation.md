@@ -388,3 +388,7 @@ A bearing β is clockwise from north in [000°, 360°), while a standard angle i
 ## Section-area profiles and thin-layer sums
 
 [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#section-area-profile) introduces $A(z)$, read “area at height z”, and $A_1(z),A_2(z)$ to distinguish solids. Its [optional slicing argument](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) explains interval thickness $\Delta z=h/n$, sample-height index $i$, summation $\sum_{i=1}^{n}$ and an approximation sequence $S_n$. A slice has area; a layer has thickness and volume. S04 uses apex fraction $t=1-z/h$, so the same pyramid profile can be written $t^2B$ or $B(1-z/h)^2$.
+
+## Arc measures in the circle-angle toolkit
+
+[O02](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#arc-measure-notation) reads $m\angle APB$ as an angle measure and $m\widehat{AB}$ as the degree measure of a **specified** arc. $\widehat{ACB}$ names the arc from A to B through C. Distinguish degrees from arc length. At an [inside chord crossing](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#interior-chord-angle), use the sum of the two opposite intercepted arc measures. For [outside secant/tangent angles](../chapters/circles/04-tangents.md#circle-angle-toolkit), use far minus near, with ray and point orders stated. A major arc must not be silently replaced by its minor counterpart.

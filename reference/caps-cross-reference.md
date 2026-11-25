@@ -294,3 +294,7 @@ Source: [DBE FET CAPS Mathematics](https://www.education.gov.za/Portals/0/CD/Nat
 This is a selective cross-reference, not a complete CAPS alignment. First-introduction grades for early shape recognition, elementary spatial measurement, informal motions and particular symmetry treatments remain unverified here and are left unassigned. The verified entries above apply only to their specified treatments. Enrichment topics also remain unassigned unless explicitly sourced; their presence in this book does not assert prescription in CAPS.
 
 Each chapter should use a short linked note, with the source detail kept here. Example format: **CAPS reference: explicit definitions — Grade 7**. The reference is optional reading, while the definitions and prerequisites remain part of the textbook itself.
+
+## Additional circle-angle formulations
+
+[O02’s interior chord-intersection half-sum](../chapters/circles/02-angles-subtended-by-arcs-and-chords.md#interior-chord-angle) and [O04’s exterior secant/tangent half-differences](../chapters/circles/04-tangents.md#circle-angle-toolkit) extend the connected circle geometry. No separate first-introduction grade is assigned here to these formulations. Their inclusion does not enlarge the scope of the sourced Grade 11 claims above.

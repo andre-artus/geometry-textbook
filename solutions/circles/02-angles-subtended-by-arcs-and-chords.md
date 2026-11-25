@@ -27,12 +27,23 @@ Use the arc not containing the inscribed-angle vertex. A central reading for tha
 21. Right at P and hypotenuse 10 imply PB² = 100 − 64 = 36. Thus x² + y² = 64 and (x − 10)² + y² = 36. Subtracting gives 100 − 20x = −28, hence **x = 6.4**. Then y² = 64 − 40.96 = 23.04, so **y = ±4.8**. Both **(6.4, 4.8)** and **(6.4, −4.8)** satisfy the lengths; the converse of Pythagoras verifies the right angle. There are exactly two solutions. “Above AB” retains only **(6.4, 4.8)**.
 22. Let the common inscribed angle be β. Major-arc vertices intercept minor arcs, so both minor central angles are 2β, with 0° < 2β < 180°. The radius–radius–chord triangles are non-degenerate isosceles triangles. Each has base angles **(180° − 2β)/2 = 90° − β**. Their chord bases have equal lengths, and the two angles at the ends of those bases match. **ASA** makes the triangles congruent. Corresponding radius sides are therefore equal, contradicting different radii. This proves the impossibility without a trigonometric chord formula.
 
+
+23. Central turn along the minor arc: **72°**. Reflex turn along the major arc: **288°**. Major-arc vertex: **36°**; minor-arc vertex: **144°**. The inscribed angles intercept the arcs not containing their vertices. Arc degree measure records a central turn; arc length is a distance and also depends on the circle radius.
+24. Intercepted arc **258°**. The smaller central angle is **$360^\circ-258^\circ=102^\circ$**. The **reflex 258° turn along the intercepted arc**, rather than that smaller angle, is twice 129°.
+25. The selected angle is **$(90^\circ+100^\circ)/2=95^\circ$**. Its vertical opposite is **95°**; both adjacent angles are **85°**, by their linear pairs. The other two arcs total 170°, giving the same adjacent reading $170^\circ/2$.
+26. The formula gives $112=(70+\beta)/2$, hence **$\beta=154^\circ$** for arc BD. Those two arcs total 224°; the other two total **136°**. The adjacent angle is **68°**, half 136° or $180^\circ-112^\circ$.
+27. A half-difference belongs to an **external** vertex with correctly selected far and near arcs. Here P is strictly inside and the triangle exterior-angle proof adds two inscribed-angle contributions. The selected angle is **$(80^\circ+140^\circ)/2=110^\circ$**, with adjacent angle **70°**. The erroneous 30° uses the wrong vertex case.
+28. Opposite central angles $\angle AOC$ and $\angle BOD$ are vertically opposite, hence equal. Each corresponding arc has its central angle's degree measure, so both specified arcs have one measure $\alpha$. T-O02-04 gives **$(\alpha+\alpha)/2=\alpha$**, the direct central reading. The general inside formula therefore contains this special case consistently.
+
 <a id="exit-check"></a>
 ## Exit check
 
-E1. Inscribed angle **125°**; smaller central reading **110°**. The matching reflex reading is 250°.  
-E2. **57°**, by the same-segment theorem.  
-E3. **7 cm**, by the hypotenuse-midpoint result and the semicircle converse.  
+E1. Inscribed angle **125°**; smaller central reading **110°**. The matching reflex reading is 250°.
+
+E2. **57°**, since $(50^\circ+64^\circ)/2=57^\circ$ for the interior chord angle.
+
+E3. **7 cm**, by the hypotenuse-midpoint result and the semicircle converse.
+
 E4. Being on one circle is a hypothesis of the forward theorem. Establishing that hypothesis from angle information needs a separately justified converse.
 
 [Return to the chapter](../../chapters/circles/02-angles-subtended-by-arcs-and-chords.md)

@@ -231,3 +231,7 @@ The [inside product converse](../chapters/circles/05-products-and-power-of-a-poi
 ## Model decisions, assessments and onward study
 
 [P03](../chapters/synthesis/03-loci-design-and-modelling.md) checks the whole feasible centre locus, distinguishes capacity from material and footprint from surface, and changes the objective explicitly before choosing a different design. A cost model uses supplied fictional prices, rather than implying current market facts. [P04](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md) supplies forty cumulative tasks and full solutions. Its Euler argument is conditional on separately stated topological facts; its spherical triangle changes the model rather than contradicting Euclidean angle sums.
+
+## Equal profiles and limits
+
+[Cavalieri’s principle in M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) requires equality at every corresponding height. Its bulge counterexample shows that matching finitely many cuts is insufficient; reversed stepped solids disprove the converse. Finite slab sums are exact by additivity, while a changing layer generally needs approximation. The optional limiting argument states E-V2L explicitly rather than treating zero-thickness sections as solid layers. [S04](../chapters/similarity/04-length-area-and-volume-scale.md#pyramid-sections) proves an all-height profile by similarity; its illustrative table alone would not establish the hypothesis.

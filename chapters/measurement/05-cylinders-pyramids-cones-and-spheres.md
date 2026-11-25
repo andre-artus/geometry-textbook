@@ -4,7 +4,7 @@
 
 **Place in the book:** Part IV, measurement in the plane and in space.  
 **Prerequisites:** [M04's spatial facts, volume model and right prisms](04-solids-nets-and-prisms.md), [circle and sector measurement](03-measuring-circles.md), and [Pythagoras](02-pythagoras-and-its-converse.md).  
-**You will learn to:** distinguish height from slant height, select exposed surfaces, calculate composite volumes and capacities, and identify which formulas are derived or accepted.
+**You will learn to:** distinguish height from slant height, select exposed surfaces, calculate composite volumes and capacities, and use Cavalieri's principle with its exact hypotheses, and identify which formulas are derived or accepted.
 
 **CAPS reference:** Grade 10 includes measurement of spheres, right pyramids, right cones and composites, while revising right prisms and cylinders. This dates the specified treatment, not first recognition of these shapes. See the [source notes](../../reference/caps-cross-reference.md#solid-measurement).
 
@@ -14,7 +14,7 @@
 2. When two solids join along a full disk, is that disk necessarily exposed surface?
 3. Does knowing one base area prove that two solids have equal volume?
 
-**Answers:** no; no, the join is internal; no, their other sections or volume formulas must also be justified. If these are familiar, review the accepted comparison/measurement facts, then attempt Exercises 10–20.
+**Answers:** no; no, the join is internal; no, their other sections or volume formulas must also be justified. If these are familiar, review the accepted comparison/measurement facts, then attempt Exercises 10–30. Section 1 contains a longer Cavalieri study; its limiting argument is optional.
 
 <a id="solid-measurement-foundations"></a>
 ## 1. State the additional measurement facts
@@ -24,7 +24,88 @@ The right-prism proof used a finite partition. Curved surfaces and general pyram
 <a id="cross-section"></a>
 > **Definition — cross-section.** A plane cross-section is the region where a cutting plane meets a solid. Its area is a two-dimensional measurement within that plane. A parallel cross-section is taken in a plane parallel to the reference base planes.
 
+<a id="cavalieri-principle"></a>
 > **Accepted comparison E-V2 — Cavalieri's principle.** Suppose two ordinary bounded solids lie between parallel planes with the same height. If every plane parallel to those planes cuts equal cross-sectional areas from the two solids at the same level, they have equal volumes. Equality at only the base, or at finitely many sample cuts, is not enough.
+
+
+### 1.1 What must match, and at which height?
+
+Imagine placing both solids on the same horizontal reference plane, with their tops in a second plane a perpendicular distance $h>0$ above it. The solids can stand beside one another. A single horizontal cutting plane at height $z$ cuts both. Here **$z$ is height above the bottom plane**, with $0\le z\le h$.
+
+<a id="section-area-profile"></a>
+> **Definition — section-area profile.** Write $A(z)$ for the area of the solid's section at height $z$. Read this as “A at height z”; the brackets indicate which height supplies the area, not multiplication. The complete assignment of areas to heights is the section-area profile. An empty section has area zero.
+
+For two solids use $A_1(z)$ and $A_2(z)$; the subscripts distinguish the solids. Cavalieri's hypothesis is
+
+$$A_1(z)=A_2(z)\quad\text{at every corresponding height }0\le z\le h.$$
+
+“Corresponding” means the **same distance from the aligned bottom planes**, not half-way up one solid and one-quarter up the other. The slices must be parallel to those planes. A sloping side length is not the height $h$. Cross-sections may sit in different horizontal positions and have different shapes: their **areas**, in common square units, must match. A section can even have a hole or several pieces; count its whole occupied area.
+
+The principle gives **equal volumes**, in cubic units. It does not assert congruence, equal surface areas or identical section shapes. We use it for ordinary bounded solids with well-defined areas and volumes, including the prisms, pyramids and round solids in this book.
+
+### 1.2 Sliding layers: an exact finite model, then a solid
+
+Take four identical rectangular slabs, each with horizontal area $12\text{ cm}^2$ and thickness $0.5\text{ cm}$. Their total volume is exactly $4(12)(0.5)=24\text{ cm}^3$, by the [prism formula and additivity](04-solids-nets-and-prisms.md#right-prism-measurement). Sliding slabs horizontally without overlaps of their interiors does not change any slab's volume. The stack may lean sideways in steps while keeping its volume.
+
+This is an exact argument about finitely many solid slabs. A sloping solid has continuously changing slice positions; it is not literally a finite stack of those slabs. Cavalieri supplies the extension to all levels.
+
+<a id="sheared-prism"></a>
+### Theorem T-M05-04 — horizontally sheared prism volume
+
+Start with a right rectangular prism of base sides $a,b>0$ and perpendicular height $h>0$. At height $z$, move the whole horizontal rectangle sideways by distance $sz/h$, where $s\ge0$ is the chosen total top displacement, without changing its size or turning it out of its horizontal plane. The resulting solid is a **sheared prism**; when $s>0$ in this direction it is oblique.
+
+**Proof:** at every height its section is still an $a$ by $b$ rectangle, only translated sideways. Translation preserves area, so both it and the original prism have profile $A(z)=ab$. Their heights are both $h$. Accepted E-V2 gives equal volumes; the right-prism formula gives **$V=abh$**. We did not treat the sideways shear as a rigid motion of the whole solid.
+
+![A right prism and a horizontally sheared prism have equal rectangular sections at every common height.](../../diagrams/measurement/05-cavalieri-shear.svg)
+
+*Figure C1. Both bases are 3 cm by 4 cm and both perpendicular heights are 5 cm, so both volumes are 60 cm³. The highlighted horizontal sections have area 12 cm². Perspective views; the drawn polygons are not planar area measurements.*
+
+### 1.3 Equal section areas do not require equal section shapes
+
+Compare a radius-2 right circular cylinder with a right rectangular prism whose base sides are 4 and $\pi$, all dimensions in centimetres, and whose height is 5 cm. At **every** height the cylinder section is a disk of area $\pi(2)^2=4\pi\text{ cm}^2$. The prism section is a rectangle of area $4\pi\text{ cm}^2$. Cavalieri gives equal volumes, so the cylinder has the prism's volume **$20\pi\text{ cm}^3$**. This derives that cylinder volume without using the cylinder formula as a premise.
+
+![A disk of radius two and a four-by-pi rectangle have equal areas but different shapes.](../../diagrams/measurement/05-cavalieri-equal-area.svg)
+
+*Figure C2. These are horizontal sections, drawn at a common planar scale, not front views of the solids. Matching area is enough; a disk need not be congruent to a rectangle.*
+
+Their closed surface areas need not agree. After Section 2, check that they are $28\pi\text{ cm}^2$ for the cylinder and $(40+18\pi)\text{ cm}^2$ for the prism. Volume equality has supplied no surface-area equality.
+
+### 1.4 What the principle does not allow
+
+**Matching only the bases fails.** A cylinder and a cone can share base area and height but have different intermediate sections. A cone narrows; a cylinder does not. Their equal base is one matching level, not all levels.
+
+**Matching a few samples fails too.** Start with a 2 cm by 2 cm by 4 cm cuboid. Attach a rectangular bulge, 1 cm wide, 2 cm deep and 0.5 cm high, to one side between heights 1 cm and 1.5 cm. Its interior does not overlap the original cuboid. The new solid and old cuboid have matching area $4\text{ cm}^2$ at heights 0, 2 and 4 cm. Between heights 1 and 1.5 cm, however, the new section area is $6\text{ cm}^2$. Its extra volume is $1(2)(0.5)=1\text{ cm}^3$: the volumes are 17 and 16 cm³, despite all three sample matches. Any finite collection of sample levels leaves an interval in which a similar bulge could be placed.
+
+![Two solids match at three sampled heights, while one has an extra side bulge between the samples.](../../diagrams/measurement/05-cavalieri-sampling.svg)
+
+*Figure C3. True front profiles; both solids have constant 2 cm depth perpendicular to the page. Dashed sample heights miss the added material. The profile alone is not a cross-sectional area; the supplied depth completes it.*
+
+**The converse fails.** Equal volume does not force matching profiles. For a concrete example, take two 4 cm-high stepped solids. In the first, the lower 2 cm is a prism of section area 6 cm² and the upper 2 cm a prism of section area 2 cm². Reverse those two pieces vertically to make the second solid. Each volume is $6(2)+2(2)=16\text{ cm}^3$, but at height 1 cm their areas are 6 and 2 cm². Cavalieri's condition is **sufficient**, not necessary, for equal volume.
+
+### 1.5 Optional: why thin-layer reasoning becomes exact
+
+A plane section has no thickness and contributes no three-dimensional volume by itself. We do not prove Cavalieri by adding a finite number of zero-thickness plane regions, nor by declaring a curved layer to be an exact prism.
+
+Divide the height into $n$ equal intervals, each of thickness $\Delta z=h/n$; read $\Delta$ (“delta”) as a change or interval width. Choose a sample height $z_i$ in interval $i$. A constant-area prism approximation to that layer has volume $A(z_i)\Delta z$. Add these approximations:
+
+$$S_n=A(z_1)\Delta z+A(z_2)\Delta z+\cdots+A(z_n)\Delta z
+=\sum_{i=1}^{n}A(z_i)\Delta z.$$
+
+The symbol $\sum$ (“sigma”) means add the listed terms, with $i$ taking the integers 1 through $n$. The subscript in $S_n$ records the number of intervals. Each term has units area × height, hence volume.
+
+![A changing layer is compared with a constant-area prism approximation; refining the height intervals improves the volume sums.](../../diagrams/measurement/05-cavalieri-layers.svg)
+
+*Figure C4. A section has area; a layer has thickness and volume. For a varying solid, one sampled area times the layer thickness is generally an approximation. The profile is schematic.*
+
+> **Accepted limiting fact E-V2L — optional foundation for the slicing argument.** For the ordinary solids considered here, with bounded piecewise-continuous section-area profiles, these sums approach the solid's volume as the interval thickness tends to zero, independently of the sample choices. “Piecewise-continuous” permits a profile continuous on each of finitely many height intervals, with finite jumps at their joins. This convergence is an additional fact from volume theory/calculus, not a consequence of finite additivity alone.
+
+**Conditional proof of Cavalieri from E-V2L:** use exactly the same intervals and sample heights for both solids. If $A_1(z)=A_2(z)$ at every level, every term in the first sum equals its counterpart in the second sum. The sums therefore agree for **every $n$**. By E-V2L each sequence approaches its solid's volume; equal sequences have the same limit, so the volumes are equal. The only infinite-step assertion used here was stated explicitly in E-V2L. On the main route, E-V2 remains an accepted comparison; this argument explains one way a later course justifies it.
+
+For a calculus treatment of the slicing limit, see [OpenStax, Calculus Volume 1, §6.2](https://openstax.org/books/calculus-volume-1/pages/6-2-determining-volumes-by-slicing). Calculus is not a prerequisite for the applications here.
+
+### 1.6 Where the later proofs use it
+
+After similarity, [S04's pyramid/cone sections](../similarity/04-length-area-and-volume-scale.md#pyramid-sections) prove that equal base area and height give **the same entire section-area profile within that family**. This supplies the missing all-level hypothesis; equal bases alone did not do so. [S04's ball proof](../similarity/04-length-area-and-volume-scale.md#ball-volume-proof) compares disk sections with annular sections. The holes and outer shapes differ, but their areas agree at every height. Those proofs use Cavalieri; they do not prove it by using the volume formulas it is meant to establish.
 
 > **Accepted volume fact E-V3 — pyramids and cones.** A pyramid with base area B and perpendicular height h has volume Bh/3. A cone with disk base area B and perpendicular height h also has volume Bh/3. The general one-third factor is accepted here; it is not proved just by drawing one pyramid in a prism. Similarity later explains cross-section scaling, but is not silently used as an earlier prerequisite.
 
@@ -189,9 +270,21 @@ Give exact expressions first; use π and retain roots until rounding is requeste
 19. A radius-3 sphere has area 36π cm² and volume 36π cm³. Explain why the matching numerical coefficients do not make those measurements the same quantity.
 20. **Optional challenge — reverse a development.** A sector of radius 10 cm and angle 144° forms a cone's lateral development. Find the cone's base radius, perpendicular height exactly, and closed surface area. Explain why the sector radius is the slant height and why a positive height exists.
 
+
+21. **Cavalieri conditions.** In your own words, explain “same height”, “parallel sections”, “corresponding level” and “equal areas”. Must the sections be congruent? Must the solids have equal surface areas?
+22. A right prism has a 3 cm by 4 cm base and height 5 cm. Its horizontal sections are shifted sideways so that the top displacement is 2.5 cm. Find its volume, and state why the sloping side length is not the height used.
+23. A radius-3 right cylinder and a right prism with base sides 3 cm and $3\pi$ cm both have height 7 cm. Derive the cylinder's volume by comparison with the prism; do not begin with the cylinder formula.
+24. In Figure C3 find (a) each area at height 2 cm, (b) each area at height 1.25 cm, (c) each whole volume. Explain why the three sample matches do not justify Cavalieri.
+25. **Counterexample to the converse.** Calculate the volumes and the areas at height 1 cm of the two reversed stepped solids in Section 1.4. Which implication is disproved?
+26. A solid has perpendicular height 8 cm and section area $15\text{ cm}^2$ at every parallel level. Prove its volume by comparing it with a right prism. What if only its bottom and top areas are given as $15\text{ cm}^2$?
+27. A 6 cm-high solid is approximated by three layers of thickness 2 cm. Their chosen section areas are 4, 9 and 16 cm². Calculate the layer sum. May it be reported as the exact volume without further information? Explain.
+28. **Explain the limiting proof.** If the profiles agree at every height, why do the two sampled sums agree for any number of intervals? Which accepted fact is still needed to identify their common limit as volume?
+29. **Error analysis.** A learner compares two solids at the same fractions of their heights. The heights are 4 cm and 8 cm, and every section in both solids has area 6 cm². Find the two volumes and explain the failed Cavalieri hypothesis.
+30. **Optional challenge — finite slabs and boundaries.** A stack consists of 100 equal slabs, each with horizontal area 10 cm² and thickness 0.2 cm. Find its volume before and after the slabs slide sideways without interior overlaps. At a shared boundary height, can the section of a stepped stack include parts of two offset slab faces? Explain why the finite additivity proof still works, even though a careless claim that every boundary section has area 10 cm² might fail.
+
 ## 9. Recap and exit check
 
-Finite flat-face sums, accepted spatial comparisons, developable-surface facts and accepted sphere formulas have distinct roles. Volume uses perpendicular height; cone and regular-pyramid lateral area use slant height. Composite volumes add or subtract occupied regions, while surface area counts only the exposed pieces specified.
+Cavalieri compares complete section-area profiles at common heights; a finite set of samples is insufficient, and its converse fails. Finite flat-face sums, accepted spatial comparisons, developable-surface facts and accepted sphere formulas have distinct roles. Volume uses perpendicular height; cone and regular-pyramid lateral area use slant height. Composite volumes add or subtract occupied regions, while surface area counts only the exposed pieces specified.
 
 E1. Find the volume of a cylinder with radius 2 cm and height 3 cm.  
 E2. Find the volume of a cone with those same dimensions.  

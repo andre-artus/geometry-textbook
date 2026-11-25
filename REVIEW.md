@@ -11,23 +11,23 @@
 | I — Language, objects and reasoning | 6 | 89 | 16 |
 | II — Angle relationships | 4 | 64 | 12 |
 | III — Congruence and constructions | 5 | 90 | 21 |
-| IV — Measurement and solids | 5 | 94 | 24 |
+| IV — Measurement and solids | 5 | 104 | 28 |
 | V — Similarity and scale | 4 | 78 | 21 |
 | VI — Transformations and symmetry | 4 | 80 | 22 |
 | VII — Coordinates | 5 | 112 | 30 |
 | VIII — Circle geometry | 6 | 134 | 37 |
 | IX — Trigonometry | 5 | 104 | 30 |
 | X — Synthesis and modelling | 4 | 100 | 23 |
-| **Total** | **48** | **945** | **236** |
+| **Total** | **48** | **955** | **240** |
 
-Every numbered question has a matching answer in its chapter's solution file. Each chapter also has a diagnostic with answers and four exit-check questions with answers: **192 exit questions** in total. P04 supplies **40 cumulative assessment questions**, included in the 945, plus **four optional extension checks** with answers. The theorem register contains **168 named theorems and lemmas**, including the explicitly conditional optional Euler argument.
+Every numbered question has a matching answer in its chapter's solution file. Each chapter also has a diagnostic with answers and four exit-check questions with answers: **192 exit questions** in total. P04 supplies **40 cumulative assessment questions**, included in the 955, plus **four optional extension checks** with answers. The theorem register contains **169 named theorems and lemmas**, including the explicitly conditional optional Euler argument.
 
 ## Checks completed
 
 - **Sequence and navigation:** the roadmap contains 48 unique chapter IDs, each linked to an existing chapter; its prerequisite entries point backwards in the sequence. All local Markdown links and anchors resolve. Every chapter has a corresponding solution file.
 - **Answer coverage:** numbered exercise sequences match their solutions without gaps or duplicates. Exit checks have all four answer labels. The cumulative assessments and optional checks were reviewed separately.
 - **References:** theorem IDs used in chapters and solutions appear in the register and in their home chapters. The register's explicit theorem-ID dependency edges are acyclic. Definitions link to explanations, and the notation and proof references cover all ten parts. Obsolete installment-status notes were reconciled.
-- **Diagrams:** all 236 SVGs parse, have accessible titles and descriptions, and use the Cambria font families. Visible labels were checked for raw mathematical commands and spelled-out symbol names. Local SVG resources resolve, with no scripts or external dependencies. Diagrams were rendered and inspected during the installments; geometric checks compared supplied coordinates, lengths and angles with their claims where applicable.
+- **Diagrams:** all 240 SVGs parse, have accessible titles and descriptions, and use the Cambria font families. Visible labels were checked for raw mathematical commands and spelled-out symbol names. Local SVG resources resolve, with no scripts or external dependencies. Diagrams were rendered and inspected during the installments; geometric checks compared supplied coordinates, lengths and angles with their claims where applicable.
 - **Mathematics:** installment reviews checked proof hypotheses and dependencies, exceptional cases, units and rounding. Independent numerical and geometric checks exercised constructions, angle configurations, congruence, similarity, scale laws, transformations, coordinates, circle theorems, trigonometric identities, SSA branches, spatial projections and modelling constraints. These checks supplement the written reasoning; they are not machine verification of every proof.
 
 The portable [book checker](tools/check_book.py) repeats the structural checks using Python 3 and its standard library. Run `python tools/check_book.py` from the book folder. It checks local files and conventions; it does not test remote source availability or prove the mathematics.
@@ -39,3 +39,7 @@ The book distinguishes definitions, accepted foundations and proved results. The
 The [CAPS cross-reference](reference/caps-cross-reference.md) is selective. Verified entries name the particular treatment and official source location. Unverified first-introduction grades and enrichment topics remain unassigned. Completion of the textbook does not assert a comprehensive CAPS alignment.
 
 The delivered format is Markdown with separate editable SVGs. Use a reader supporting relative links, SVG, HTML anchors and LaTeX mathematics. A paginated print edition or interactive website would require its own layout work.
+
+## Revision: 25 November 2026 — Cavalieri
+
+M05 adds a detailed section-area treatment, finite slab reasoning, a sheared-prism proof, counterexamples, an optional conditional limiting proof and ten solved exercises. S04 now relates base height to apex fraction and explains its disk/annulus comparison at several levels. Four new SVGs were rendered and reviewed; focused mathematical checks and the portable book checker passed.

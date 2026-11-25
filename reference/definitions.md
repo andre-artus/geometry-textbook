@@ -30,6 +30,7 @@ This index links to terms at their first full explanations across Parts I–X. U
 | Bounded figure; periodic pattern | [A figure inside a finite circle; an infinite pattern with non-zero translation symmetry](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#periodic-pattern) |
 | Capacity | [Usable interior volume under stated filling conditions](../chapters/measurement/04-solids-nets-and-prisms.md#capacity) |
 | Cartesian axes; origin | [Two calibrated perpendicular lines and their zero intersection](../chapters/coordinates/01-the-cartesian-plane.md#cartesian-plane) |
+| Cavalieri’s principle | [Equal section areas at every corresponding height imply equal volume](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) |
 | Central angle; sector | [An angle at the circle centre; the region bounded by two radii and the chosen arc](../chapters/measurement/03-measuring-circles.md#central-angle-sector) |
 | Centre-to-chord distance | [Perpendicular distance to the chord line, attained at its midpoint](../chapters/circles/01-chords-and-the-centre.md#chord-distance) |
 | Centroid | [The common point of a triangle's three medians, with proved 2 : 1 division](../chapters/similarity/03-midpoints-medians-and-right-triangles.md#centroid) |
@@ -168,6 +169,8 @@ This index links to terms at their first full explanations across Parts I–X. U
 | Secant, cosecant and cotangent functions | [Reciprocal functions and their denominator restrictions](../chapters/trigonometry/03-exact-values-and-identities.md#identities-domains) |
 | Secant; tangent; point of contact | [A line with two circle points or exactly one, and that unique contact](../chapters/coordinates/04-circle-equations.md#tangent-secant) |
 | Semicircular arc; half-disk | [Half the curved boundary versus half the filled region and its diameter edge](../chapters/measurement/03-measuring-circles.md#curved-composites) |
+| Section-area profile | [The area A(z) assigned to each cutting height](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#section-area-profile) |
+| Sheared prism | [A prism whose horizontal sections are translated sideways without changing size](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#sheared-prism) |
 | Similar figures; similarity | [Whole-figure matching by rigid motions and positive dilations](../chapters/similarity/01-similarity-and-enlargement.md#similarity) |
 | Similar solids; spatial dilation | [Spatial rigid motions and positive centre-ray dilations](../chapters/similarity/04-length-area-and-volume-scale.md#spatial-dilation) |
 | Similarity transformation | [A whole-plane composition of rigid motions and positive dilations](../chapters/transformations/03-similarity-transformations.md#similarity-transformation) |

@@ -81,6 +81,22 @@ Let a pyramid have apex V, base area B and perpendicular height h. Cut by a plan
 
 For a cone the same argument gives a disk section with radius tr, hence area t²B. Consequently any two pyramids, or a pyramid and cone, with the **same B and h** have equal volumes by Cavalieri: align their base planes, orient the apices to the same side, and compare every level. Apex positions above the plane need not match horizontally. This is a comparison of all sections, not merely of the bases.
 
+### Read the height coordinate consistently
+
+The expanded [Cavalieri explanation](../measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) used $z$ measured **up from the base**, while this lemma used a fraction $t$ measured **from the apex**. At the same cut, $t=1-z/h$, so a pyramid or cone has profile
+
+$$A(z)=B(1-z/h)^2,\qquad 0\le z\le h.$$
+
+| Height above base | Fraction from apex | Section area |
+| --- | --- | --- |
+| $z=0$ | $t=1$ | $B$ |
+| $z=h/4$ | $t=3/4$ | $9B/16$ |
+| $z=h/2$ | $t=1/2$ | $B/4$ |
+| $z=3h/4$ | $t=1/4$ | $B/16$ |
+| $z=h$ | $t=0$ | $0$ |
+
+The table illustrates the formula; the dilation argument establishes it for **all** levels. Equal $B$ and $h$ imply equal profiles here because the objects are pyramids or cones. They do not imply equal profiles for arbitrary solids. In particular, the prism with the same $B,h$ has constant profile $B$, so Cavalieri does not equate that prism with its pyramid.
+
 ![A pyramid's parallel section halfway from the apex to its base has half the linear dimensions and one-quarter the base area.](../../diagrams/similarity/04-spatial-section.svg)
 
 *Figure 2. Here t is measured from the apex: at t = 1/2 the section area is B/4. The perspective drawing illustrates the cut; it is not an area measurement.*
@@ -120,6 +136,8 @@ Now take a cylinder of radius r and height r. Remove the cone whose **apex is at
 ![Meridian views of a hemisphere and a cylinder with an upward-opening cone removed; their horizontal sections at height z have equal disk and annulus areas.](../../diagrams/similarity/04-hemisphere-cavalieri.svg)
 
 *Figure 4. The comparison is of the full horizontal **areas**, not of the lengths of the drawn meridian cuts. In the illustrated r = 3, z = 2 case both areas are 5π square units. Schematic.*
+
+For $r=3$, check the disk and annulus at three heights: $z=0$ gives $9\pi$ in each, $z=2$ gives $5\pi$ in each, and $z=3$ gives zero. These samples make the configuration easier to read; the identity $\pi(r^2-z^2)=\pi r^2-\pi z^2$ proves agreement at **every** height. At the top the hemisphere section is a point and the annulus has zero width; both have area zero. Their volumes, once compared, are cylinder minus cone: $27\pi-9\pi=18\pi$ for this half-ball, then $36\pi$ for the whole ball. Surface areas have not been compared.
 
 By Cavalieri and finite volume subtraction,
 

@@ -384,3 +384,7 @@ A bearing β is clockwise from north in [000°, 360°), while a standard angle i
 ## Modelling and optional extensions
 
 [P03](../chapters/synthesis/03-loci-design-and-modelling.md#model-cycle) distinguishes a feasible candidate from an optimal one for a specified objective. Physical drawing scale does not automatically survive screen resizing. [P04](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-vectors) optionally uses bold vector letters, components (u₁,u₂), magnitude |u| and scalar dot product u · v. In the Euler extension, V, E, F count graph/polyhedron vertices, edges and faces, with the planar outer face included. These uses are local and distinct from vertex labels or triangle-area symbols.
+
+## Section-area profiles and thin-layer sums
+
+[M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#section-area-profile) introduces $A(z)$, read “area at height z”, and $A_1(z),A_2(z)$ to distinguish solids. Its [optional slicing argument](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) explains interval thickness $\Delta z=h/n$, sample-height index $i$, summation $\sum_{i=1}^{n}$ and an approximation sequence $S_n$. A slice has area; a layer has thickness and volume. S04 uses apex fraction $t=1-z/h$, so the same pyramid profile can be written $t^2B$ or $B(1-z/h)^2$.

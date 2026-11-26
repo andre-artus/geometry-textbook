@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 973 numbered exercises and assessment questions, 192 exit-check questions and 244 SVG diagrams. The chapter sequence and whole-book consistency review are complete. Updated 25 November 2026 with expanded Cavalieri and circle-angle studies.
+**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 973 numbered exercises and assessment questions, 192 exit-check questions and 244 SVG diagrams. The chapter sequence and whole-book consistency review are complete. Updated 26 November 2026; includes expanded Cavalieri and circle-angle studies and the clarified angle-label convention.
 
 ## Start here
 

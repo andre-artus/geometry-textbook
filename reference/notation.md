@@ -55,6 +55,17 @@ The expression $n(n-1)/2$ means “multiply $n$ by one less than $n$, then divid
 
 See [F02's naming explanation](../chapters/foundations/02-angles-and-directions.md#angle-notation) and its [smaller-turn convention](../chapters/foundations/02-angles-and-directions.md#angle-convention). Reflex, interior and directed turns need their intended meaning made clear. A school text may abbreviate an angle-measure equation as $\angle ABC=70^\circ$; this book normally keeps the $m$.
 
+<a id="angle-label-convention"></a>
+### Angle labels and degree symbols
+
+Our default geometric convention is **upper-case Latin letters for points** and **Greek letters for symbolic angle measures**, such as $\alpha$ (alpha), $\beta$ (beta), $\gamma$ (gamma) and $\delta$ (delta). A sector labelled $\alpha$ can have measure $\alpha=60^\circ$. Because $\alpha$ already denotes an angle quantity, its label carries no additional degree symbol. Thus a triangle's symbolic sum is
+
+$$\alpha+\beta+\gamma=180^\circ.$$
+
+A **numerical parameter** is different. If $x$ is a number, $x^\circ$ and $(2x+10)^\circ$ are angle measures; $x=25$ makes the latter 60°. Latin letters explicitly defined as numerical degree readings elsewhere in the book retain that interpretation. State the meaning before using the symbol, and keep it consistent within the argument.
+
+[A03's triangle-angle diagrams](../chapters/angles/03-triangle-angle-theorems.md#triangle-angle-sum) use this convention: bare Greek sector labels, degree symbols on explicit numerical measures, and $\delta$ for the exterior-angle measure. Labels are local to each figure unless the text connects them. The [connected-triangle example](../chapters/angles/03-triangle-angle-theorems.md#connected-triangles) therefore writes $\alpha=64^\circ$, not a unitless equality between an angle and 64.
+
 <a id="line-relations"></a>
 ## Relations between lines
 
@@ -113,14 +124,14 @@ The letters $\ell,k,t$ label lines in A02; P and Q label their intersection poin
 
 | Symbol | Read it as | Meaning in the stated chapter |
 | --- | --- | --- |
-| $\alpha,\beta,\gamma$ | “alpha, beta, gamma” | Greek letters used for numerical angle readings in degrees in A03's proof. They are not point names. |
-| $e$ | “exterior reading” | A numerical exterior-angle reading in A03, so $e=\alpha+\beta$ is an equation between numerical readings. |
+| $\alpha,\beta,\gamma,\delta$ | “alpha, beta, gamma, delta” | Greek labels for angle measures in A03; degree symbols accompany numerical values, not these labels. |
+| $\delta$ in A03 Figure 2 | “delta” | The exterior-angle measure, with $\delta=\alpha+\beta$ and $\delta+\gamma=180^\circ$. |
 | $n$ | “number of sides” | A whole number at least 3 in A04. |
 | $S_n$ | “S sub n” | The total interior-angle measure of an n-sided polygon. The subscript labels the side count. |
 | $I_n,E_n$ | “I sub n; E sub n” | One interior angle and one chosen exterior turn in a convex equiangular n-gon. |
 | $t,d$ | “number of triangles; number of diagonals” | Whole-number counts in the vertex-triangulation proof, with $t=d+1$ and $3t=n+2d$. These meanings differ from line t or diameter length d elsewhere. |
 
-In [A03](../chapters/angles/03-triangle-angle-theorems.md#triangle-angle-sum), $\alpha+\beta+\gamma=180$ uses numerical readings; the equivalent full quantity statement has a 180° total. In [A04](../chapters/angles/04-quadrilateral-and-polygon-angles.md#convex-angle-sum), $S_n=(n-2)\times180^\circ$ already represents an angle quantity.
+In [A03](../chapters/angles/03-triangle-angle-theorems.md#triangle-angle-sum), $\alpha+\beta+\gamma=180^\circ$ is an equation between angle quantities, following the [angle-label convention](#angle-label-convention). In [A04](../chapters/angles/04-quadrilateral-and-polygon-angles.md#convex-angle-sum), $S_n=(n-2)\times180^\circ$ already represents an angle quantity.
 
 Dividing an interior sum equally, or using $E_n=360^\circ/n$ for an individual turn, requires the equal-angle condition. A general polygon's sum does not make all of its angles equal. **E-TR1** identifies the explicitly [accepted triangulation-existence fact](../chapters/angles/04-quadrilateral-and-polygon-angles.md#triangulation-existence) used for the general concave extension.
 

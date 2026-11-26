@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Topic roadmap](CURRICULUM.md) · [Editorial standards](AUTHORING.md)
 
-**First edition: 24 November 2026; revised 25 November 2026.** All 48 chapters and their matching solution files are complete. The book follows a topic sequence for an older independent learner, with arithmetic and algebra bridges at first use. Grade information is supplementary.
+**First edition: 24 November 2026; revised 26 November 2026.** All 48 chapters and their matching solution files are complete. The book follows a topic sequence for an older independent learner, with arithmetic and algebra bridges at first use. Grade information is supplementary.
 
 ## Coverage
 
@@ -57,3 +57,7 @@ All 244 SVGs now contain a shared, self-contained screen dark-mode stylesheet, w
 Headless Microsoft Edge 158 checked all 244 files in light, dark and print modes: 41,190 computed paint values matched the palettes, and text bounds/fonts stayed unchanged. External-image tests covered light/dark parent schemes under both system preferences, automatic switching and light printing from a dark host. The static SVG rasteriser also produced identical light-mode pixels before and after the change for all 244 files. Representative diagrams with line labels, shaded areas and solids were visually inspected. These checks verify the tested renderers; other Markdown readers may need to expose their chosen colour scheme to embedded images.
 
 Run `python tools/check_diagram_themes.py` for palette coverage and text-colour contrast checks, and `python tools/theme_diagrams.py --check` for stylesheet consistency. The [palette tool](tools/theme_diagrams.py) reapplies the shared stylesheet after diagrams are regenerated. Primary text has at least 7.21:1 contrast against the palette’s background and shaded-face colours; this palette check does not claim to assess every possible overlap of drawn objects.
+
+## Revision: 26 November 2026 — triangle-angle labels
+
+A03 now uses Greek symbols for angle quantities, with degree symbols on explicit numerical measures. The exterior-angle label is delta; connected-triangle unknowns are alpha, beta and gamma. The [notation guide](reference/notation.md#angle-label-convention) and authoring conventions distinguish these from numerical parameters such as x in x°. Chapter equations, captions, exercises, solutions and accessible SVG descriptions were updated together. The three SVGs retain their geometric/style attributes and both colour themes. All three were rendered and inspected in light and dark modes; book, theme and triangle/polygon mathematical checks passed.

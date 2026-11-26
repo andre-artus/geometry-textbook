@@ -23,7 +23,7 @@ All triangles here are **Euclidean, straight-sided and non-degenerate**. Their t
 
 The [interior angle](../foundations/03-figures-and-classification.md#interior-angle) is measured inside the triangular region. Do not replace it with a reflex turn around the outside.
 
-We will use the Greek letters $\alpha$ (**alpha**), $\beta$ (**beta**) and $\gamma$ (**gamma**) for numerical angle readings in degrees in Figure 1. Their degree-labelled sectors are $\alpha^\circ$, $\beta^\circ$ and $\gamma^\circ$. These symbols are labels for readings in this proof, not point names or new operations.
+We use the Greek letters $\alpha$ (**alpha**), $\beta$ (**beta**), $\gamma$ (**gamma**) and $\delta$ (**delta**) for **angle measures**. Label a sector $\alpha$ and write, for example, $\alpha=60^\circ$: the symbol already denotes an angle quantity, so do not append another degree symbol to its name. Upper-case Latin letters name points. A Latin letter defined as a numerical parameter still appears in a degree expression such as $x^\circ$ or $(2x+10)^\circ$. Follow the [angle-label convention](../../reference/notation.md#angle-label-convention). Greek labels are local to each figure unless a connection is stated.
 
 <a id="triangle-angle-sum"></a>
 ## 2. Prove the triangle angle sum
@@ -39,16 +39,17 @@ An **auxiliary line** is an extra line added to help an argument. Its existence 
 
 ![Through vertex A a line DE is drawn parallel to side BC. The two base angles are transferred to the straight turn at A using alternate interior angles.](../../diagrams/angles/03-triangle-angle-sum.svg)
 
-*Figure 1. D, A, E are collinear with A between D and E. The constructed line DE is parallel to BC. B and C are on the same side of DE, and the sectors DAB, BAC, CAE partition that half turn. Greek labels give numerical readings in degrees; the diagram is schematic.*
+*Figure 1. D, A, E are collinear with A between D and E. The constructed line DE is parallel to BC. B and C are on the same side of DE, and the sectors DAB, BAC, CAE partition that half turn. Greek labels denote angle measures; the diagram is schematic.*
 
 **Proof, with the construction justified:**
 
 | Step | Reason |
 | --- | --- |
 | Draw a line through A parallel to BC, and choose D and E on its opposite sides as shown. | A is not on BC; accepted [E-P1](02-parallel-lines-and-transversals.md#parallel-foundations) supplies the parallel. |
-| $m\angle DAB=m\angle ABC=\beta^\circ$. | AB cuts the parallel lines; these are alternate interior angles by [T-A02-01](02-parallel-lines-and-transversals.md#alternate-interior-theorem). |
-| $m\angle CAE=m\angle ACB=\gamma^\circ$. | AC cuts the same parallel lines; again use alternate interior angles. |
-| $\beta+\alpha+\gamma=180$. | DAB, BAC and CAE exactly partition a straight turn at A, so apply [T-A01-01](01-angles-at-a-point-and-on-a-line.md#straight-line-sum). |
+| $m\angle DAB=m\angle ABC=\beta$. | AB cuts the parallel lines; these are alternate interior angles by [T-A02-01](02-parallel-lines-and-transversals.md#alternate-interior-theorem). |
+| $m\angle CAE=m\angle ACB=\gamma$. | AC cuts the same parallel lines; again use alternate interior angles. |
+| $m\angle BAC=\alpha$. | The label $\alpha$ names the interior-angle measure at A. |
+| $\beta+\alpha+\gamma=180^\circ$. | DAB, BAC and CAE exactly partition a straight turn at A, so apply [T-A01-01](01-angles-at-a-point-and-on-a-line.md#straight-line-sum). |
 
 The angles transferred to A are the original base angles, so this proves the stated sum. No special side lengths or angle values were chosen. The argument applies to acute, right and obtuse triangles alike.
 
@@ -84,7 +85,7 @@ For triangle ABC with B, C, D collinear and C between B and D, the angle ACD is 
 <a id="exterior-angle-theorem"></a>
 ### Theorem T-A03-02 — a triangle exterior angle equals the sum of its remote interior angles
 
-**Proof:** let the numerical interior readings be $\alpha,\beta,\gamma$, and the specified exterior reading be $e$. The triangle sum gives $\alpha+\beta+\gamma=180$. The linear pair at C gives $\gamma+e=180$. Subtract $\gamma$ from these equal totals to obtain **$e=\alpha+\beta$**.
+**Proof:** let the interior-angle measures be $\alpha,\beta,\gamma$, and the specified exterior-angle measure be $\delta$. The triangle sum gives $\alpha+\beta+\gamma=180^\circ$. The linear pair at C gives $\gamma+\delta=180^\circ$. Subtract $\gamma$ from these equal totals to obtain **$\delta=\alpha+\beta$**.
 
 Thus the exterior angle is not the sum of all three interior angles, and it is not generally equal to just one of the remote angles.
 
@@ -118,7 +119,7 @@ This argument does not claim that every triangle has a non-acute angle. Acute tr
 <a id="third-angle-theorem"></a>
 ### Corollary T-A03-04 — two equal corresponding angle pairs force equality of the third pair
 
-**Proof:** if two triangles have corresponding first and second readings $a$ and $b$, each third reading is $180-a-b$. Hence the third readings are equal.
+**Proof:** if two triangles have corresponding first and second angle measures $\alpha$ and $\beta$, each third measure is $180^\circ-\alpha-\beta$. Hence the third measures are equal.
 
 “Corresponding” here means the pairs have been explicitly matched; it is not an assertion of congruence. Equal angle data alone do not establish equal side lengths. Congruence criteria are studied in [C01](../congruence/01-congruence-and-correspondence.md)–[C02](../congruence/02-triangle-congruence-criteria.md), and similarity later in [S01](../similarity/01-similarity-and-enlargement.md#aa-similarity).
 
@@ -133,15 +134,15 @@ This argument does not claim that every triangle has a non-acute angle. Acute tr
 
 ![Two triangles sit on opposite sides of an intersection O. A, O, D are collinear and B, O, C are collinear. Given angles are 52 at A, 64 at B and 71 at C.](../../diagrams/angles/03-connected-triangles.svg)
 
-*Figure 3. The left triangle is AOB; the right is COD. The sectors AOB and COD at O are vertically opposite. Their numerical readings are u and v; the angle at D has reading z. Supplied angles are exact; the drawing is schematic.*
+*Figure 3. The left triangle is AOB; the right is COD. The sectors AOB and COD at O are vertically opposite. Their measures are $\alpha$ and $\beta$; the angle at D has measure $\gamma$. Supplied angles are exact; the drawing is schematic.*
 
 ### Worked example 6 — give each transition a reason
 
-**Question.** Find $u,v,z$ in Figure 3.
+**Question.** Find $\alpha,\beta,\gamma$ in Figure 3.
 
-**Solution.** In triangle AOB, $u=180-52-64=64$. The crossing gives $v=u=64$ by [vertical-angle equality](01-angles-at-a-point-and-on-a-line.md#vertical-angle-theorem). In triangle COD, $z=180-71-64=45$.
+**Solution.** In triangle AOB, $\alpha=180^\circ-52^\circ-64^\circ=64^\circ$. The crossing gives $\beta=\alpha=64^\circ$ by [vertical-angle equality](01-angles-at-a-point-and-on-a-line.md#vertical-angle-theorem). In triangle COD, $\gamma=180^\circ-71^\circ-64^\circ=45^\circ$.
 
-**Answer:** **$u=64$, $v=64$, $z=45$**, so the corresponding measures are 64°, 64° and 45°.
+**Answer:** **$\alpha=64^\circ$, $\beta=64^\circ$, $\gamma=45^\circ$**.
 
 **Check:** each triangle's three interior readings sum to 180°. The bridge between triangles was a local crossing theorem; no parallelism, equal lengths or congruence was assumed.
 
@@ -162,7 +163,7 @@ Use the stated angle data as exact, and give a reason for each substantive step.
 5. The angles are $(x+10)^\circ$, $(2x+5)^\circ$ and $(3x-15)^\circ$. Find $x$ and all three measures.
 6. A triangle exterior angle is 128°. One remote interior angle is 53°. Find the other remote angle and the adjacent interior angle.
 7. An exterior angle is $(4x+5)^\circ$ and its remote interiors are $(x+15)^\circ$ and $(2x+20)^\circ$. Find $x$, the exterior and every interior angle.
-8. Find $u,v,z$ in Figure 3, writing the triangle and crossing reasons separately.
+8. Find $\alpha,\beta,\gamma$ in Figure 3, writing the triangle and crossing reasons separately.
 9. Could a non-degenerate triangle have a 90° angle and a 95° angle? Explain using the positive third angle requirement.
 10. A triangle has interior angles 40° and 50°. Prove that it is a right triangle without measuring a drawing.
 11. A triangle is given with $AB=AC$ and angle A equal to 40°. What equation follows for angles B and C from the angle sum? Does the sum theorem alone prove that each is 70°? Explain the missing justification.

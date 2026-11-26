@@ -23,7 +23,7 @@ All triangles here are **Euclidean, straight-sided and non-degenerate**. Their t
 
 The [interior angle](../foundations/03-figures-and-classification.md#interior-angle) is measured inside the triangular region. Do not replace it with a reflex turn around the outside.
 
-We use the Greek letters $\alpha$ (**alpha**), $\beta$ (**beta**), $\gamma$ (**gamma**) and $\delta$ (**delta**) for **angle measures**. Label a sector $\alpha$ and write, for example, $\alpha=60^\circ$: the symbol already denotes an angle quantity, so do not append another degree symbol to its name. Upper-case Latin letters name points. A Latin letter defined as a numerical parameter still appears in a degree expression such as $x^\circ$ or $(2x+10)^\circ$. Follow the [angle-label convention](../../reference/notation.md#angle-label-convention). Greek labels are local to each figure unless a connection is stated.
+We use the **[Greek letters](../../reference/greek-letters.md#alphabet-table)** $\alpha$ (**alpha**), $\beta$ (**beta**), $\gamma$ (**gamma**) and $\delta$ (**delta**) for **angle measures**. Label a sector $\alpha$ and write, for example, $\alpha=60^\circ$: the symbol already denotes an angle quantity, so do not append another degree symbol to its name. Upper-case Latin letters name points. A Latin letter defined as a numerical parameter still appears in a degree expression such as $x^\circ$ or $(2x+10)^\circ$. Follow the [angle-label convention](../../reference/notation.md#angle-label-convention). Greek labels are local to each figure unless a connection is stated.
 
 <a id="triangle-angle-sum"></a>
 ## 2. Prove the triangle angle sum

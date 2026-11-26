@@ -61,6 +61,7 @@ A connected geometry textbook for an **older student studying independently**. T
 - [Reasoning and proof](reference/reasoning-and-proof.md): claims, proof structure, methods and foundation audits.
 - [Definitions index](reference/definitions.md): links to the actual explanations.
 - [Notation guide](reference/notation.md): symbols already introduced and how to read them.
+- [Greek-letter table](reference/greek-letters.md): all 24 letters, Latin correspondences, names, pronunciation and lookalikes.
 - [Theorem register](reference/theorems.md): proved results and their dependencies.
 - [CAPS cross-reference](reference/caps-cross-reference.md): sourced curriculum notes, separate from the book's structure.
 

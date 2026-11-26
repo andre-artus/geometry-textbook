@@ -91,6 +91,7 @@ This index links to terms at their first full explanations across Parts I–X. U
 | Graph of a coordinate condition | [The complete set of points satisfying the condition](../chapters/coordinates/01-the-cartesian-plane.md#coordinate-graph) |
 | Graph; connected graph; cycle; tree; planar face; leaf | [Finite graph vocabulary used in the optional Euler argument](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-euler) |
 | Great circle | [Sphere intersection with a centre-plane in the optional spherical model](../chapters/synthesis/04-cumulative-assessments-and-onward-study.md#optional-spherical) |
+| Greek letters | [Upper/lower-case forms, names and pronunciation, with Latin transliterations](greek-letters.md#alphabet-table) |
 | Handedness of a labelled triangle | [Clockwise or counterclockwise vertex traversal](../chapters/transformations/01-isometries.md#handedness) |
 | Height between parallel bases | [Their constant perpendicular separation](../chapters/measurement/01-area-by-rearrangement.md#base-height) |
 | Height of a solid; perpendicular to a plane | [Perpendicular base-plane separation and spatial starting facts](../chapters/measurement/04-solids-nets-and-prisms.md#spatial-foundations) |
@@ -193,6 +194,7 @@ This index links to terms at their first full explanations across Parts I–X. U
 | Tessellation; edge-to-edge tiling; regular tessellation | [Whole-plane tiles without gaps or interior overlap, with stated edge and polygon restrictions](../chapters/transformations/04-symmetry-patterns-and-tessellations.md#tessellation) |
 | Theorem; lemma; corollary | [Proved results and their roles](../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem) |
 | Transformation; image; preimage | [A point rule, its output point and an input giving that output](../chapters/transformations/01-isometries.md#transformation-image) |
+| Transliteration | [Representing letters of one writing system using another](greek-letters.md#latin-correspondence) |
 | Transversal | [A line meeting two other lines at distinct points](../chapters/angles/02-parallel-lines-and-transversals.md#transversal) |
 | Trapezium; trapezoid | [At least one pair of parallel opposite sides in this book](../chapters/foundations/03-figures-and-classification.md#trapezium) |
 | Triangle inequality, strict | [Each positive side is shorter than the sum of the other two](../chapters/congruence/05-why-constructions-work-and-loci.md#triangle-existence) |

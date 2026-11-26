@@ -1,6 +1,6 @@
 # Notation guide
 
-[Home](../README.md) · [Definitions](definitions.md)
+[Home](../README.md) · [Definitions](definitions.md) · [Greek letters](greek-letters.md)
 
 Notation is a compact way to write an idea. First learn what the idea means; then learn how to read its symbol. This guide follows notation introduced across all ten parts, from point labels to trigonometry, proof methods and the optional extensions. Symbols can have different local meanings; check the chapter’s stated convention.
 
@@ -57,6 +57,8 @@ See [F02's naming explanation](../chapters/foundations/02-angles-and-directions.
 
 <a id="angle-label-convention"></a>
 ### Angle labels and degree symbols
+
+The [Greek-letter table](greek-letters.md#alphabet-table) gives upper/lower-case forms, Latin correspondences, names and English pronunciation. Its [variant and lookalike notes](greek-letters.md#variant-forms) help distinguish symbols when reading different fonts.
 
 Our default geometric convention is **upper-case Latin letters for points** and **Greek letters for symbolic angle measures**, such as $\alpha$ (alpha), $\beta$ (beta), $\gamma$ (gamma) and $\delta$ (delta). A sector labelled $\alpha$ can have measure $\alpha=60^\circ$. Because $\alpha$ already denotes an angle quantity, its label carries no additional degree symbol. Thus a triangle's symbolic sum is
 

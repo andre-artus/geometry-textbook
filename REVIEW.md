@@ -61,3 +61,7 @@ Run `python tools/check_diagram_themes.py` for palette coverage and text-colour 
 ## Revision: 26 November 2026 — triangle-angle labels
 
 A03 now uses Greek symbols for angle quantities, with degree symbols on explicit numerical measures. The exterior-angle label is delta; connected-triangle unknowns are alpha, beta and gamma. The [notation guide](reference/notation.md#angle-label-convention) and authoring conventions distinguish these from numerical parameters such as x in x°. Chapter equations, captions, exercises, solutions and accessible SVG descriptions were updated together. The three SVGs retain their geometric/style attributes and both colour themes. All three were rendered and inspected in light and dark modes; book, theme and triangle/polygon mathematical checks passed.
+
+## Revision: 26 November 2026 — Greek-letter reference
+
+The [Greek-letter table](reference/greek-letters.md) lists all 24 letters in order, with genuine Greek upper/lower-case characters, Latin transliterations and friendly English pronunciation guides. It explains selected pronunciation variants, mathematical glyph variants, final sigma, lookalikes and the distinction between a letter’s name and its locally defined meaning. University and Unicode sources support the linguistic reference. Navigation from the home page, notation guide, definitions index and A03 makes it available at first use. The alphabet order, character identities, table structure and local links were checked.

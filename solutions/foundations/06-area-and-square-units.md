@@ -32,7 +32,6 @@
 
     **The 6 cm square has the largest area, 36 cm², among these whole-number cases.** A positive whole-number smaller side cannot exceed 6 without being larger than the other side, and each choice from 1 to 6 determines its partner. This proves the list complete. The list does **not by itself** cover non-integer side lengths such as 5.5 and 6.5. A general real-length maximum needs another argument, even though it has the same answer.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 12 000 cm², since $1.2\times10\,000=12\,000$.

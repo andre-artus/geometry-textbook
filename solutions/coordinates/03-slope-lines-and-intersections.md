@@ -27,7 +27,6 @@
 23. **The whole plane** satisfies 0 = 0; **no point** satisfies 0 = 5. The general line form requires a and b not both zero; these violate that condition.
 24. Since a² + b² > 0, t is defined. Substituting H gives a(x₀ − ta) + b(y₀ − tb) = ax₀ + by₀ − t(a² + b²) = d, so H lies on the line. If P is on the line, t = 0 and H = P, with distance zero. Otherwise, when a and b are non-zero, PH has slope b/a, whose product with the line's slope −a/b is −1, so H is the unique foot. If a = 0, H = (x₀, d/b), giving a vertical perpendicular to a horizontal line; if b = 0, H = (d/a, y₀), giving the horizontal perpendicular to a vertical line. K02 gives PH = √(t²a² + t²b²) = |t|√(a² + b²), hence **|ax₀ + by₀ − d|/√(a² + b²)**. Every case uses a genuine line with non-zero coefficient pair.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **1/2**.  

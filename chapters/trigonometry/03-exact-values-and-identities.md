@@ -2,10 +2,10 @@
 
 [Previous: unit circle](02-unit-circle-and-directed-angles.md) · [Home](../../README.md) · [Solutions](../../solutions/trigonometry/03-exact-values-and-identities.md)
 
-**Place:** Part IX. **Prerequisites:** [T02's signed coordinate definitions](02-unit-circle-and-directed-angles.md), [K02 distance](../coordinates/02-distance-and-midpoint.md#distance-formula), [geometric rotations](../transformations/01-isometries.md#rotation-rule), and [square roots](../measurement/02-pythagoras-and-its-converse.md#squares-roots).  
+**Place:** Part IX. **Prerequisites:** [T02's signed coordinate definitions](02-unit-circle-and-directed-angles.md), [K02 distance](../coordinates/02-distance-and-midpoint.md#2-derive-distance-from-pythagoras), [geometric rotations](../transformations/01-isometries.md#4-rotation-centre-turn-size-and-sense), and [square roots](../measurement/02-pythagoras-and-its-converse.md#1-refresher-squares-roots-and-exact-lengths).\
 **Goals:** derive special-angle values and identities, distinguish identities from equations, and retain domains through algebraic transformations.
 
-**CAPS reference:** compound/double-angle proof work has Grade 12 treatment; other trigonometric treatments are separately scoped in the [notes](../../reference/caps-cross-reference.md#trigonometry-treatment).
+**CAPS reference:** compound/double-angle proof work has Grade 12 treatment; other trigonometric treatments are separately scoped in the [notes](../../reference/caps-cross-reference.md#trigonometry-separately-scoped-treatments).
 
 ## Diagnostic
 
@@ -66,7 +66,7 @@ The original quotient is undefined where cos θ = 0. Its simplified expression h
 <a id="reduction-rules"></a>
 ## 3. Symmetry derives reduction rules
 
-T02 proved half-turn and x-axis reflection rules. Reflection in the y-axis changes (x, y) to (−x, y), giving **sin(180° − θ) = sin θ**, **cos(180° − θ) = −cos θ**. The quarter-turn rule (x, y) → (−y, x), proved geometrically in [K05](../coordinates/05-coordinate-proofs-and-transformation-rules.md#elementary-coordinate-rules), gives **sin(90° + θ) = cos θ**, **cos(90° + θ) = −sin θ**. Combine reflection with a quarter-turn to obtain **sin(90° − θ) = cos θ**, **cos(90° − θ) = sin θ** for all real θ.
+T02 proved half-turn and x-axis reflection rules. Reflection in the y-axis changes (x, y) to (−x, y), giving **sin(180° − θ) = sin θ**, **cos(180° − θ) = −cos θ**. The quarter-turn rule (x, y) → (−y, x), proved geometrically in [K05](../coordinates/05-coordinate-proofs-and-transformation-rules.md#2-derive-rigid-motion-rules-from-their-point-definitions), gives **sin(90° + θ) = cos θ**, **cos(90° + θ) = −sin θ**. Combine reflection with a quarter-turn to obtain **sin(90° − θ) = cos θ**, **cos(90° − θ) = sin θ** for all real θ.
 
 ![Reflection and quarter-turn effects on a unit-circle point produce reduction rules.](../../diagrams/trigonometry/03-reductions.svg)
 

@@ -25,7 +25,6 @@
 21. Let near distance x > 0. Whole far distance is x + 9, so x(x + 9) = 36. Factoring gives (x − 3)(x + 12) = 0; the algebraic candidates are **3 and −12**. Keep **x = 3 cm** and reject −12 cm as a length. Whole far distance is **12 cm**. Check 3 × 12 = 6².
 22. The contact-chord theorem gives **OM = r²/OP**. Because OP > r > 0, **0 < OM < r**. In particular, M ≠ O, so its chord is not a diameter. Conversely, for a chosen M on that ray with m = OM in (0, r), choose the unique P on the ray at **OP = r²/m**. This is greater than r, so two tangents exist by O04. Their contact-chord midpoint is on OP and has distance r²/OP = m, hence is M by ray-distance uniqueness. The formula also proves uniqueness of P for that M. No limiting point at O or on the circle is included in the locus.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. OM = 36/12 = **3 cm**.  

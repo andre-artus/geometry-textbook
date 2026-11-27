@@ -20,7 +20,6 @@
 14. **The marked crossing supplies exact information.** A right-angle square asserts 90°. For the unmarked crossing, a protractor could support a statement such as “approximately 90° to the precision of the measurement”. Its appearance or a rounded reading does not justify an exact right-angle premise in a proof.
 15. **One full turn:** $10\times36^\circ=360^\circ$. The two ways round between the first pair of directions have measures 36° and $360^\circ-36^\circ=324^\circ$. The same arms therefore do not identify which of these turns is intended without a convention, an arc or a statement. Here “same sense” means all turns clockwise or all counterclockwise, so the consecutive turn sizes add.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** M, the middle letter.

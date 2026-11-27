@@ -18,7 +18,7 @@ This chapter develops reasoning as a strand of the textbook. It has no single CA
 
 ## 1. Know what a statement is asking
 
-A **[claim](../../reference/reasoning-and-proof.md#claim)** is a statement whose truth can be considered once the meaning and conditions are clear. A question or instruction, such as “Draw a triangle”, is not itself a true-or-false claim.
+A **[claim](../../reference/reasoning-and-proof.md#claims-and-their-conditions)** is a statement whose truth can be considered once the meaning and conditions are clear. A question or instruction, such as “Draw a triangle”, is not itself a true-or-false claim.
 
 The words **every**, **some**, **at least** and **exactly** matter:
 
@@ -37,19 +37,23 @@ Always identify the **domain**: the collection of objects being discussed. In th
 The [definition of a square](03-figures-and-classification.md#square) includes being a rectangle and having four equal side lengths. We use those conditions as part of the meaning of *square*. A statement that follows from those conditions still needs its reasoning explained; it does not become another definition automatically.
 
 <a id="axiom"></a>
+### Axiom or postulate
+
 > **Definition — axiom or postulate.** An axiom is a starting statement accepted in the mathematical system being studied, rather than proved from earlier results within that presentation.
 
 For example, [F01](01-points-lines-segments-rays.md#line) accepts that two distinct points determine exactly one straight line. That is a foundation, not an experimental conclusion from drawing several lines.
 
 Points, lines and planes are **primitive objects**: the geometry starts with them and with accepted relationships among them. A description helps us picture a point; it is not a definition built from simpler geometric objects. Axioms state relationships and properties of the starting objects.
 
-<a id="conjecture"></a>
+### Conjecture
+
 > **Definition — conjecture.** A conjecture is a mathematical claim proposed as true but not yet established in the discussion.
 
-<a id="theorem"></a>
+### Theorem
+
 > **Definition — theorem.** A theorem is a mathematical statement established by a proof from the accepted foundations and earlier results. Short supporting results are often called **lemmas**; a result following readily from another is often called a **corollary**.
 
-The labels describe the role or status of a statement, not its apparent difficulty. A **[proof](../../reference/reasoning-and-proof.md#proof)** explains why it holds for every case covered by its conditions. Measuring examples can suggest a conjecture; measurement alone does not give a general proof.
+The labels describe the role or status of a statement, not its apparent difficulty. A **[proof](../../reference/reasoning-and-proof.md#proofs)** explains why it holds for every case covered by its conditions. Measuring examples can suggest a conjecture; measurement alone does not give a general proof.
 
 **Given information** has a different role: it states the facts available in a particular problem. “ABCD is a parallelogram” permits use of the parallelogram definition for that figure. It does not prove that every quadrilateral is a parallelogram.
 
@@ -66,7 +70,8 @@ For example:
 
 The domain is quadrilaterals. The hypothesis is “the figure is a square”; the conclusion is “the figure is a rectangle”. Our [square definition](03-figures-and-classification.md#square) justifies the implication directly.
 
-<a id="converse"></a>
+### Converse
+
 > **Definition — converse.** The converse of “if P, then Q” is “if Q, then P”. It reverses the hypothesis and conclusion.
 
 The converse in this example says: “If a quadrilateral is a rectangle, then it is a square.” That statement is false. A rectangle with unequal adjacent side lengths, such as 5 cm and 3 cm, is a counterexample.
@@ -94,7 +99,8 @@ The converse in this example says: “If a quadrilateral is a rectangle, then it
 
 Thus being a **square** is sufficient for being a rectangle. Being a **rectangle** is necessary for being a square. “Necessary” does not mean “enough on its own”: a rectangle need not be a square.
 
-<a id="if-and-only-if"></a>
+### If and only if
+
 > **Definition — if and only if.** “P if and only if Q”, written $P\Leftrightarrow Q$, asserts both $P\Rightarrow Q$ and $Q\Rightarrow P$. Each condition is necessary and sufficient for the other.
 
 ### Worked example 2 — verify both directions
@@ -110,7 +116,7 @@ Thus being a **square** is sufficient for being a rectangle. Being a **rectangle
 <a id="counterexample-method"></a>
 ## 5. Counterexamples and the scope of evidence
 
-A **[counterexample](../../reference/reasoning-and-proof.md#counterexample)** to “every object satisfying P also satisfies Q” must satisfy **P and fail Q**. A case where P is false does not test the conditional claim.
+A **[counterexample](../../reference/reasoning-and-proof.md#counterexamples)** to “every object satisfying P also satisfies Q” must satisfy **P and fail Q**. A case where P is false does not test the conditional claim.
 
 For the converse “every rectangle is a square”, a scalene triangle is not a counterexample: it fails the rectangle hypothesis. A non-square rectangle is a counterexample because it meets the hypothesis and fails the conclusion.
 
@@ -118,11 +124,11 @@ For the converse “every rectangle is a square”, a scalene triangle is not a 
 
 **Claim.** Every polygon with equal sides is regular.
 
-**Counterexample.** Consider a rhombus whose four side lengths are 4 cm and whose supplied interior angles are 60°, 120°, 60° and 120°. It has equal sides, so it meets the hypothesis. It does not have equal angles, so it fails the [regular-polygon definition](03-figures-and-classification.md#regular-polygon). The universal claim is false.
+**Counterexample.** Consider a rhombus whose four side lengths are 4 cm and whose supplied interior angles are 60°, 120°, 60° and 120°. It has equal sides, so it meets the hypothesis. It does not have equal angles, so it fails the [regular-polygon definition](03-figures-and-classification.md#5-regularity-requires-sides-and-angles). The universal claim is false.
 
 **Check:** the example states the required angle information; it does not infer unequal angles merely from a sloping sketch.
 
-Hundreds of successful tests do not establish an unrestricted “every” claim when unexamined cases remain. On the other hand, a [complete finite list](../../reference/reasoning-and-proof.md#proof) can prove a finite claim if completeness and the absence of repeats are justified, as in F01's endpoint-pair argument.
+Hundreds of successful tests do not establish an unrestricted “every” claim when unexamined cases remain. On the other hand, a [complete finite list](../../reference/reasoning-and-proof.md#proofs) can prove a finite claim if completeness and the absence of repeats are justified, as in F01's endpoint-pair argument.
 
 <a id="direct-proof"></a>
 ## 6. Write a direct proof
@@ -174,7 +180,7 @@ Write reasons, not only verdicts. [Full solutions](../../solutions/foundations/0
 9. A quadrilateral has $AB=AD=4\text{ cm}$ and $BC=CD=6\text{ cm}$ in boundary order. Does it meet the kite definition? What fact rules out its being a rhombus? Do we have enough information to call it a parallelogram from the given equalities alone at this point?
 10. Give a counterexample to “every equilateral-sided polygon is regular”, interpreting *equilateral-sided* as “all its side lengths are equal”. State the data that make your example an allowed counterexample.
 11. Write and justify both directions: “A quadrilateral is a square if and only if it is a rectangle with four equal side lengths.”
-12. An investigation measures 50 drawn triangles and obtains angle sums close to 180°. What can it suggest? What has it not proved? Name one source of measurement error. The later [triangle-sum proof in A03](../angles/03-triangle-angle-theorems.md#triangle-angle-sum) establishes the general result.
+12. An investigation measures 50 drawn triangles and obtains angle sums close to 180°. What can it suggest? What has it not proved? Name one source of measurement error. The later [triangle-sum proof in A03](../angles/03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum) establishes the general result.
 13. A student argues, “All squares are rectangles. This figure is a rectangle. Therefore it is a square.” Identify the invalid inference and give a figure satisfying the premises but not the conclusion.
 14. You are given $PQ=RS$ and $RS=TU$. What equality follows, and what accepted rule justifies it? Is the statement about segment objects or their lengths?
 15. **Optional challenge.** Prove that a quadrilateral is a square if and only if it is both a rectangle and a rhombus, using the nested definitions in F03. Present both directions and explain why a single diagram is unnecessary.

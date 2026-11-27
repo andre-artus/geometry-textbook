@@ -3,12 +3,12 @@
 [Previous: midpoints, medians and right triangles](03-midpoints-medians-and-right-triangles.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/similarity/04-length-area-and-volume-scale.md)
 
 **Place in the book:** Part V, similarity and proportional geometry.  
-**Prerequisites:** [S01's dilation properties](01-similarity-and-enlargement.md#dilation-properties), [M01's triangle area proof](../measurement/01-area-by-rearrangement.md#triangle-area), [M02's Pythagoras](../measurement/02-pythagoras-and-its-converse.md), [M03's circle measurement](../measurement/03-measuring-circles.md), [M04's spatial/volume foundations](../measurement/04-solids-nets-and-prisms.md), and [M05's Cavalieri principle and solid formulas](../measurement/05-cylinders-pyramids-cones-and-spheres.md).  
+**Prerequisites:** [S01's dilation properties](01-similarity-and-enlargement.md#theorem-t-s01-01--a-positive-dilation-scales-every-distance-by-k-and-preserves-angles), [M01's triangle area proof](../measurement/01-area-by-rearrangement.md#3-every-triangle-has-area-bh2), [M02's Pythagoras](../measurement/02-pythagoras-and-its-converse.md), [M03's circle measurement](../measurement/03-measuring-circles.md), [M04's spatial/volume foundations](../measurement/04-solids-nets-and-prisms.md), and [M05's Cavalieri principle and solid formulas](../measurement/05-cylinders-pyramids-cones-and-spheres.md).\
 **You will learn to:** distinguish linear, area and volume factors, recover an unknown length factor, justify the one-third pyramid/cone factor and ball volume, and handle scale drawings and models.
 
 This is a longer chapter. Suggested sessions: Sections 1–3 for plane scaling; Sections 4–6 for spatial reasoning and volume proofs; Sections 7–8 for applications. The volume proofs explain formulas already usable in M05; do not treat a familiar formula as a premise in its own proof.
 
-**CAPS reference:** proportional effects on area/perimeter are mapped to Grade 8, and effects of dimension changes on solid measures to Grade 10. These are scoped curriculum entries, not an introduction date for every proof here. See the [source notes](../../reference/caps-cross-reference.md#midpoints-and-scale).
+**CAPS reference:** proportional effects on area/perimeter are mapped to Grade 8, and effects of dimension changes on solid measures to Grade 10. These are scoped curriculum entries, not an introduction date for every proof here. See the [source notes](../../reference/caps-cross-reference.md#midpoints-medians-right-triangle-relationships-and-scale).
 
 ## Diagnostic — choose your route
 
@@ -24,7 +24,9 @@ This is a longer chapter. Suggested sessions: Sections 1–3 for plane scaling; 
 Use a **positive length scale factor k = image length/original corresponding length**, with compatible units. The product k × k is written k²; k × k × k is k³. For k = 3/2, k² = 9/4 and k³ = 27/8. Reversing the comparison replaces k by 1/k, not by −k. Negative factors are outside the positive-dilation convention of this part.
 
 <a id="cube-root"></a>
-> **Definition — [positive cube root](#cube-root).** For u > 0, $\sqrt[3]{u}$ is the unique positive number whose cube is u. For example, ∛216 = 6, ∛0.008 = 0.2 and ∛(27/8) = 3/2. The small 3 indicates a cube root; it is not a multiplier.
+### Positive cube root
+
+> **Definition — [positive cube root](#positive-cube-root).** For u > 0, $\sqrt[3]{u}$ is the unique positive number whose cube is u. For example, ∛216 = 6, ∛0.008 = 0.2 and ∛(27/8) = 3/2. The small 3 indicates a cube root; it is not a multiplier.
 
 Once the laws below are proved, an area ratio q > 0 gives **k = √q**, while a volume ratio q > 0 gives **k = ∛q** for similar figures or solids. Square/cube roots undo the respective powers. Equal area or volume alone does not establish similarity.
 
@@ -33,7 +35,7 @@ Once the laws below are proved, an area ratio q > 0 gives **k = √q**, while a 
 
 ### Theorem T-S04-01 — polygon perimeter factor k
 
-Each corresponding side length is multiplied by k, by [T-S01-01](01-similarity-and-enlargement.md#dilation-properties). If the original polygon perimeter is s₁ + ⋯ + sₙ, the image perimeter is ks₁ + ⋯ + ksₙ = **kP**. Rigid motions add no change. The same argument applies to finite boundaries consisting of segments and circular arcs: radii scale by k, angles are preserved, and M03's arc formula gives arc factor k.
+Each corresponding side length is multiplied by k, by [T-S01-01](01-similarity-and-enlargement.md#theorem-t-s01-01--a-positive-dilation-scales-every-distance-by-k-and-preserves-angles). If the original polygon perimeter is s₁ + ⋯ + sₙ, the image perimeter is ks₁ + ⋯ + ksₙ = **kP**. Rigid motions add no change. The same argument applies to finite boundaries consisting of segments and circular arcs: radii scale by k, angles are preserved, and M03's arc formula gives arc factor k.
 
 <a id="area-scale"></a>
 ## 3. Why area has factor k²
@@ -44,7 +46,7 @@ For a triangle, choose any base b and its perpendicular height h. The dilation s
 
 $$A'=\frac12(kb)(kh)=k^2\frac12bh=k^2A.$$
 
-A convex polygon can be divided into a finite triangle fan, and a concave simple polygon uses the [accepted triangulation fact from A04](../angles/04-quadrilateral-and-polygon-angles.md#triangulation-existence). A dilation is a bijection, so the pieces still cover the image without interior overlap. Finite area addition gives the same factor k². Subtract holes when present.
+A convex polygon can be divided into a finite triangle fan, and a concave simple polygon uses the [accepted triangulation fact from A04](../angles/04-quadrilateral-and-polygon-angles.md#a-supporting-geometric-fact-stated-separately). A dilation is a bijection, so the pieces still cover the image without interior overlap. Finite area addition gives the same factor k². Subtract holes when present.
 
 Disks, sectors and annuli also obey the law: their M03 formulas involve a squared radius and, for a sector, an unchanged angle fraction. Finite composites of these regions inherit the law by addition/subtraction. This proves the law for the elementary regions used here; no theory of arbitrary irregular sets is being assumed.
 
@@ -60,11 +62,13 @@ A 3 cm by 4 cm rectangle is enlarged by k = 3/2. Its new sides are 4.5 cm and 6 
 ## 4. Moving the definition into space
 
 <a id="similar-solids"></a>
-> **Definition — [positive spatial dilation](#spatial-dilation).** With a fixed centre O in space and k > 0, keep O fixed and send each P ≠ O to P′ on ray OP with OP′ = kOP. **[Similar solids](#similar-solids)** are solids related by a finite sequence of spatial rigid motions and positive spatial dilations. Correspondence follows those maps.
+### Spatial dilation and similar solids
+
+> **Definition — [positive spatial dilation](#4-moving-the-definition-into-space).** With a fixed centre O in space and k > 0, keep O fixed and send each P ≠ O to P′ on ray OP with OP′ = kOP. **[Similar solids](#spatial-dilation-and-similar-solids)** are solids related by a finite sequence of spatial rigid motions and positive spatial dilations. Correspondence follows those maps.
 
 ### Theorem T-S04-03 — spatial distances, angles and heights
 
-For any O, P, Q not all collinear, the three points lie in a plane, by [M04's spatial foundation E-S1](../measurement/04-solids-nets-and-prisms.md#spatial-foundations). Restrict the spatial dilation to that plane: it is exactly the planar map proved in S01. Hence P′Q′ = kPQ. Collinear cases use the same length-sum/difference argument as S01. The inverse is the spatial dilation with factor 1/k.
+For any O, P, Q not all collinear, the three points lie in a plane, by [M04's spatial foundation E-S1](../measurement/04-solids-nets-and-prisms.md#accepted-elementary-spatial-facts-e-s1). Restrict the spatial dilation to that plane: it is exactly the planar map proved in S01. Hence P′Q′ = kPQ. Collinear cases use the same length-sum/difference argument as S01. The inverse is the spatial dilation with factor 1/k.
 
 Lines go to lines with the same direction; the image can coincide with the original, in particular when it contains O or k = 1. To see that a plane goes to a plane, choose two intersecting lines through a point A in it. They determine the image plane through their image lines. Each other point X can be reached as the intersection of parallels to those two directions through points of the chosen lines. These parallel constructions map into the image plane; the inverse proves that every point of that plane is obtained. Thus distinct parallel planes remain parallel, since a bijection preserves whether they intersect.
 
@@ -73,7 +77,7 @@ Intersecting rays retain their respective directions. Translating the image vert
 <a id="pyramid-sections"></a>
 ## 5. Proving the pyramid and cone volume factor
 
-The [one-third factor E-V3](../measurement/05-cylinders-pyramids-cones-and-spheres.md#solid-measurement-foundations) was accepted when first needed in M05. We now prove it from similarity, finite prism decomposition and **accepted Cavalieri E-V2**. Neither E-V3 nor a general volume scale law is a premise in this proof.
+The [one-third factor E-V3](../measurement/05-cylinders-pyramids-cones-and-spheres.md#1-state-the-additional-measurement-facts) was accepted when first needed in M05. We now prove it from similarity, finite prism decomposition and **accepted Cavalieri E-V2**. Neither E-V3 nor a general volume scale law is a premise in this proof.
 
 ### Lemma L-S04-01 — sections and equal-volume comparison
 
@@ -83,7 +87,7 @@ For a cone the same argument gives a disk section with radius tr, hence area t²
 
 ### Read the height coordinate consistently
 
-The expanded [Cavalieri explanation](../measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) used $z$ measured **up from the base**, while this lemma used a fraction $t$ measured **from the apex**. At the same cut, $t=1-z/h$, so a pyramid or cone has profile
+The expanded [Cavalieri explanation](../measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieris-principle) used $z$ measured **up from the base**, while this lemma used a fraction $t$ measured **from the apex**. At the same cut, $t=1-z/h$, so a pyramid or cone has profile
 
 $$A(z)=B(1-z/h)^2,\qquad 0\le z\le h.$$
 
@@ -118,7 +122,7 @@ T₁ and T₂ can be viewed with respective bases ABA₁ and BA₁B₁, the equa
 
 T₁ also has base ABC and apex A₁, while T₃ has base A₁B₁C₁ and apex C. These bases have the same area B and the perpendicular heights are both h. A rigid motion/reflection puts their bases in the same comparison plane, with apices to the same side; L-S04-01 gives **V₁ = V₃**. Equality here is a volume conclusion, not a congruence claim.
 
-The [independently proved right-prism formula](../measurement/04-solids-nets-and-prisms.md#right-prism-measurement) gives V₁ + V₂ + V₃ = Bh. Hence each volume is **Bh/3**. Compare any triangular pyramid with a right-prism T₁ having the same base area and perpendicular height: L-S04-01 gives the same formula. Triangulate a polygonal pyramid's base and add the resulting triangular pyramids to obtain **V = Bh/3** for the whole pyramid. Finally compare a cone with a pyramid of the same base area and height to obtain **V = πr²h/3**. The bases need not have the same shape.
+The [independently proved right-prism formula](../measurement/04-solids-nets-and-prisms.md#7-right-prism-surface-area-and-volume) gives V₁ + V₂ + V₃ = Bh. Hence each volume is **Bh/3**. Compare any triangular pyramid with a right-prism T₁ having the same base area and perpendicular height: L-S04-01 gives the same formula. Triangulate a polygonal pyramid's base and add the resulting triangular pyramids to obtain **V = Bh/3** for the whole pyramid. Finally compare a cone with a pyramid of the same base area and height to obtain **V = πr²h/3**. The bases need not have the same shape.
 
 ### Worked example 2 — a proved formula, with remaining assumptions named
 

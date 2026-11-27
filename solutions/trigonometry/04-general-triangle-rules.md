@@ -25,7 +25,6 @@
 21. For acute A, b cos A > 0. The minus root is positive iff √(a² − b²sin²A) < b cos A. Squaring these non-negative quantities gives a² − b²sin²A < b²cos²A, or **a² < b²**, equivalent to **a < b** for positive sides. A non-zero square root ensures the two positions are distinct.
 22. Draw a diameter from one endpoint of side a = BC. If that diameter's other endpoint is distinct from B/C, the right triangle formed with chord BC has hypotenuse 2R, so a = 2R sin of its circumference angle. This angle equals or supplements A by O02, hence has sine sin A. If a itself is a diameter, A = 90° and a = 2R directly. Thus **a/sin A = 2R**, with sin A > 0.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **a² = b² + c² − 2bc cos A.** E2. **2R.** E3. **Two.** E4. **No.**

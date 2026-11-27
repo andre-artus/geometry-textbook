@@ -3,10 +3,10 @@
 [Previous: the Cartesian plane](01-the-cartesian-plane.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/coordinates/02-distance-and-midpoint.md)
 
 **Place in the book:** Part VII, coordinates and analytic geometry.  
-**Prerequisites:** [K01's signed coordinates and calibrated axes](01-the-cartesian-plane.md), [M02's Pythagoras, converse and roots](../measurement/02-pythagoras-and-its-converse.md), [S03's midpoint theorem](../similarity/03-midpoints-medians-and-right-triangles.md#midpoint-theorem), and [C03's diagonal tests](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-tests).  
+**Prerequisites:** [K01's signed coordinates and calibrated axes](01-the-cartesian-plane.md), [M02's Pythagoras, converse and roots](../measurement/02-pythagoras-and-its-converse.md), [S03's midpoint theorem](../similarity/03-midpoints-medians-and-right-triangles.md#1-a-line-joining-two-midpoints), and [C03's diagonal tests](../congruence/03-triangle-and-quadrilateral-proofs.md#4-sufficient-tests-for-a-parallelogram).\
 **You will learn to:** derive and use the distance and midpoint formulas, recover a missing endpoint, keep all admissible squared-equation solutions, and prove geometric properties from coordinates.
 
-**CAPS reference:** deriving and applying coordinate distance/midpoint formulas is specified in Grade 10 Term 3. See the [source notes](../../reference/caps-cross-reference.md#coordinates-distance-midpoint), which keep that treatment separate from earlier plotting activities.
+**CAPS reference:** deriving and applying coordinate distance/midpoint formulas is specified in Grade 10 Term 3. See the [source notes](../../reference/caps-cross-reference.md#coordinates-distance-and-midpoint), which keep that treatment separate from earlier plotting activities.
 
 ## Diagnostic — choose your route
 
@@ -67,7 +67,7 @@ For distinct A(x₁, y₁), B(x₂, y₂), their geometric **[midpoint](../congr
 
 $$\boxed{M\left(\frac{x_1+x_2}{2},\frac{y_1+y_2}{2}\right)}.$$
 
-When both coordinate differences are non-zero, take H(x₂, y₁) as before and let M be the existing geometric midpoint of AB. Through M draw the vertical parallel to HB, meeting AH at D. The [midpoint theorem's parallel converse](../similarity/03-midpoints-medians-and-right-triangles.md#midpoint-theorem) makes D the midpoint of AH. Its x-coordinate is (x₁ + x₂)/2 by the ruler average, and the vertical line gives M the same x-coordinate. Similarly, the horizontal line through M meets HB at its midpoint E; M shares E's y-coordinate (y₁ + y₂)/2. The two coordinates therefore locate the actual geometric midpoint.
+When both coordinate differences are non-zero, take H(x₂, y₁) as before and let M be the existing geometric midpoint of AB. Through M draw the vertical parallel to HB, meeting AH at D. The [midpoint theorem's parallel converse](../similarity/03-midpoints-medians-and-right-triangles.md#1-a-line-joining-two-midpoints) makes D the midpoint of AH. Its x-coordinate is (x₁ + x₂)/2 by the ruler average, and the vertical line gives M the same x-coordinate. Similarly, the horizontal line through M meets HB at its midpoint E; M shares E's y-coordinate (y₁ + y₂)/2. The two coordinates therefore locate the actual geometric midpoint.
 
 For a horizontal or vertical segment, average its changing coordinate and retain its constant coordinate; the one-dimensional argument proves these cases. If A = B, the same arithmetic returns their common point; there is no non-zero segment to bisect. The theorem's non-degenerate segment statement assumes distinct endpoints.
 
@@ -86,7 +86,7 @@ The x-coordinate is **(−3 + 5)/2**, not −3 + 5/2. Parentheses or a fraction 
 <a id="missing-endpoint"></a>
 ## 4. Recover an endpoint from a midpoint
 
-If A(x₁, y₁) and midpoint M(m, n) are given, rearrange both averages, using the [equation rules from A01](../angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher):
+If A(x₁, y₁) and midpoint M(m, n) are given, rearrange both averages, using the [equation rules from A01](../angles/01-angles-at-a-point-and-on-a-line.md#2-a-short-equation-refresher):
 
 $$m=\frac{x_1+x_2}{2}\Rightarrow x_2=2m-x_1,
 \qquad n=\frac{y_1+y_2}{2}\Rightarrow y_2=2n-y_1.$$
@@ -129,9 +129,9 @@ Both **P(3, 4)** and **Q(3, −4)** check: their distances are √25 = 5. Keepin
 
 ### Worked example 5 — prove a parallelogram using midpoints
 
-Let **ABCD be a simple quadrilateral in the stated boundary order**, with A(−3, −1), B(1, −1), C(3, 3), D(−1, 3). The midpoint of AC is (0, 1), and the midpoint of BD is also (0, 1). Hence the diagonals bisect one another. By [C03's parallelogram test](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-tests), **ABCD is a parallelogram**.
+Let **ABCD be a simple quadrilateral in the stated boundary order**, with A(−3, −1), B(1, −1), C(3, 3), D(−1, 3). The midpoint of AC is (0, 1), and the midpoint of BD is also (0, 1). Hence the diagonals bisect one another. By [C03's parallelogram test](../congruence/03-triangle-and-quadrilateral-proofs.md#4-sufficient-tests-for-a-parallelogram), **ABCD is a parallelogram**.
 
-The shared midpoint does not establish that it is a rectangle. In fact AC² = 6² + 4² = 52, while BD² = (−2)² + 4² = 20. The diagonals are unequal, so [C03's rectangle-diagonal criterion](../congruence/03-triangle-and-quadrilateral-proofs.md#rectangle-diagonals) excludes the rectangle case. The coordinates provide equalities; the geometric theorem explains their consequence.
+The shared midpoint does not establish that it is a rectangle. In fact AC² = 6² + 4² = 52, while BD² = (−2)² + 4² = 20. The diagonals are unequal, so [C03's rectangle-diagonal criterion](../congruence/03-triangle-and-quadrilateral-proofs.md#6-rectangle-diagonals-property-and-converse) excludes the rectangle case. The coordinates provide equalities; the geometric theorem explains their consequence.
 
 ![The diagonals of a stated simple quadrilateral share midpoint zero comma one, proving a parallelogram by the diagonal-bisection test.](../../diagrams/coordinates/02-coordinate-proof.svg)
 

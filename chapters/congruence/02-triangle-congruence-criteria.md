@@ -3,10 +3,10 @@
 [Previous: congruence and correspondence](01-congruence-and-correspondence.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/congruence/02-triangle-congruence-criteria.md)
 
 **Place in the book:** Part III, congruence, constructions and geometric proof.  
-**Prerequisites:** [C01's correspondence, movements and placement facts](01-congruence-and-correspondence.md#placement-facts), [triangle angle sums](../angles/03-triangle-angle-theorems.md#triangle-angle-sum), and [angle addition](../angles/01-angles-at-a-point-and-on-a-line.md#angle-addition).  
+**Prerequisites:** [C01's correspondence, movements and placement facts](01-congruence-and-correspondence.md#elementary-placement-facts-used-in-congruence-proofs), [triangle angle sums](../angles/03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum), and [angle addition](../angles/01-angles-at-a-point-and-on-a-line.md#1-the-starting-measurement-rule).\
 **You will learn to:** select sufficient triangle data, distinguish included from non-included information, justify the principal criteria, and explain why AAA and general SSA are insufficient.
 
-**CAPS reference:** minimum conditions for congruent triangles are investigated in Grade 9. See the [source notes](../../reference/caps-cross-reference.md#congruence-treatment). The proofs and explicit foundation order below are the book's presentation.
+**CAPS reference:** minimum conditions for congruent triangles are investigated in Grade 9. See the [source notes](../../reference/caps-cross-reference.md#congruence-and-trianglequadrilateral-properties). The proofs and explicit foundation order below are the book's presentation.
 
 ## Diagnostic — choose your route
 
@@ -27,9 +27,9 @@ Thus AB and AC include angle A, while angles A and B include side AB. The angle 
 
 *Figure 1. The two highlighted sides meet at A. The given 40° angle is included between them. An angle at B or C would supply different information. Exact supplied data; schematic.*
 
-> **Definition — triangle congruence criterion.** A congruence criterion is a sufficient set of matching data establishing congruence for two existing [non-degenerate triangles](../angles/03-triangle-angle-theorems.md#triangle-conditions).
+> **Definition — triangle congruence criterion.** A congruence criterion is a sufficient set of matching data establishing congruence for two existing [non-degenerate triangles](../angles/03-triangle-angle-theorems.md#1-state-the-setting-before-the-theorem).
 
-Every equality must follow one consistent [vertex correspondence](01-congruence-and-correspondence.md#correspondence). A criterion does not assert that arbitrary numerical side or angle choices describe an existing triangle.
+Every equality must follow one consistent [vertex correspondence](01-congruence-and-correspondence.md#4-the-order-of-the-vertices-is-mathematical-information). A criterion does not assert that arbitrary numerical side or angle choices describe an existing triangle.
 
 <a id="sas-foundation"></a>
 ## 2. SAS is our accepted congruence foundation
@@ -42,7 +42,7 @@ We use SAS as an accepted starting criterion, together with C01's explicit movem
 
 ### Worked example 1 — use SAS, then corresponding parts
 
-Suppose AB = DE = 6 cm, AC = DF = 4 cm, and the included angles at A and D are 58°. **SAS** gives ABC ≅ DEF. We may now conclude BC = EF and equality of the other matching angle measures by [corresponding parts](01-congruence-and-correspondence.md#corresponding-parts). Their numerical values are not determined by the criterion statement alone without further calculation methods.
+Suppose AB = DE = 6 cm, AC = DF = 4 cm, and the included angles at A and D are 58°. **SAS** gives ABC ≅ DEF. We may now conclude BC = EF and equality of the other matching angle measures by [corresponding parts](01-congruence-and-correspondence.md#the-corresponding-parts-principle). Their numerical values are not determined by the criterion statement alone without further calculation methods.
 
 <a id="isosceles-supporting-lemma"></a>
 ## 3. A supporting lemma, needed before SSS
@@ -57,7 +57,7 @@ Suppose AB = AC in triangle ABC. Compare the triangle under the two orders **ABC
 
 Corresponding parts give **$m\angle ABC=m\angle ACB$**. The conclusion is the isosceles base-angle result. Identity congruence ABC ≅ ABC alone would not exchange B and C; the equal sides and SAS justify that exchange.
 
-This lemma uses **SAS**, not SSS. [C03 returns to it and proves its converse](03-triangle-and-quadrilateral-proofs.md#isosceles-equivalence). Establishing it now prevents a circular SSS argument.
+This lemma uses **SAS**, not SSS. [C03 returns to it and proves its converse](03-triangle-and-quadrilateral-proofs.md#2-isosceles-results-and-their-converses). Establishing it now prevents a circular SSS argument.
 
 <a id="sss"></a>
 ## 4. SSS: three corresponding side pairs
@@ -67,7 +67,7 @@ This lemma uses **SAS**, not SSS. [C03 returns to it and proves its converse](03
 **Hypotheses:** $AB=DE$, $BC=EF$, $CA=FD$.  
 **Conclusion:** $\triangle ABC\cong\triangle DEF$.
 
-Use [C01's placement facts](01-congruence-and-correspondence.md#placement-facts) to align DE with AB, matching D to A and E to B. If necessary reflect the second triangle in line AB so its third vertex, now called F, lies on the opposite side of AB from C. The data become **AC = AF, BC = BF**, with AB shared.
+Use [C01's placement facts](01-congruence-and-correspondence.md#elementary-placement-facts-used-in-congruence-proofs) to align DE with AB, matching D to A and E to B. If necessary reflect the second triangle in line AB so its third vertex, now called F, lies on the opposite side of AB from C. The data become **AC = AF, BC = BF**, with AB shared.
 
 ![With AB aligned, third vertices C and F lie on opposite sides of AB. Their joining line may cross the base between A and B, outside the segment, or through an endpoint.](../../diagrams/congruence/02-sss-cases.svg)
 
@@ -99,7 +99,7 @@ This proof uses the explicit **ray-placement and intersection facts in C01**, no
 <a id="aas"></a>
 ### Theorem T-C02-03 — AAS establishes triangle congruence
 
-Two matching angles determine equality of the third angle by [T-A03-04](../angles/03-triangle-angle-theorems.md#third-angle-theorem). If the known corresponding side was not included between the originally known angles, it is included between two of the now known angle pairs. Apply ASA to those endpoints.
+Two matching angles determine equality of the third angle by [T-A03-04](../angles/03-triangle-angle-theorems.md#corollary-t-a03-04--two-equal-corresponding-angle-pairs-force-equality-of-the-third-pair). If the known corresponding side was not included between the originally known angles, it is included between two of the now known angle pairs. Apply ASA to those endpoints.
 
 Thus **two corresponding angles and any one corresponding side** suffice. **AAS** is also called **SAA**; this is not the different and generally insufficient SSA arrangement.
 
@@ -133,7 +133,7 @@ Right triangles have hypotenuses 13 cm and a corresponding leg 5 cm. **RHS** pro
 
 ### AAA fixes angles, not size
 
-Triangles with angles 60°, 60°, 60° can have different side lengths. For example, equilateral triangles of side 3 cm and 6 cm have those angle readings: apply L-C02-01 to their equal side pairs and the triangle sum. Their side lengths differ, so they cannot be congruent. **AAA is not a congruence criterion.** [S01 explains the weaker relationship of similarity](../similarity/01-similarity-and-enlargement.md#aa-similarity).
+Triangles with angles 60°, 60°, 60° can have different side lengths. For example, equilateral triangles of side 3 cm and 6 cm have those angle readings: apply L-C02-01 to their equal side pairs and the triangle sum. Their side lengths differ, so they cannot be congruent. **AAA is not a congruence criterion.** [S01 explains the weaker relationship of similarity](../similarity/01-similarity-and-enlargement.md#5-why-aa-is-sufficient-for-triangles).
 
 ### SSA can permit two different triangles
 

@@ -3,10 +3,10 @@
 [Previous: measuring circles](03-measuring-circles.md) · [Home](../../README.md) · [Solutions](../../solutions/measurement/04-solids-nets-and-prisms.md)
 
 **Place in the book:** Part IV, measurement in the plane and in space.  
-**Prerequisites:** [plane figures](../foundations/03-figures-and-classification.md), [length units](../foundations/05-length-and-perimeter.md#metric-length), [polygon angles](../angles/04-quadrilateral-and-polygon-angles.md), and [M01's area formulas](01-area-by-rearrangement.md). The cubic-unit and capacity refresher is supplied here.  
+**Prerequisites:** [plane figures](../foundations/03-figures-and-classification.md), [length units](../foundations/05-length-and-perimeter.md#2-metric-length-units), [polygon angles](../angles/04-quadrilateral-and-polygon-angles.md), and [M01's area formulas](01-area-by-rearrangement.md). The cubic-unit and capacity refresher is supplied here.\
 **You will learn to:** describe three-dimensional objects precisely, interpret nets and views, calculate surface area and volume of right prisms, and distinguish outside dimensions from capacity.
 
-**CAPS reference:** the Senior Phase notes distinguish identifying the five Platonic solids, using nets, and measuring prisms. These are separate treatments, not one introduction grade for this chapter. See the [solid-measurement notes](../../reference/caps-cross-reference.md#solid-measurement).
+**CAPS reference:** the Senior Phase notes distinguish identifying the five Platonic solids, using nets, and measuring prisms. These are separate treatments, not one introduction grade for this chapter. See the [solid-measurement notes](../../reference/caps-cross-reference.md#solids-nets-and-spatial-measurement).
 
 ## Diagnostic — choose your route
 
@@ -25,7 +25,7 @@
 
 A curved surface is **not** a polygonal face in this book's terminology. A cylinder has two flat circular base regions and a curved lateral surface; it is not a polyhedron. We call the circular boundary joins *rims*, rather than counting them as polyhedron edges. A cone's tip is its apex. This convention avoids applying polyhedron counts to curved objects under a different meaning of “face” or “edge”.
 
-The earlier meaning of **[convex](../foundations/03-figures-and-classification.md#convex-concave)** extends to solids: every segment joining two points of the solid must stay within it. Convexity describes the spatial region, not the outline from just one viewing direction.
+The earlier meaning of **[convex](../foundations/03-figures-and-classification.md#convex-and-concave-polygons)** extends to solids: every segment joining two points of the solid must stay within it. Convexity describes the spatial region, not the outline from just one viewing direction.
 
 ![A cuboid shows a flat face, a straight edge and a vertex, with hidden edges dashed.](../../diagrams/measurement/04-solid-vocabulary.svg)
 
@@ -148,7 +148,7 @@ S denotes surface area. B has square units, p/h have length units, and both term
 
 First, a right prism with a right-triangle base of perpendicular legs u/v is half a cuboid u × v × h: the vertical cut above the base diagonal produces two congruent triangular prisms. Volume invariance and additivity give **uvh/2**, the triangular base area times h.
 
-For an arbitrary triangle base, split or subtract the right triangles using its altitude as in [M01](01-area-by-rearrangement.md#triangle-area), and extend each piece through the same prism height. Volume addition/subtraction gives that triangle's area times h, including an outside altitude foot. Finally partition a convex polygon base into triangles and extend them through h. Their areas sum to B, so their prism volumes sum to **Bh**. This is a finite decomposition argument; it does not assume a volume scale law from the later similarity part.
+For an arbitrary triangle base, split or subtract the right triangles using its altitude as in [M01](01-area-by-rearrangement.md#3-every-triangle-has-area-bh2), and extend each piece through the same prism height. Volume addition/subtraction gives that triangle's area times h, including an outside altitude foot. Finally partition a convex polygon base into triangles and extend them through h. Their areas sum to B, so their prism volumes sum to **Bh**. This is a finite decomposition argument; it does not assume a volume scale law from the later similarity part.
 
 ![A cuboid is layered into unit cubes, and a triangular prism is half a corresponding cuboid along a vertical diagonal cut.](../../diagrams/measurement/04-prism-volume.svg)
 

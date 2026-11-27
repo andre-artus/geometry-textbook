@@ -2,7 +2,7 @@
 
 [Previous: proof methods](01-further-proof-methods.md) · [Home](../../README.md) · [Solutions](../../solutions/synthesis/02-integrated-proof-workshop.md)
 
-**Place:** Part X. **Prerequisites:** [P01 methods](01-further-proof-methods.md), [K05 general coordinates](../coordinates/05-coordinate-proofs-and-transformation-rules.md), [O06 circle workshop](../circles/06-circle-proof-workshop.md), [T04 triangle rules](../trigonometry/04-general-triangle-rules.md), and [S03 midpoint theorem](../similarity/03-midpoints-medians-and-right-triangles.md#midpoint-theorem).  
+**Place:** Part X. **Prerequisites:** [P01 methods](01-further-proof-methods.md), [K05 general coordinates](../coordinates/05-coordinate-proofs-and-transformation-rules.md), [O06 circle workshop](../circles/06-circle-proof-workshop.md), [T04 triangle rules](../trigonometry/04-general-triangle-rules.md), and [S03 midpoint theorem](../similarity/03-midpoints-medians-and-right-triangles.md#1-a-line-joining-two-midpoints).\
 **Goals:** choose useful auxiliary objects, connect several proved results, compare methods, and establish existence/uniqueness where a new circle is constructed.
 
 **CAPS reference:** this is a synthesis chapter with unassigned introduction grades for its particular extensions. Existing similarity, circle and triangle-rule treatments are linked in the [reference](../../reference/caps-cross-reference.md).

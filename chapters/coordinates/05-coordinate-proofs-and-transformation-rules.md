@@ -3,12 +3,12 @@
 [Previous: circle equations](04-circle-equations.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/coordinates/05-coordinate-proofs-and-transformation-rules.md)
 
 **Place in the book:** Part VII, coordinates and analytic geometry.  
-**Prerequisites:** [K01–K04's coordinate model and analytic tests](04-circle-equations.md), [X01–X03's geometric motion and similarity rules](../transformations/03-similarity-transformations.md), [C03's parallelogram properties](../congruence/03-triangle-and-quadrilateral-proofs.md), and [S01's dilation proof](../similarity/01-similarity-and-enlargement.md#dilation-properties). The midpoint and centroid results of [S03](../similarity/03-midpoints-medians-and-right-triangles.md) provide comparison proofs.  
+**Prerequisites:** [K01–K04's coordinate model and analytic tests](04-circle-equations.md), [X01–X03's geometric motion and similarity rules](../transformations/03-similarity-transformations.md), [C03's parallelogram properties](../congruence/03-triangle-and-quadrilateral-proofs.md), and [S01's dilation proof](../similarity/01-similarity-and-enlargement.md#theorem-t-s01-01--a-positive-dilation-scales-every-distance-by-k-and-preserves-angles). The midpoint and centroid results of [S03](../similarity/03-midpoints-medians-and-right-triangles.md) provide comparison proofs.\
 **You will learn to:** choose general coordinates without assuming the conclusion, derive motion formulas from geometry, prove segment/centroid relationships and find image equations by inverse substitution.
 
-**CAPS reference:** coordinate axis motions and reflection in y = x have separately mapped Grade 8 and Grade 9 treatments. The arbitrary-centre formulas, dependency audit and proof workshop have no single assigned introduction grade. See the [source notes](../../reference/caps-cross-reference.md#coordinate-rules-and-proofs).
+**CAPS reference:** coordinate axis motions and reflection in y = x have separately mapped Grade 8 and Grade 9 treatments. The arbitrary-centre formulas, dependency audit and proof workshop have no single assigned introduction grade. See the [source notes](../../reference/caps-cross-reference.md#coordinate-transformations-and-proof-workshop).
 
-Suggested sessions: Sections 1–3 for frames and rigid motions, Sections 4–6 for division and general proofs, then Section 7 for image equations. Right-angle rotation rules are derived here. [T03 now derives arbitrary-angle coordinate rotations](../trigonometry/03-exact-values-and-identities.md#double-angles) from the trigonometric identities.
+Suggested sessions: Sections 1–3 for frames and rigid motions, Sections 4–6 for division and general proofs, then Section 7 for image equations. Right-angle rotation rules are derived here. [T03 now derives arbitrary-angle coordinate rotations](../trigonometry/03-exact-values-and-identities.md#5-double-angles-and-equations) from the trigonometric identities.
 
 ## Diagnostic — choose your route
 
@@ -51,11 +51,11 @@ Let P(x, y) have image P′(x′, y′). Primes mark **image coordinate values**
 | Rotate 90° CW about O | (y, −x) |
 | Half-turn about O | (−x, −y) |
 
-**[Translation](../transformations/01-isometries.md#translation-rule):** for a non-zero translation, every joining segment has the same length and direction. Its projections on the coordinate directions therefore have the same signed changes a and b. Adding those changes gives the first rule, including a zero horizontal or vertical change. If both changes are zero, the translation is I and the coordinates remain (x, y).
+**[Translation](../transformations/01-isometries.md#2-translation-one-displacement-for-the-whole-plane):** for a non-zero translation, every joining segment has the same length and direction. Its projections on the coordinate directions therefore have the same signed changes a and b. Adding those changes gives the first rule, including a zero horizontal or vertical change. If both changes are zero, the translation is I and the coordinates remain (x, y).
 
-**[Axis reflections](../transformations/01-isometries.md#reflection-rule):** for the x-axis, the perpendicular foot keeps x fixed while the equal distance on the other side negates y. Points on the mirror have y = 0 and stay fixed. The y-axis argument exchanges the roles.
+**[Axis reflections](../transformations/01-isometries.md#3-reflection-one-specified-mirror-line):** for the x-axis, the perpendicular foot keeps x fixed while the equal distance on the other side negates y. Points on the mirror have y = 0 and stay fixed. The y-axis argument exchanges the roles.
 
-**[Quarter-turn](../transformations/01-isometries.md#rotation-rule):** put H(x, 0) and K(0, y). A 90° CCW turn sends H to (0, x) and K to (−y, 0), because it turns the signed axis rays while preserving lengths. P is the intersection of the vertical through H and horizontal through K. Their images are the horizontal through (0, x) and vertical through (−y, 0), whose intersection is **(−y, x)**. This works for negative and zero coordinates too. Reverse the turn for the CW rule; two quarter-turns give the half-turn rule.
+**[Quarter-turn](../transformations/01-isometries.md#4-rotation-centre-turn-size-and-sense):** put H(x, 0) and K(0, y). A 90° CCW turn sends H to (0, x) and K to (−y, 0), because it turns the signed axis rays while preserving lengths. P is the intersection of the vertical through H and horizontal through K. Their images are the horizontal through (0, x) and vertical through (−y, 0), whose intersection is **(−y, x)**. This works for negative and zero coordinates too. Reverse the turn for the CW rule; two quarter-turns give the half-turn rule.
 
 ![A point and its axis projections rotate ninety degrees counterclockwise, swapping the roles of the horizontal and vertical coordinates with one sign reversal.](../../diagrams/coordinates/05-quarter-turn.svg)
 
@@ -107,13 +107,15 @@ The joining line is perpendicular to ℓ, and H bisects PP′, so this satisfies
 
 ### Theorem T-K05-03 — dilation and segment-fraction coordinates
 
-To avoid confusing a centre coordinate k with a scale factor, write **λ**, read “lambda”, for the positive scale here. About O, a **[positive dilation](../similarity/01-similarity-and-enlargement.md#dilation)** multiplies each signed axis position by λ; its preserved parallel directions then give image **(λx, λy)**. Translating a centre H(h, k) to O and back gives
+To avoid confusing a centre coordinate k with a scale factor, write **λ**, read “lambda”, for the positive scale here. About O, a **[positive dilation](../similarity/01-similarity-and-enlargement.md#3-a-positive-dilation-has-a-centre-and-a-factor)** multiplies each signed axis position by λ; its preserved parallel directions then give image **(λx, λy)**. Translating a centre H(h, k) to O and back gives
 
 $$\boxed{D_{H,\lambda}(x,y)=\bigl(h+\lambda(x-h),\ k+\lambda(y-k)\bigr)},\qquad\lambda>0.$$
 
 The centre itself is fixed, the inverse has factor 1/λ, and λ = 1 gives I. A factor 0 would collapse the plane and is not one of our invertible similarity transformations. Negative scale factors remain outside the positive-dilation convention; a half-turn can be composed with a positive dilation when opposite rays are intended.
 
 <a id="division-points"></a>
+### Fraction point of a segment
+
 > **Definition — fraction point of a segment.** For A ≠ B and 0 ≤ t ≤ 1, the point at fraction t of the way from A to B is the point on AB with AP = tAB. Values 0 and 1 give the endpoints.
 
 For 0 < t ≤ 1 it is D(A, t)(B), so
@@ -160,12 +162,12 @@ For any non-degenerate triangle,
 
 $$\boxed{G\left(\frac{x_A+x_B+x_C}{3},\ \frac{y_A+y_B+y_C}{3}\right)}.$$
 
-To prove this and the concurrency, let D be the midpoint of BC, so AD is a **[median](../congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-median)**. The point two-thirds along AD has coordinates
+To prove this and the concurrency, let D be the midpoint of BC, so AD is a **[median](../congruence/03-triangle-and-quadrilateral-proofs.md#median-of-a-triangle)**. The point two-thirds along AD has coordinates
 
 $$x_G=\tfrac13 x_A+\tfrac23\left(\frac{x_B+x_C}{2}\right)
 =\frac{x_A+x_B+x_C}{3}.$$
 
-The same calculation gives the y-coordinate average. Starting at either other vertex gives the identical pair. Since 2/3 is interior, G lies on all three median segments and divides each 2 : 1 from its vertex. Two medians cannot be the same line in a non-degenerate triangle; their intersection is unique. Thus G is the **[centroid](../similarity/03-midpoints-medians-and-right-triangles.md#centroid)** defined in S03, now with a coordinate formula. This route uses midpoint/division formulas, not the previous centroid-concurrency conclusion as a premise.
+The same calculation gives the y-coordinate average. Starting at either other vertex gives the identical pair. Since 2/3 is interior, G lies on all three median segments and divides each 2 : 1 from its vertex. Two medians cannot be the same line in a non-degenerate triangle; their intersection is unique. Thus G is the **[centroid](../similarity/03-midpoints-medians-and-right-triangles.md#2-why-the-medians-meet)** defined in S03, now with a coordinate formula. This route uses midpoint/division formulas, not the previous centroid-concurrency conclusion as a premise.
 
 For A(0, 0), B(6, 0), C(−3, 6), the formula gives **G(1, 2)**. The midpoint of BC is D(1.5, 3), and two-thirds of AD indeed reaches (1, 2).
 

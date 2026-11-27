@@ -23,7 +23,6 @@
 17. A vertical diagonal cut divides a cuboid into two congruent right triangular prisms, each volume uvh/2. An arbitrary triangle base is split or subtracted into right triangles as in M01; extending each through the same h preserves that finite partition, giving base area times h. A convex polygon base has an internal triangle fan, so add the triangle-prism volumes to obtain **Bh**. The argument uses congruence invariance, finite volume addition/subtraction and the cuboid formula with its stated real-length extension.
 18. A regular n-gon face has angle **180° − 360°/n**. At least three faces meet. For n ≥ 6 each angle is at least 120°, so the total cannot be less than 360°. For **n = 3**, angles are 60° and the permitted counts are **3, 4, 5**. For **n = 4**, angles are 90° and only **3** fits. For **n = 5**, angles are 108° and again only **3** fits. These give exactly the five listed pairs. The strict-angle condition is accepted for this local argument. Showing a permitted corner does not by itself establish that consistent faces close into a global convex polyhedron; the complete classification was recorded as accepted separately.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 30 cm³.

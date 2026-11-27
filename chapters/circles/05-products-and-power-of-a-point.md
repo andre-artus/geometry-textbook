@@ -3,10 +3,10 @@
 [Previous: tangents](04-tangents.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/circles/05-products-and-power-of-a-point.md)
 
 **Place in the book:** Part VIII, circle geometry.  
-**Prerequisites:** [O01–O04's chord, circle-angle and tangent results](04-tangents.md), [S01's AA similarity](../similarity/01-similarity-and-enlargement.md#aa-similarity), [S02's corresponding-side ratios](../similarity/02-similarity-criteria-and-parallel-division.md), and [M02's Pythagoras and roots](../measurement/02-pythagoras-and-its-converse.md). [K04's quadratic bridge](../coordinates/04-circle-equations.md#quadratic-bridge) supports exercises where the unknown occurs in both factors.  
+**Prerequisites:** [O01–O04's chord, circle-angle and tangent results](04-tangents.md), [S01's AA similarity](../similarity/01-similarity-and-enlargement.md#5-why-aa-is-sufficient-for-triangles), [S02's corresponding-side ratios](../similarity/02-similarity-criteria-and-parallel-division.md), and [M02's Pythagoras and roots](../measurement/02-pythagoras-and-its-converse.md). [K04's quadratic bridge](../coordinates/04-circle-equations.md#3-quadratics-factor-complete-a-square-or-use-the-formula) supports exercises where the unknown occurs in both factors.\
 **You will learn to:** derive chord/secant/tangent products from similarity, distinguish a whole secant distance from its interior chord, use signed power consistently, and justify two product converses.
 
-**CAPS reference:** this chapter extends the verified circle-theorem and similarity treatments; no first-introduction grade is assigned here to power of a point or each product theorem. See the [scope notes](../../reference/caps-cross-reference.md#circle-products-and-workshop).
+**CAPS reference:** this chapter extends the verified circle-theorem and similarity treatments; no first-introduction grade is assigned here to power of a point or each product theorem. See the [scope notes](../../reference/caps-cross-reference.md#circle-products-and-the-proof-workshop).
 
 Suggested sessions: Sections 1–2 for two similarity proofs, Sections 3–4 for tangents and signed power, then Section 5 for converse tests. All core proofs are geometric; analytic circle equations are not required.
 
@@ -75,11 +75,11 @@ Let PT be tangent at T, and let P–A–B be a secant through the same external 
 
 $$PT^2=PA\cdot PB.$$
 
-**Proof:** join TA and TB. Triangles **PAT and PTB** have the same angle at P. The [tangent–chord theorem](04-tangents.md#tangent-chord) gives **∠PTA = ∠ABT = ∠PBT**. Its side condition holds: P and B are on opposite sides of line TA because A lies between P and B on their secant. AA gives
+**Proof:** join TA and TB. Triangles **PAT and PTB** have the same angle at P. The [tangent–chord theorem](04-tangents.md#4-the-tangentchord-theorem-choose-the-ray) gives **∠PTA = ∠ABT = ∠PBT**. Its side condition holds: P and B are on opposite sides of line TA because A lies between P and B on their secant. AA gives
 
 $$\triangle PAT\sim\triangle PTB,\qquad P\leftrightarrow P,\ A\leftrightarrow T,\ T\leftrightarrow B.$$
 
-Thus **PA/PT = PT/PB**, and multiplication gives the result. PT is a positive **[tangent length](04-tangents.md#equal-tangents)**; PT² has area units, even though no region's area is being calculated.
+Thus **PA/PT = PT/PB**, and multiplication gives the result. PT is a positive **[tangent length](04-tangents.md#3-two-tangents-give-congruent-right-triangles)**; PT² has area units, even though no region's area is being calculated.
 
 ![A tangent and a secant from P form two similar triangles and give the tangent length squared.](../../diagrams/circles/05-tangent-secant.svg)
 
@@ -91,7 +91,7 @@ A tangent length is 6 cm. A secant has near distance x cm and chord length 9 cm.
 
 $$x(x+9)=36,\quad x^2+9x-36=0,\quad(x-3)(x+12)=0.$$
 
-By the [zero-product rule](../coordinates/04-circle-equations.md#quadratic-bridge), x = 3 or x = −12. The geometric condition **x > 0** retains **x = 3 cm** only. The whole secant distance is **12 cm**. Substitution checks 6² = 3 × 12.
+By the [zero-product rule](../coordinates/04-circle-equations.md#3-quadratics-factor-complete-a-square-or-use-the-formula), x = 3 or x = −12. The geometric condition **x > 0** retains **x = 3 cm** only. The whole secant distance is **12 cm**. Substitution checks 6² = 3 × 12.
 
 <a id="power-of-a-point"></a>
 ## 4. One signed quantity unifies the products
@@ -129,7 +129,7 @@ Two portions of a chord through inside P have lengths 4 cm and 9 cm, and OP = 2 
 
 Let P be external to a known circle, with secant P–A–B and **T on that circle**. If **PT² = PA × PB**, then line PT is tangent at T.
 
-By T-O05-04, **PT² = OP² − r²**, so **OP² = OT² + PT²**. O, P and T cannot be collinear: in that case PT would be OP − r or OP + r, neither of whose squares equals OP² − r² when OP > r > 0. The converse of Pythagoras therefore gives ∠OTP = 90°. The [radius–tangent converse](04-tangents.md#radius-tangent) establishes tangency.
+By T-O05-04, **PT² = OP² − r²**, so **OP² = OT² + PT²**. O, P and T cannot be collinear: in that case PT would be OP − r or OP + r, neither of whose squares equals OP² − r² when OP > r > 0. The converse of Pythagoras therefore gives ∠OTP = 90°. The [radius–tangent converse](04-tangents.md#1-tangency-is-an-intersection-condition) establishes tangency.
 
 The membership hypothesis is necessary. For example, take r = 3 cm and OP = 5 cm. A diameter secant has near/far distances 2 and 8 cm. Through P draw a perpendicular to OP, and put T on it with PT = 4 cm. Then PT² = 2 × 8, but this line has centre distance 5 cm and is disjoint from the circle. T is not a circle point. An equal number alone cannot supply that missing hypothesis.
 
@@ -184,7 +184,7 @@ Use compatible units and retain all point-order restrictions. Exercises 1–14 a
 
 ## 7. Recap and exit check
 
-Similarity supplies the three product theorems. Inside, multiply the two positive chord portions. Outside, multiply near distance by whole far distance, or use the tangent length squared. **[Power](#power-of-a-point)** is always OP² − r², so an inside positive product equals **minus** power. Converse tests retain their membership, intersection and order hypotheses.
+Similarity supplies the three product theorems. Inside, multiply the two positive chord portions. Outside, multiply near distance by whole far distance, or use the tangent length squared. **[Power](#4-one-signed-quantity-unifies-the-products)** is always OP² − r², so an inside positive product equals **minus** power. Converse tests retain their membership, intersection and order hypotheses.
 
 E1. An inside chord product is 45 cm² and OP = 2 cm. Find the radius.  
 E2. An external secant has near/far distances 3 and 12 cm. Find a tangent length.  

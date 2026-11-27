@@ -7,7 +7,7 @@
 **You will learn to:** distinguish four basic geometric objects, name them, interpret endpoint and arrow marks, and explain a complete list of segments.  
 **You will need:** paper and a pencil; a ruler or straight edge is useful for drawing. You will not need to measure the diagrams.
 
-**CAPS reference:** explicit definitions of segments, rays and straight lines appear in Grade 7. This dates that definitional treatment, rather than first informal experience of lines. See the [source note](../../reference/caps-cross-reference.md#lines-and-rays). The introduction grade of a point is not assigned here.
+**CAPS reference:** explicit definitions of segments, rays and straight lines appear in Grade 7. This dates that definitional treatment, rather than first informal experience of lines. See the [source note](../../reference/caps-cross-reference.md#lines-angle-relationships-and-triangle-criteria). The introduction grade of a point is not assigned here.
 
 ## Diagnostic — choose your route
 
@@ -23,12 +23,14 @@ If you can explain all three answers, review the notation table in Section 3, at
 
 A geometric diagram represents ideal objects. A dot marks a position, but its visible size is a feature of the drawing. Distinguishing the object from its representation prevents several common errors in geometric arguments.
 
-<a id="point"></a>
+### Point
+
 > **Basic idea — point.** A point is an exact position. It has no length, width or thickness. We represent it with a small dot and usually name it with a capital letter, such as A.
 
 A larger dot does not mean a larger mathematical point. Place its letter beside the dot so that you can still see the position clearly.
 
-<a id="line"></a>
+### Line
+
 > **Basic idea — line.** A line is straight and continues without end in both directions. It has no thickness.
 
 We cannot draw all of a line on a page. We draw part of it and put an arrowhead at each end of the drawing to show that the line continues. Those arrowheads are not endpoints.
@@ -39,15 +41,19 @@ Points and lines are *primitive objects*: starting objects described by the rela
 
 ## 2. Segments stop; rays continue one way
 
-<a id="endpoint"></a>
+### Endpoint
+
 > **Definition — endpoint.** An endpoint is a point where a segment ends, or where a ray starts.
 
 <a id="segment"></a>
+### Line segment
+
 > **Definition — line segment.** A line segment, or simply a segment, is the part of a line between two endpoints, including both endpoints.
 
 In this lesson the endpoints are distinct. A segment can have a finite length, such as 4 centimetres. The edges of a ruler can help you draw segments, but a segment is a mathematical object with no thickness.
 
-<a id="ray"></a>
+### Ray
+
 > **Definition — ray.** A ray is the part of a line that starts at an endpoint and continues without end in one direction.
 
 A ray contains its endpoint and all the points along its continuing direction. A point labelled farther along the ray is not a second endpoint.
@@ -66,7 +72,7 @@ The orientation does not change the type of object. A segment may be drawn acros
 
 ## 3. Reading the names
 
-Letters identify points. A mark above the letters identifies the object. You can revisit these symbols in the **[notation guide](../../reference/notation.md#line-objects)**.
+Letters identify points. A mark above the letters identifies the object. You can revisit these symbols in the **[notation guide](../../reference/notation.md#lines-segments-and-rays)**.
 
 | Notation | Say it aloud | What it names |
 | --- | --- | --- |
@@ -126,7 +132,7 @@ First make your own list. Do not count a reversed name twice.
 
 **Worked reasoning.** Start with A. Pair it with B and then with C, giving $\overline{AB}$ and $\overline{AC}$. There is only one pair left that does not use A: B with C, giving $\overline{BC}$. Every pair either uses A or does not use A, so we have covered every possibility. There are **three** different segments.
 
-This is a small **[proof](../../reference/reasoning-and-proof.md#proof)** by complete listing. The explanation matters: a list proves the count only if we know it includes all possibilities without repeats.
+This is a small **[proof](../../reference/reasoning-and-proof.md#proofs)** by complete listing. The explanation matters: a list proves the count only if we know it includes all possibilities without repeats.
 
 **A mistake to avoid.** Counting AB, BA, AC, CA, BC and CB as six segments counts each segment twice. Reversing its two endpoint names does not make a new segment.
 
@@ -150,7 +156,7 @@ For drawing questions, label the points and make endpoints and continuation mark
 ### Explain and investigate
 
 8. Assess this claim: “A slanting segment becomes a ray because it points upwards.” Explain the error.
-9. Assess this claim: “Every dot drawn on a straight object must be an endpoint.” Use Figure 1 to give a counterexample and explain it. A **[counterexample](../../reference/reasoning-and-proof.md#counterexample)** is a case that makes an “every” claim fail.
+9. Assess this claim: “Every dot drawn on a straight object must be an endpoint.” Use Figure 1 to give a counterexample and explain it. A **[counterexample](../../reference/reasoning-and-proof.md#counterexamples)** is a case that makes an “every” claim fail.
 10. Choose three distinct points X, Y and Z. List all segments with two different endpoints chosen from them. Explain why you have counted each segment once.
 11. A photograph makes a segment look twice as long on one screen as on another. Its stated length is 5 cm. What length should you use in the problem, and why?
 12. **Optional challenge.** Choose four distinct points A, B, C and D. List all segments with two different endpoints chosen from them. Explain why your list is complete. If some points lie on the same line, does that change the number of segments identified by different endpoint pairs? **Generalisation:** if you are comfortable with basic algebra, let $n$ be the number of distinct points, with $n$ at least 2. Explain why the number of segments is $n(n-1)/2$.

@@ -27,7 +27,6 @@ Use the positive root for a positive length. Throughout, c is a whole chord, h =
 21. The 10 cm chord gives r² = 5² + 12² = 169. The 24 cm chord gives r² = 12² + 5² = 169. Both give **r = 13 cm**, so the data are consistent.
 22. The distances from O are **5 cm** for the length-24 chord and **12 cm** for the length-10 chord. If the chords lie on the same side of O their lines are **12 − 5 = 7 cm** apart. On opposite sides they are **12 + 5 = 17 cm** apart. Both arrangements exist: on any chosen perpendicular through O place the feet at these signed distances, then draw perpendicular chord lines. Their intersections have the computed positive half-lengths. No other separation is possible.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. c = 2√(225 − 81) = **24 cm**.  

@@ -39,7 +39,6 @@
 33. Say **“the angle measure is half the positive difference between the far and near intercepted arc degree measures.”** The angle is **$(210^\circ-70^\circ)/2=70^\circ$**. The triangle exterior-angle relation equates the far half-arc angle to the exterior circle angle **plus** the near half-arc angle; isolating the exterior circle angle requires subtraction. The arithmetic mean 140° uses the wrong sum.
 34. The stated orders and arc choices would give **$(120^\circ-150^\circ)/2=-15^\circ$**, impossible for the specified ordinary angle between rays toward the circle. Hence the labels/orders cannot all hold. Taking an absolute value would hide that contradiction rather than validate those same hypotheses. A genuinely different configuration might have the arc roles exchanged; that must be established geometrically, not silently substituted into the given claim.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. √(169 − 144) = **5 cm**.

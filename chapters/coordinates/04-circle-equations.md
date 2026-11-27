@@ -3,10 +3,10 @@
 [Previous: slope, lines and intersections](03-slope-lines-and-intersections.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/coordinates/04-circle-equations.md)
 
 **Place in the book:** Part VII, coordinates and analytic geometry.  
-**Prerequisites:** [F03's circle definition](../foundations/03-figures-and-classification.md#circle), [K02's distance formula](02-distance-and-midpoint.md#distance-formula), [K03's line equations and perpendicularity](03-slope-lines-and-intersections.md), [M02's Pythagoras](../measurement/02-pythagoras-and-its-converse.md), and [C05's perpendicular foot and circumcentre](../congruence/05-why-constructions-work-and-loci.md). Quadratic algebra is supplied here.  
+**Prerequisites:** [F03's circle definition](../foundations/03-figures-and-classification.md#6-circles-and-their-parts), [K02's distance formula](02-distance-and-midpoint.md#2-derive-distance-from-pythagoras), [K03's line equations and perpendicularity](03-slope-lines-and-intersections.md), [M02's Pythagoras](../measurement/02-pythagoras-and-its-converse.md), and [C05's perpendicular foot and circumcentre](../congruence/05-why-constructions-work-and-loci.md). Quadratic algebra is supplied here.\
 **You will learn to:** derive circle equations, complete squares, solve line/circle and circle/circle intersections, and prove and calculate tangent lines without relying on later circle-angle theorems.
 
-**CAPS reference:** circle equations with any centre and tangent equations occur in Grade 12 analytical geometry. Earlier graph/gradient work is dated separately in the [source notes](../../reference/caps-cross-reference.md#lines-and-circle-equations). The algebra and proofs are developed here when their prerequisites are ready.
+**CAPS reference:** circle equations with any centre and tangent equations occur in Grade 12 analytical geometry. Earlier graph/gradient work is dated separately in the [source notes](../../reference/caps-cross-reference.md#slopes-line-equations-and-analytic-circle-geometry). The algebra and proofs are developed here when their prerequisites are ready.
 
 Suggested sessions: Sections 1–2 for equations, Sections 3–4 for quadratic intersections, and Sections 5–7 for tangent and circle-intersection proofs. Retain exact roots until a question requests rounding.
 
@@ -29,7 +29,7 @@ $$\boxed{(x-h)^2+(y-k)^2=r^2}.$$
 
 Indeed, K02 gives CP = √((x − h)² + (y − k)²). Both CP and r are non-negative, so CP = r is equivalent to the squared equality. This proves both inclusions of the locus: every circle point satisfies the equation, and every real solution is at radius r. For C = O it reduces to **x² + y² = r²**.
 
-The filled **[disk](../foundations/03-figures-and-classification.md#circle-parts)** has **(x − h)² + (y − k)² ≤ r²**; strictly smaller values give its interior, larger ones its exterior. The boundary equation alone is a circle, not its entire filled region.
+The filled **[disk](../foundations/03-figures-and-classification.md#parts-of-a-circle)** has **(x − h)² + (y − k)² ≤ r²**; strictly smaller values give its interior, larger ones its exterior. The boundary equation alone is a circle, not its entire filled region.
 
 ### Worked example 1 — centre signs and radius
 
@@ -82,7 +82,8 @@ For a general quadratic, multiply the equation by 4a and rearrange:
 $$4a^2u^2+4abu+4ac=0,
 \qquad (2au+b)^2=b^2-4ac.$$
 
-<a id="discriminant"></a>
+### Discriminant
+
 > **Definition — discriminant.** The number **Δ = b² − 4ac** is the quadratic discriminant. Here Δ is one scalar, distinct from the coordinate changes Δx and Δy used in K02.
 
 Since 2a ≠ 0, this proves the **quadratic formula**

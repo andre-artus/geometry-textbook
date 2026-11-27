@@ -3,10 +3,10 @@
 [Previous: angles and directions](02-angles-and-directions.md) · [Home](../../README.md) · [Definitions](../../reference/definitions.md) · [Solutions](../../solutions/foundations/03-figures-and-classification.md)
 
 **Place in the book:** Part I, language, objects and reasoning.  
-**Prerequisites:** [segments](01-points-lines-segments-rays.md#segment), [angles and their measures](02-angles-and-directions.md#angle), [parallel](02-angles-and-directions.md#parallel) and [perpendicular](02-angles-and-directions.md#perpendicular) lines.  
+**Prerequisites:** [segments](01-points-lines-segments-rays.md#line-segment), [angles and their measures](02-angles-and-directions.md#angle), [parallel](02-angles-and-directions.md#parallel-lines) and [perpendicular](02-angles-and-directions.md#perpendicular-lines) lines.\
 **You will learn to:** recognise polygons, classify triangles and quadrilaterals, interpret geometric markings, and distinguish a circle from its interior.
 
-**CAPS reference:** these ideas develop across several school years. The [cross-reference](../../reference/caps-cross-reference.md#angles-and-shape-vocabulary) records selected vocabulary placements. A complete first-exposure mapping of all shape names, including earlier phases, remains unassigned.
+**CAPS reference:** these ideas develop across several school years. The [cross-reference](../../reference/caps-cross-reference.md#angle-and-shape-vocabulary) records selected vocabulary placements. A complete first-exposure mapping of all shape names, including earlier phases, remains unassigned.
 
 ## Diagnostic — choose your route
 
@@ -20,7 +20,8 @@
 
 A **figure** is a geometric arrangement of points, lines, curves or regions. Here we first study plane figures. A boundary is **closed** when it returns to its starting point without a gap. A **simple** closed boundary does not cross or touch itself elsewhere along its route.
 
-<a id="polygon"></a>
+### Polygon
+
 > **Definition — polygon.** A polygon is a plane figure bounded by a simple closed chain of at least three straight segments. Those segments are its **sides**; consecutive sides meet at **vertices**. In this book, consecutive sides must change direction at a vertex: an extra dot on a straight side does not create another side.
 
 We use *polygon* for the figure with its interior, and *boundary* when we mean just its outside chain. Unless stated otherwise, polygons are simple and non-degenerate: they have a genuine interior rather than collapsing onto a line. “Non-degenerate” excludes such collapsed cases.
@@ -30,12 +31,16 @@ We use *polygon* for the figure with its interior, and *boundary* when we mean j
 *Figure 1. Test closure, straight sides and the absence of self-intersection. Schematic, with no measurement scale. The crossed figure is excluded by our simple-polygon convention.*
 
 <a id="convex-concave"></a>
+### Convex and concave polygons
+
 A polygon is **convex** when every segment joining two points of the figure stays within the figure, including its boundary. It is **concave** when that condition fails: a segment joining two of its points can pass outside it. The indentation in Figure 1 provides such an example.
 
-<a id="interior-angle"></a>
-An **interior angle** at a vertex is the angle between its two incident sides measured on the inside of the polygon. At an indentation it can be reflex. The smaller-angle default from [F02](02-angles-and-directions.md#angle-convention) does not override an explicitly specified *interior* or *reflex* angle.
+### Interior angle
 
-<a id="diagonal"></a>
+An **interior angle** at a vertex is the angle between its two incident sides measured on the inside of the polygon. At an indentation it can be reflex. The smaller-angle default from [F02](02-angles-and-directions.md#2-our-convention-for-an-unmarked-angle) does not override an explicitly specified *interior* or *reflex* angle.
+
+### Diagonal
+
 A **diagonal** joins two non-adjacent vertices: vertices that are not endpoints of the same side. A diagonal of a concave polygon need not lie entirely inside it.
 
 ### Names and notation
@@ -57,7 +62,7 @@ In polygon ABCD, the vertices are named in boundary order. The sides are $\overl
 
 Matching short tick marks across segments assert **equal lengths**. One tick matches one tick; two ticks match two ticks. Different tick patterns do not, by themselves, assert unequal lengths: they record separate equalities. If a problem needs an inequality, it must state or establish it.
 
-Matching angle arcs assert equal angle measures. A right-angle square asserts 90°. Matching arrow marks within sides assert parallelism, as explained in [F02](02-angles-and-directions.md#parallel). A mark records information supplied by the problem; it is not a proof of a general theorem.
+Matching angle arcs assert equal angle measures. A right-angle square asserts 90°. Matching arrow marks within sides assert parallelism, as explained in [F02](02-angles-and-directions.md#parallel-lines). A mark records information supplied by the problem; it is not a proof of a general theorem.
 
 Equal lengths, equal angles and parallel sides are different kinds of information. A diagram can suggest all three, but only stated data, markings and justified results can support exact deductions.
 
@@ -76,7 +81,7 @@ These definitions are inclusive: every equilateral triangle is also isosceles. W
 
 A triangle can receive a side description and an angle description. For example, given sides 5, 5 and 8 and angles approximately 37°, 37° and 106°, it is **isosceles and obtuse**. Here the measures are supplied; you are not expected to derive angles from side lengths yet.
 
-The definitions do not prove the angle properties of an isosceles or equilateral triangle. Those results are proved from congruence in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-equivalence). The [triangle angle-sum theorem](../angles/03-triangle-angle-theorems.md#triangle-angle-sum) is established in A03 from parallel-line foundations; it becomes available after that argument, rather than being assumed from a sketch here.
+The definitions do not prove the angle properties of an isosceles or equilateral triangle. Those results are proved from congruence in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#2-isosceles-results-and-their-converses). The [triangle angle-sum theorem](../angles/03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum) is established in A03 from parallel-line foundations; it becomes available after that argument, rather than being assumed from a sketch here.
 
 ### Worked example 1 — keep the two classifications separate
 
@@ -91,29 +96,35 @@ The definitions do not prove the angle properties of an isosceles or equilateral
 
 A **quadrilateral** is a polygon with four sides. To make the family relationships follow directly from the definitions, we use the following nested definitions.
 
-<a id="trapezium"></a>
+### Trapezium
+
 > **Definition — trapezium.** A quadrilateral with at least one pair of parallel opposite sides is a trapezium.
 
 The word **trapezoid** is commonly used for this family in other varieties of English. Some books reserve trapezium or trapezoid for **exactly one** parallel pair. Our convention is **at least one**, so parallelograms belong to this family. Check the convention whenever you use another source.
 
-<a id="parallelogram"></a>
+### Parallelogram
+
 > **Definition — parallelogram.** A quadrilateral with both pairs of opposite sides parallel is a parallelogram.
 
-<a id="rectangle"></a>
+### Rectangle
+
 > **Definition — rectangle.** A parallelogram with four right interior angles is a rectangle.
 
-<a id="rhombus"></a>
+### Rhombus
+
 > **Definition — rhombus.** A parallelogram with four equal side lengths is a rhombus.
 
-<a id="square"></a>
+### Square
+
 > **Definition — square.** A rectangle with four equal side lengths is a square.
 
-<a id="kite"></a>
+### Kite
+
 > **Definition — kite.** A quadrilateral whose sides form two pairs of equal adjacent lengths is a kite. More explicitly, its vertices can be named ABCD in boundary order so that $AB=AD$ and $BC=CD$.
 
 Each pair in that kite definition shares a vertex; the two pairs together use all four sides. The lengths of the two pairs are allowed to be equal to each other. Consequently, rhombi and squares are kites under our inclusive convention. Some sources exclude those cases; this book does not.
 
-Common alternative definitions call a rectangle a quadrilateral with four right angles, and a rhombus a quadrilateral with four equal sides. In Euclidean geometry those descriptions are equivalent to our definitions. [C03 proves that they force both pairs of opposite sides to be parallel](../congruence/03-triangle-and-quadrilateral-proofs.md#standard-definitions). The nested definitions let us reason about membership now without using that later result prematurely.
+Common alternative definitions call a rectangle a quadrilateral with four right angles, and a rhombus a quadrilateral with four equal sides. In Euclidean geometry those descriptions are equivalent to our definitions. [C03 proves that they force both pairs of opposite sides to be parallel](../congruence/03-triangle-and-quadrilateral-proofs.md#5-justify-the-common-alternative-definitions). The nested definitions let us reason about membership now without using that later result prematurely.
 
 ![A square belongs to the rectangle and rhombus families; rectangles and rhombi are parallelograms; rhombi are also kites; parallelograms are trapezia; all these figures are quadrilaterals.](../../diagrams/foundations/03-quadrilateral-families.svg)
 
@@ -158,6 +169,8 @@ Having equal sides is not enough. For example, a rhombus with supplied interior 
 > **Definition — circle.** A circle is the set (collection) of all points in a plane at one fixed positive distance from a fixed point called its **centre**.
 
 <a id="circle-parts"></a>
+### Parts of a circle
+
 - A **radius** is a segment from the centre to a point on the circle. The word also refers to its length, usually denoted $r$. Every radius length equals the fixed distance in the definition.
 - A **chord** is a segment joining two distinct points on the circle.
 - A **diameter** is a chord passing through the centre; the word also refers to its length, usually $d$. Its two radius portions give $d=2r$ by length addition.

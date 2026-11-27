@@ -6,7 +6,7 @@
 **Prerequisites:** [M04's spatial facts, volume model and right prisms](04-solids-nets-and-prisms.md), [circle and sector measurement](03-measuring-circles.md), and [Pythagoras](02-pythagoras-and-its-converse.md).  
 **You will learn to:** distinguish height from slant height, select exposed surfaces, calculate composite volumes and capacities, and use Cavalieri's principle with its exact hypotheses, and identify which formulas are derived or accepted.
 
-**CAPS reference:** Grade 10 includes measurement of spheres, right pyramids, right cones and composites, while revising right prisms and cylinders. This dates the specified treatment, not first recognition of these shapes. See the [source notes](../../reference/caps-cross-reference.md#solid-measurement).
+**CAPS reference:** Grade 10 includes measurement of spheres, right pyramids, right cones and composites, while revising right prisms and cylinders. This dates the specified treatment, not first recognition of these shapes. See the [source notes](../../reference/caps-cross-reference.md#solids-nets-and-spatial-measurement).
 
 ## Diagnostic — choose your route
 
@@ -21,10 +21,13 @@
 
 The right-prism proof used a finite partition. Curved surfaces and general pyramids require further facts; we do not describe every familiar formula as already proved from that argument.
 
-<a id="cross-section"></a>
+### Cross section
+
 > **Definition — cross-section.** A plane cross-section is the region where a cutting plane meets a solid. Its area is a two-dimensional measurement within that plane. A parallel cross-section is taken in a plane parallel to the reference base planes.
 
 <a id="cavalieri-principle"></a>
+### Cavalieri's principle
+
 > **Accepted comparison E-V2 — Cavalieri's principle.** Suppose two ordinary bounded solids lie between parallel planes with the same height. If every plane parallel to those planes cuts equal cross-sectional areas from the two solids at the same level, they have equal volumes. Equality at only the base, or at finitely many sample cuts, is not enough.
 
 
@@ -32,7 +35,8 @@ The right-prism proof used a finite partition. Curved surfaces and general pyram
 
 Imagine placing both solids on the same horizontal reference plane, with their tops in a second plane a perpendicular distance $h>0$ above it. The solids can stand beside one another. A single horizontal cutting plane at height $z$ cuts both. Here **$z$ is height above the bottom plane**, with $0\le z\le h$.
 
-<a id="section-area-profile"></a>
+### Section area profile
+
 > **Definition — section-area profile.** Write $A(z)$ for the area of the solid's section at height $z$. Read this as “A at height z”; the brackets indicate which height supplies the area, not multiplication. The complete assignment of areas to heights is the section-area profile. An empty section has area zero.
 
 For two solids use $A_1(z)$ and $A_2(z)$; the subscripts distinguish the solids. Cavalieri's hypothesis is
@@ -45,7 +49,7 @@ The principle gives **equal volumes**, in cubic units. It does not assert congru
 
 ### 1.2 Sliding layers: an exact finite model, then a solid
 
-Take four identical rectangular slabs, each with horizontal area $12\text{ cm}^2$ and thickness $0.5\text{ cm}$. Their total volume is exactly $4(12)(0.5)=24\text{ cm}^3$, by the [prism formula and additivity](04-solids-nets-and-prisms.md#right-prism-measurement). Sliding slabs horizontally without overlaps of their interiors does not change any slab's volume. The stack may lean sideways in steps while keeping its volume.
+Take four identical rectangular slabs, each with horizontal area $12\text{ cm}^2$ and thickness $0.5\text{ cm}$. Their total volume is exactly $4(12)(0.5)=24\text{ cm}^3$, by the [prism formula and additivity](04-solids-nets-and-prisms.md#7-right-prism-surface-area-and-volume). Sliding slabs horizontally without overlaps of their interiors does not change any slab's volume. The stack may lean sideways in steps while keeping its volume.
 
 This is an exact argument about finitely many solid slabs. A sloping solid has continuously changing slice positions; it is not literally a finite stack of those slabs. Cavalieri supplies the extension to all levels.
 
@@ -105,18 +109,19 @@ For a calculus treatment of the slicing limit, see [OpenStax, Calculus Volume 1,
 
 ### 1.6 Where the later proofs use it
 
-After similarity, [S04's pyramid/cone sections](../similarity/04-length-area-and-volume-scale.md#pyramid-sections) prove that equal base area and height give **the same entire section-area profile within that family**. This supplies the missing all-level hypothesis; equal bases alone did not do so. [S04's ball proof](../similarity/04-length-area-and-volume-scale.md#ball-volume-proof) compares disk sections with annular sections. The holes and outer shapes differ, but their areas agree at every height. Those proofs use Cavalieri; they do not prove it by using the volume formulas it is meant to establish.
+After similarity, [S04's pyramid/cone sections](../similarity/04-length-area-and-volume-scale.md#5-proving-the-pyramid-and-cone-volume-factor) prove that equal base area and height give **the same entire section-area profile within that family**. This supplies the missing all-level hypothesis; equal bases alone did not do so. [S04's ball proof](../similarity/04-length-area-and-volume-scale.md#6-proving-ball-volume-by-matching-every-section) compares disk sections with annular sections. The holes and outer shapes differ, but their areas agree at every height. Those proofs use Cavalieri; they do not prove it by using the volume formulas it is meant to establish.
 
 > **Accepted volume fact E-V3 — pyramids and cones.** A pyramid with base area B and perpendicular height h has volume Bh/3. A cone with disk base area B and perpendicular height h also has volume Bh/3. The general one-third factor is accepted here; it is not proved just by drawing one pyramid in a prism. Similarity later explains cross-section scaling, but is not silently used as an earlier prerequisite.
 
-**Later proof:** [S04, T-S04-04](../similarity/04-length-area-and-volume-scale.md#pyramid-cone-volume-proof) now derives both formulas from section-area scaling, a three-tetrahedron prism partition and accepted Cavalieri. Read it after similarity; M05's first reading may use the explicit acceptance above.
+**Later proof:** [S04, T-S04-04](../similarity/04-length-area-and-volume-scale.md#theorem-t-s04-04--pyramid-and-cone-volume-bh3) now derives both formulas from section-area scaling, a three-tetrahedron prism partition and accepted Cavalieri. Read it after similarity; M05's first reading may use the explicit acceptance above.
 
 > **Accepted surface facts E-SM1.** Cutting a right circular cylinder along a joining straight line allows its lateral surface to unroll into a rectangle without stretching. A right circular cone's lateral surface similarly develops into a circular sector. These developments preserve surface area, and the sector's joining arc equals the cone base circumference.
 
-<a id="surface-development"></a>
+### Surface development
+
 > **Definition — surface development.** A surface development is a flat layout of pieces obtained by cutting and flattening the surface without stretching, where that is possible. A cylinder or cone development can include curved-boundary pieces; it is not a polygonal net of a polyhedron. Flat base disks are shown separately.
 
-The sphere's two measurement formulas will be stated as accepted facts in Section 5. All these statements supplement [M04's volume model](04-solids-nets-and-prisms.md#volume-units); they are not conclusions from approximate physical paper models.
+The sphere's two measurement formulas will be stated as accepted facts in Section 5. All these statements supplement [M04's volume model](04-solids-nets-and-prisms.md#6-cubic-units-and-a-volume-model); they are not conclusions from approximate physical paper models.
 
 <a id="cylinder"></a>
 ## 2. Right circular cylinders
@@ -200,7 +205,7 @@ Ordinary phrases such as “volume of a sphere” mean the enclosed ball volume.
 
 > **Accepted sphere formulas E-SM2.** A radius-r sphere has surface area **S = 4πr²**, and its enclosed ball has volume **V = 4πr³/3**. We accept these formulas here. No finite flat net or outline drawing is presented as their proof.
 
-**Later proof:** [S04, T-S04-05](../similarity/04-length-area-and-volume-scale.md#ball-volume-proof) now proves the **ball volume** by Cavalieri after proving cone volume. The sphere's **surface area remains accepted**; the volume comparison does not establish it.
+**Later proof:** [S04, T-S04-05](../similarity/04-length-area-and-volume-scale.md#6-proving-ball-volume-by-matching-every-section) now proves the **ball volume** by Cavalieri after proving cone volume. The sphere's **surface area remains accepted**; the volume comparison does not establish it.
 
 Reflection symmetry and finite additivity give half the ball volume, **2πr³/3**. The hemispherical curved area is **2πr²**; adding its exposed disk base gives complete half-ball surface area **3πr²**.
 

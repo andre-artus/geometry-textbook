@@ -27,7 +27,6 @@
 23. x = 4 is a necessary line condition after subtraction, but it allows points with the wrong radius. For example **(4, 0)** has squared radii **16 and 0**, rather than 25 and 9. Substituting back selects just the two valid y values ±3.
 24. A non-vertical line through E has y = mx + 13. Substitution gives (1 + m²)x² + 26mx + 144 = 0. Its discriminant is 676m² − 576(1 + m²) = **100m² − 576**. For one contact set it to zero: **m = ±12/5**. Thus the two tangent lines are **y = (12/5)x + 13** and **y = −(12/5)x + 13**. The repeated root x = −13m/(1 + m²) gives contact **(−60/13, 25/13)** for the positive slope, and **(60/13, 25/13)** for the negative. Each has squared radius (3600 + 625)/169 = 25, and each line equation checks. The vertical candidate **x = 0** meets the circle at (0, ±5), so it is a secant. All lines through E are thereby covered, giving exactly the two tangents.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **(x + 1)² + (y − 2)² = 16**.  

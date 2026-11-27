@@ -65,7 +65,6 @@
 
 **S1.** The two meridians meet at a right angle at the pole, and each meets the equator perpendicularly. Thus three 90° angles total **270°** on the sphere. The sides are great-circle arcs on a curved surface, rather than Euclidean straight segments in one plane. The hypotheses of A03's planar parallel-line proof are absent, so no contradiction occurs.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **Minus power.** E2. **No; check the interval, quadrants and other branches.** E3. **The candidate contact T.** E4. **Planar embedding and separation facts E-EXT1**, including how cycle-edge deletion changes faces and why a planar tree has only its outer face.

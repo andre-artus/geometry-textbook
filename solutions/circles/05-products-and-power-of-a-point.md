@@ -27,7 +27,6 @@
 23. **No.** The two positive tangent segments were defined from an **external** point. At P on the circle there is one tangent line through P. A zero segment joining P to itself supplies no direction and cannot define a tangent line. Power zero describes this boundary numerically; it does not preserve the external theorem's hypotheses.
 24. Let the circumcircle of ABC have centre O and radius r. Since P–A–B, P lies beyond A on the complete chord line AB and is farther from its midpoint than either endpoint. Thus OP² > r² by the foot-distance formula, so P is external. Line PC contains C on the circle. If tangent at C, O04 gives **PC² = OP² − r² = PA × PB**, contradicting the given **PC × PD > PC²** because PD > PC. Thus it is secant, with another point E. Both intersections are on the same ray from external P; otherwise P would be inside their chord. The forward secant theorem, allowing the near/far names C/E to be interchanged in the commutative product, gives **PC × PE = PA × PB = PC × PD**. Cancel PC > 0; E and D have equal positive distances on the same ray, so E = D. All four points are therefore concyclic.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. r² − 2² = 45 gives **r = 7 cm**.  

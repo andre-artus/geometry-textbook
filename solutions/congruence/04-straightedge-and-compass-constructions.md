@@ -23,7 +23,6 @@
 17. At either intersection X the available data are **XA = 5 cm and XB = 6 cm**, not XA = XB. Thus X is not on AB's perpendicular bisector. Two intersections alone do not replace the required equal-radius condition. Their join is not the claimed bisector.
 18. One valid specification is: “Given distinct A/B, draw circles centred at A/B both with radius AB. Their two intersections are X/Y, one on each side of AB. Draw XY and name its crossing with AB as M. Prove XA = XB and YA = YB from radii, then use the equal-distance theorem to establish AM = MB and XY ⟂ AB.” A ruler/protractor may then check the physical drawing. Neither the right-angle reading nor the visual crossing supplies the general proof.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** The common radius must be greater than half AB; radius AB is a convenient choice.

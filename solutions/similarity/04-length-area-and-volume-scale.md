@@ -23,7 +23,6 @@
 19. For known-similar solids, k² = 9 and k > 0 give **k = 3**, so volume factor is **27**. Without similarity, one surface-area ratio does not force all dimensions to share a factor, so neither the length nor volume conclusion follows.
 20. Choose an interior point O of a convex polyhedron. Rays from O meet its boundary; each face together with O forms a pyramid. Convexity ensures that these pyramids stay inside the solid, cover it and have disjoint interiors (their boundaries may meet). For each pyramid, Bᵢ becomes k²Bᵢ and perpendicular height hᵢ becomes khᵢ. By T-S04-04, its volume is Bᵢhᵢ/3 and its image volume k³Bᵢhᵢ/3. Sum to obtain **V′ = k³V**. T-S04-04 was proved using plane section scaling, Cavalieri and an independently known prism volume, before any general volume scale law; the order avoids circular reasoning.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **Area factor 4; volume factor 8.**  

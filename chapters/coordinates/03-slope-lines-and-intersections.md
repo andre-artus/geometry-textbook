@@ -3,10 +3,10 @@
 [Previous: distance and midpoint](02-distance-and-midpoint.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/coordinates/03-slope-lines-and-intersections.md)
 
 **Place in the book:** Part VII, coordinates and analytic geometry.  
-**Prerequisites:** [K01–K02's calibrated coordinates and distance formula](02-distance-and-midpoint.md), [S01's dilation properties](../similarity/01-similarity-and-enlargement.md#dilation-properties), [X01's half-turns](../transformations/01-isometries.md#rotation-rule), [M02's Pythagorean theorem and converse](../measurement/02-pythagoras-and-its-converse.md), and [C05's unique perpendicular foot](../congruence/05-why-constructions-work-and-loci.md#perpendicular-proof). An algebra refresher for linear equations is included.  
+**Prerequisites:** [K01–K02's calibrated coordinates and distance formula](02-distance-and-midpoint.md), [S01's dilation properties](../similarity/01-similarity-and-enlargement.md#theorem-t-s01-01--a-positive-dilation-scales-every-distance-by-k-and-preserves-angles), [X01's half-turns](../transformations/01-isometries.md#4-rotation-centre-turn-size-and-sense), [M02's Pythagorean theorem and converse](../measurement/02-pythagoras-and-its-converse.md), and [C05's unique perpendicular foot](../congruence/05-why-constructions-work-and-loci.md#4-prove-the-perpendicular-procedures-and-uniqueness-of-a-foot). An algebra refresher for linear equations is included.\
 **You will learn to:** justify a constant slope, derive line equations, test parallelism/perpendicularity, and solve or classify line intersections with all vertical/horizontal exceptions explicit.
 
-**CAPS reference:** slope/intercepts of linear graphs, coordinate gradient tests, and equations through points have separate Grade 9–11 treatments. See the [source notes](../../reference/caps-cross-reference.md#lines-and-circle-equations). The book's proof order follows its own prerequisites.
+**CAPS reference:** slope/intercepts of linear graphs, coordinate gradient tests, and equations through points have separate Grade 9–11 treatments. See the [source notes](../../reference/caps-cross-reference.md#slopes-line-equations-and-analytic-circle-geometry). The book's proof order follows its own prerequisites.
 
 Suggested sessions: Sections 1–3 for slope/equations, Sections 4–5 for geometric tests, and Section 6 for systems. No trigonometric definition of slope is needed here.
 
@@ -66,7 +66,8 @@ For a point other than A this is the slope equality rearranged; A also satisfies
 
 Expanding gives **y = mx + c**, where **c = b − ma**. This is slope-intercept form. The symbol c names the y-intercept value; some texts use b for that value instead. Here b was the supplied point's y-coordinate, so distinguish those local roles.
 
-<a id="intercepts"></a>
+### Intercepts
+
 > **Definitions — intercepts.** An x-intercept is a point where a graph meets the x-axis, found by setting y = 0. A y-intercept meets the y-axis, found by setting x = 0. We sometimes name its coordinate along that axis as the intercept value, which can be zero.
 
 A vertical line is **x = a**, not y = mx + c with an infinite m. A horizontal line is **y = b**. The general linear form **ax + by = d**, with a and b **not both zero**, covers both cases: if b ≠ 0, rearrange to y = −(a/b)x + d/b; if b = 0, then x = d/a. In this general-form notation a and b are coefficients, not the earlier point's coordinates. Multiplying the equation by a non-zero constant describes the same line. If a = b = 0, the condition is either the whole plane (d = 0) or empty (d ≠ 0), not a line.

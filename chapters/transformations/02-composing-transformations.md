@@ -3,10 +3,10 @@
 [Previous: isometries](01-isometries.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/transformations/02-composing-transformations.md)
 
 **Place in the book:** Part VI, transformations and symmetry.  
-**Prerequisites:** [X01's point rules, fixed points and invariants](01-isometries.md), [C05's equal-distance locus](../congruence/05-why-constructions-work-and-loci.md#equidistant-locus), and ordinary arithmetic. A short signed-number/turn bridge is included below.  
+**Prerequisites:** [X01's point rules, fixed points and invariants](01-isometries.md), [C05's equal-distance locus](../congruence/05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points), and ordinary arithmetic. A short signed-number/turn bridge is included below.\
 **You will learn to:** track composition order, undo a sequence, combine reflections, distinguish fixed points from invariant sets, and verify a whole isometry using three non-collinear point pairs.
 
-**CAPS reference:** the [source notes](../../reference/caps-cross-reference.md#transformations-treatment) date specified elementary-motion work separately from this chapter's composition proofs. No first-introduction grade has been verified here for inverse-order algebra, glide reflections or the three-point theorem.
+**CAPS reference:** the [source notes](../../reference/caps-cross-reference.md#elementary-motions-and-their-compositions) date specified elementary-motion work separately from this chapter's composition proofs. No first-introduction grade has been verified here for inverse-order algebra, glide reflections or the three-point theorem.
 
 ## Diagnostic — choose your route
 
@@ -26,6 +26,8 @@
 **The rightmost rule acts first.** The symbol ∘ is neither multiplication nor a point. Label intermediate images P₁ = f(P) and final images P₂ = g(P₁). Calling both “P′” can hide the order.
 
 <a id="commuting"></a>
+### Commuting transformations
+
 > **Definition — commuting transformations.** f and g commute when **g ∘ f = f ∘ g**. Equality means the two rules agree at every point, not just at one convenient test point.
 
 ### Worked example 1 — order changes the answer
@@ -60,7 +62,8 @@ Indeed, from g(f(P)), g⁻¹ returns f(P), then f⁻¹ returns P. Starting with 
 
 Translations undo by the same distance in the opposite direction. Rotations undo by the same turn in the opposite sense. A reflection undoes itself: Sℓ ∘ Sℓ = I. We write **f² = f ∘ f** for repeating a rule twice; this is not a squared point.
 
-<a id="involution"></a>
+### Involution
+
 > **Definition — involution.** An invertible rule equal to its own inverse, equivalently satisfying f² = I, is an involution. Reflections and half-turns are examples; so is I under the convention used here.
 
 ### Worked example 2 — trace the inverse
@@ -150,7 +153,7 @@ The final foot H′ differs from H by the non-zero slide. A fixed point would ha
 
 **Two known isometries agreeing on three non-collinear points A, B, C agree everywhere.** Their common images A′, B′, C′ are non-collinear by X01 and its inverse.
 
-For any X, let its two proposed images be U and V. Distance preservation gives A′U = AX = A′V, and similarly equal distances from B′ and C′. If U ≠ V, [C05's equal-distance locus](../congruence/05-why-constructions-work-and-loci.md#equidistant-locus) places A′, B′ and C′ all on the perpendicular bisector of UV. That contradicts their non-collinearity. Therefore U = V for every X.
+For any X, let its two proposed images be U and V. Distance preservation gives A′U = AX = A′V, and similarly equal distances from B′ and C′. If U ≠ V, [C05's equal-distance locus](../congruence/05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points) places A′, B′ and C′ all on the perpendicular bisector of UV. That contradicts their non-collinearity. Therefore U = V for every X.
 
 The hypotheses matter. Two isometries can agree on a whole line yet differ elsewhere: identity and reflection in that line do so. Also, checking three point pairs cannot prove that an **arbitrary, unverified rule** is an isometry. The theorem compares rules already known to preserve all distances and be bijective.
 

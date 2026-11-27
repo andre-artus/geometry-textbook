@@ -25,7 +25,6 @@
 19. In convex kite ABCD, **SSS gives ABC ≅ ADC** from the adjacent side equalities and common AC. Thus AC bisects A/C and B = D. With O the internal crossing, **SAS gives ABO ≅ ADO**, using AB = AD, AO shared and equal included angle halves at A. Hence BO = DO and AOB = AOD. The latter linear pair is therefore 90°/90°, proving AC is the perpendicular bisector of BD. The proof does **not** give AO = CO. Convexity supplies the internal intersection and the intended interior rays; a concave kite needs its reflex/interior choices handled separately.
 20. Figure 4 has **equal perpendicular diagonals of 8 units**, yet its 3/5 split means it is not a parallelogram and hence not a square. A valid repaired statement is: **a parallelogram is a square if and only if its diagonals are equal and perpendicular**. Forward: a square is both rectangle and rhombus, giving equal and perpendicular diagonals. Reverse: within a parallelogram, equal diagonals give rectangle and perpendicular diagonals give rhombus; together these give a square. The starting-family hypothesis is essential.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 74°, since $(180-32)/2=74$, with base equality justified by the isosceles theorem.

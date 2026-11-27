@@ -23,7 +23,6 @@
 19. **Yes.** Both agree on those three points, so the theorem makes them the same everywhere. In fact each agrees with **I** on the three non-collinear points, so each must be **I**. Having a shared triple of fixed points is stronger than merely having three shared image pairs.
 20. Let common non-collinear images be A′, B′, C′. If some X had distinct images U, V under the two isometries, distance preservation would give A′U = A′V, B′U = B′V and C′U = C′V. C05 would place all three anchors on the perpendicular bisector of UV, a contradiction. Hence the rules agree on every X. For the cautionary example, choose distinct D, E outside {A, B, C}. Define a rule fixing every point except **D ↦ E**, while E still maps to E. It fixes the three test points but collapses distance DE to zero and has two preimages of E, so it is **not an isometry**. The theorem cannot be applied before its hypotheses are known.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **T first**, then reflection in ℓ.  

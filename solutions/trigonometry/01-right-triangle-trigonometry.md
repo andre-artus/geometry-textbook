@@ -23,7 +23,6 @@
 19. Equal legs give equal acute angles, each **45°**. With legs 1, hypotenuse √2: **sin 45° = cos 45° = 1/√2 = √2/2**, **tan 45° = 1**.
 20. For fixed adjacent 1, an increasing acute ray angle increases t > 0. Then 1 + t² increases, 1/(1 + t²) decreases, and **sin²θ = 1 − 1/(1 + t²)** increases. Since sine is positive, sine itself increases. Thus two different acute angles cannot give the same sine, establishing uniqueness of its inverse on that interval; right-triangle construction supplies existence for each ratio in (0, 1).
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **Tangent.** E2. **5 length units.** E3. **Degree/DEG mode.** E4. **No: it denotes the inverse function.**

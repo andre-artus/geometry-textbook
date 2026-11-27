@@ -23,7 +23,6 @@
 17. At a full turn, the radii no longer bound the disk; they are internal segments. The correct perimeter is its circumference **12π cm** if r is 6 cm. The ordinary-sector formula was restricted to 0 < θ < 360 specifically to prevent this endpoint error.
 18. The inscribed square consists of four right triangles with legs 1/1, each area 1/2, giving **2 square units**. The surrounding square has side 2 and area **4**. The disk lies strictly between them: it contains positive-area regions outside the inscribed square, and the outer square contains positive-area corner regions outside the disk. Additivity and area comparison therefore give **2 < A_disk < 4**. With r = 1, A_disk = π, hence **2 < π < 4**. These geometric comparisons are far too broad to establish particular decimal digits, and they still use this chapter's disk-area derivation and accepted foundations.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 6π length units.

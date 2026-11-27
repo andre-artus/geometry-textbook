@@ -9,6 +9,7 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 from theme_diagrams import theme_style
+from markdown_links import heading_ids, without_fences
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -31,10 +32,9 @@ def prose(text):
 
 
 def anchors(text):
-    explicit = re.findall(r'<a\s+id="([^"]+)"', text)
-    headings = [re.sub(r"[^\w -]", "", h.strip().lower()).replace(" ", "-")
-                for h in re.findall(r"^#+\s+(.+)$", text, re.M)]
-    return explicit + headings
+    # Custom HTML IDs are not recognised by every Markdown reader. Require
+    # a destination that still exists when a reader removes those HTML tags.
+    return heading_ids(text)
 
 
 def numbered(text):
@@ -57,11 +57,13 @@ for doc in docs:
         check(dest.is_file(), f"{doc.relative_to(ROOT)}: missing {target}")
         if dest.is_file() and anchor:
             check(anchor in anchors(read(dest)),
-                  f"{doc.relative_to(ROOT)}: missing anchor {target}")
+                  f"{doc.relative_to(ROOT)}: missing Markdown heading {target}")
         if dest.suffix == ".svg":
             linked_diagrams.add(dest)
-    explicit = re.findall(r'<a\s+id="([^"]+)"', text)
+    explicit = re.findall(r'<a\s+id="([^"]+)"', without_fences(text))
     check(len(explicit) == len(set(explicit)), f"Duplicate anchors: {doc}")
+    check(not set(explicit) & heading_ids(text),
+          f"HTML alias duplicates a generated heading ID: {doc}")
     # Each contiguous Markdown table must keep its column count.
     columns = None
     for row in re.sub(r"```.*?```", "", text, flags=re.S).splitlines():
@@ -105,7 +107,8 @@ for chapter in chapters:
         check(bool(re.search(rf"\b{chapter_id}\b", answers.splitlines()[0])),
               f"Solution ID mismatch: {relative}")
     if relative.name == "04-cumulative-assessments-and-onward-study.md":
-        questions = text.split("## 2. Set A", 1)[1].split('<a id="optional-vectors">', 1)[0]
+        questions = re.split(r"^## [^\n]*Optional onward study", text.split("## 2. Set A", 1)[1],
+                             maxsplit=1, flags=re.M)[0]
     else:
         section = re.search(r"^## [^\n]*Exercises\b[^\n]*\n(.*?)(?=^## |\Z)",
                             text, re.M | re.S)

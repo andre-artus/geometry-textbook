@@ -3,10 +3,10 @@
 [Previous: triangle congruence criteria](02-triangle-congruence-criteria.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/congruence/03-triangle-and-quadrilateral-proofs.md)
 
 **Place in the book:** Part III, congruence, constructions and geometric proof.  
-**Prerequisites:** [C02's justified criteria](02-triangle-congruence-criteria.md), [parallel-line rules and converses](../angles/02-parallel-lines-and-transversals.md), [quadrilateral angle sums](../angles/04-quadrilateral-and-polygon-angles.md), and [F03's nested definitions](../foundations/03-figures-and-classification.md#quadrilateral-families).  
+**Prerequisites:** [C02's justified criteria](02-triangle-congruence-criteria.md), [parallel-line rules and converses](../angles/02-parallel-lines-and-transversals.md), [quadrilateral angle sums](../angles/04-quadrilateral-and-polygon-angles.md), and [F03's nested definitions](../foundations/03-figures-and-classification.md#4-quadrilateral-families).\
 **You will learn to:** build side/angle/diagonal proofs from congruent triangles, distinguish properties from sufficient tests, and recover facts previously accepted or deferred.
 
-**CAPS reference:** these ideas develop across the triangle/quadrilateral investigations and later proof work; see the [scoped reference](../../reference/caps-cross-reference.md#congruence-treatment). No single first-introduction grade is assigned to the whole chapter.
+**CAPS reference:** these ideas develop across the triangle/quadrilateral investigations and later proof work; see the [scoped reference](../../reference/caps-cross-reference.md#congruence-and-trianglequadrilateral-properties). No single first-introduction grade is assigned to the whole chapter.
 
 ## Diagnostic — choose your route
 
@@ -25,7 +25,7 @@ Begin a proof by naming the triangles and matching their vertices. List the equa
 <a id="isosceles-equivalence"></a>
 ## 2. Isosceles results and their converses
 
-Here **[isosceles](../foundations/03-figures-and-classification.md#triangle-types)** retains its inclusive meaning: at least two equal side lengths. An equilateral triangle is a special case.
+Here **[isosceles](../foundations/03-figures-and-classification.md#3-classifying-triangles-in-two-ways)** retains its inclusive meaning: at least two equal side lengths. An equilateral triangle is a special case.
 
 ### Theorem T-C03-01 — equal sides and equal opposite angles are equivalent in a triangle
 
@@ -33,7 +33,7 @@ For triangle ABC,
 
 $$AB=AC\quad\Longleftrightarrow\quad m\angle ABC=m\angle ACB.$$
 
-**Forward:** [L-C02-01](02-triangle-congruence-criteria.md#isosceles-supporting-lemma) already proved this from SAS by comparing ABC with ACB.
+**Forward:** [L-C02-01](02-triangle-congruence-criteria.md#3-a-supporting-lemma-needed-before-sss) already proved this from SAS by comparing ABC with ACB.
 
 **Reverse:** given equal angles B and C, compare ABC with ACB. The equal angle pairs exchange B/C and C/B, and the included side BC equals CB. **ASA** gives the swapped correspondence, hence AB = AC. This is a proof of the converse; it was not obtained merely by reversing the original assertion.
 
@@ -44,6 +44,8 @@ $$AB=AC\quad\Longleftrightarrow\quad m\angle ABC=m\angle ACB.$$
 If AB = AC and angle A is 40°, T-C03-01 gives B = C. The remaining 140° is shared equally, so **B = C = 70°**. This supplies the missing justification identified in [A03, Exercise 11](../angles/03-triangle-angle-theorems.md).
 
 <a id="isosceles-median"></a>
+### Median of a triangle
+
 > **Definition — median of a triangle.** A median is a segment joining a vertex to the [midpoint](01-congruence-and-correspondence.md#midpoint) of the opposite side. Every triangle has three medians. A median need not be an [angle bisector](../angles/01-angles-at-a-point-and-on-a-line.md#angle-bisector) or perpendicular to that side; the next theorem uses an isosceles hypothesis.
 
 ### Theorem T-C03-02 — an isosceles apex-to-base-midpoint segment is perpendicular and bisects the apex angle
@@ -79,7 +81,7 @@ Let O be the internal intersection of AC and BD. AB = CD by T-C03-03. Alternate 
 
 ### Theorem T-C03-05 — three useful parallelogram tests
 
-**(a) A convex quadrilateral with both opposite side pairs equal is a parallelogram.** Draw AC. From AB = CD, BC = DA and shared AC, **SSS gives ABC ≅ CDA**. The resulting alternate-angle equalities BAC = DCA and BCA = DAC prove both parallel pairs by [A02's converse tests](../angles/02-parallel-lines-and-transversals.md#parallel-tests).
+**(a) A convex quadrilateral with both opposite side pairs equal is a parallelogram.** Draw AC. From AB = CD, BC = DA and shared AC, **SSS gives ABC ≅ CDA**. The resulting alternate-angle equalities BAC = DCA and BCA = DAC prove both parallel pairs by [A02's converse tests](../angles/02-parallel-lines-and-transversals.md#5-prove-parallelism-using-converses).
 
 **(b) If the diagonals of a simple quadrilateral bisect one another, it is a parallelogram.** Write their common midpoint as O, with A–O–C and B–O–D in that order. **SAS gives AOB ≅ COD** from AO = CO, BO = DO and vertical equality at O. The corresponding angle equality proves AB ∥ CD. Likewise **SAS gives BOC ≅ DOA**, proving BC ∥ AD. The midpoint/intersection data provide the required ray order directly; no separate prior convexity assumption is needed for this test.
 
@@ -92,7 +94,7 @@ Let O be the internal intersection of AC and BD. AB = CD by T-C03-03. Alternate 
 
 ### Theorem T-C03-06 — standard rectangle, rhombus and square descriptions agree with F03
 
-**Four right angles imply rectangle.** In a simple quadrilateral with four right angles, AB and CD are perpendicular to BC, so they are parallel by [T-A02-05](../angles/02-parallel-lines-and-transversals.md#common-perpendicular). Similarly AD and BC are perpendicular to AB and hence parallel. The figure is a parallelogram with four right angles: a rectangle. The reverse follows immediately from F03's definition.
+**Four right angles imply rectangle.** In a simple quadrilateral with four right angles, AB and CD are perpendicular to BC, so they are parallel by [T-A02-05](../angles/02-parallel-lines-and-transversals.md#corollary-t-a02-05--two-distinct-coplanar-lines-perpendicular-to-the-same-transversal-are-parallel). Similarly AD and BC are perpendicular to AB and hence parallel. The figure is a parallelogram with four right angles: a rectangle. The reverse follows immediately from F03's definition.
 
 **Four equal sides imply rhombus, including the convexity issue.** Let all four sides be equal and let M be the midpoint of AC. Triangles ABC and ADC are isosceles at B and D, respectively. T-C03-02 gives BM ⟂ AC and DM ⟂ AC, so B, M, D lie on the same perpendicular line. Right triangles ABM and ADM have equal hypotenuses AB/AD and common leg AM; **RHS** gives BM = DM. Since B and D are distinct, C01's ray-placement facts put them on opposite sides of M. Thus M is also the midpoint of BD. Test (b) gives a parallelogram; with four equal sides it is a rhombus. This proof did not begin by assuming that an arbitrary four-equal-sided simple quadrilateral was convex. The reverse is part of the rhombus definition.
 
@@ -135,7 +137,7 @@ Let convex kite ABCD satisfy AB = AD and BC = CD. Shared AC gives **SSS: ABC ≅
 
 Let O be the internal diagonal intersection. In triangles ABO and ADO, AB = AD, AO is shared and the included angles BAO/DAO agree. **SAS** gives BO = DO and equal angles AOB/AOD. Those form a linear pair, so both are right. Therefore **line AC perpendicularly bisects BD**.
 
-This is the [perpendicular-bisector relationship defined in C01](01-congruence-and-correspondence.md#perpendicular-bisector). It does **not** establish AO = CO. The theorem is stated for a convex kite so the indicated internal rays and intersections have the stated roles. Concave kites require their interior-angle conventions to be handled separately. Rhombi and squares remain included as special kites under our definition.
+This is the [perpendicular-bisector relationship defined in C01](01-congruence-and-correspondence.md#bisecting-a-segment-and-its-perpendicular-bisector). It does **not** establish AO = CO. The theorem is stated for a convex kite so the indicated internal rays and intersections have the stated roles. Concave kites require their interior-angle conventions to be handled separately. Rhombi and squares remain included as special kites under our definition.
 
 ![A convex kite has perpendicular diagonals. AO is 3 units, OC is 5, and BO and OD are each 4, showing that only BD is bisected.](../../diagrams/congruence/03-kite-axis.svg)
 

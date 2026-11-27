@@ -23,7 +23,6 @@
 19. The corresponding ratios are all **2**, so **SSS similarity** applies. Area ratio is **4**. A reflection is **not prohibited**: similarities allow handedness reversal, and side lengths alone do not prescribe the placement or orientation of either labelled triangle.
 20. For P = O, both sides of F ∘ D(O, k) = D(F(O), k) ∘ F give F(O). For P ≠ O, isometry F carries the original ray onto F(O)F(P) and preserves distances; the transformed dilation image is the unique point at k times the original-image radius on that ray. This equals the right-hand side. If F(O) = O the centres coincide and the rules commute. If F(O) ≠ O and k ≠ 1, evaluate at O: F ∘ D gives F(O), while D ∘ F moves F(O) because the only fixed point of D is O. Hence the rules do not commute.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **3/2 and 2/3**.  

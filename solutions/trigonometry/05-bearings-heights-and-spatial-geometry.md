@@ -23,7 +23,6 @@
 19. Sampling leaves infinitely many unsampled inputs; a maximum could occur between samples. Here the proved increase of tangent over the acute interval supplies the all-input argument, so endpoint evaluation suffices.
 20. With near distance x, h = x tan β and h = (x + s)tan α. Hence x = h cot β and x + s = h cot α. Subtraction gives **h = s/(cot α − cot β)**. Tangent increases and stays positive on the acute interval, so its reciprocal cotangent decreases. Thus α < β implies cot α > cot β and the denominator is positive, giving a positive rise.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **120°.** E2. **The floor diagonal 10.** E3. **Corner edge.** E4. **Downwards.**

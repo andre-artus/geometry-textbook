@@ -3,10 +3,10 @@
 [Previous: construction proofs and loci](../congruence/05-why-constructions-work-and-loci.md) · [Home](../../README.md) · [Solutions](../../solutions/measurement/01-area-by-rearrangement.md)
 
 **Place in the book:** Part IV, measurement in the plane and in space.  
-**Prerequisites:** [F06's area model and rectangle formula](../foundations/06-area-and-square-units.md#area-foundations), [triangle angle results](../angles/03-triangle-angle-theorems.md), [C03's parallelogram properties](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-properties), and [perpendicular distance between parallels](../congruence/05-why-constructions-work-and-loci.md#distance-to-line).  
+**Prerequisites:** [F06's area model and rectangle formula](../foundations/06-area-and-square-units.md#accepted-properties-of-elementary-area), [triangle angle results](../angles/03-triangle-angle-theorems.md), [C03's parallelogram properties](../congruence/03-triangle-and-quadrilateral-proofs.md#theorem-t-c03-03--parallelogram-opposite-sides-and-angles-are-equal-adjacent-angles-are-supplementary), and [perpendicular distance between parallels](../congruence/05-why-constructions-work-and-loci.md#8-distance-from-a-point-to-a-line).\
 **You will learn to:** distinguish height from sloping side length, derive triangle/parallelogram/trapezium formulas, and justify a composite-area calculation.
 
-**CAPS reference:** triangle formulas are used in the Senior Phase overview, while Grade 8 explicitly extends decomposition of polygons. This is a scoped placement, not a completed first-exposure audit of every formula. See the [measurement notes](../../reference/caps-cross-reference.md#plane-measurement).
+**CAPS reference:** triangle formulas are used in the Senior Phase overview, while Grade 8 explicitly extends decomposition of polygons. This is a scoped placement, not a completed first-exposure audit of every formula. See the [measurement notes](../../reference/caps-cross-reference.md#plane-formulas-pythagoras-and-circles).
 
 ## Diagnostic — choose your route
 
@@ -23,7 +23,7 @@
 
 Base and height belong together. Choosing a different base generally changes the corresponding height, even though the area stays the same. We use **b** for a base length and **h** for its perpendicular height. They must use compatible length units.
 
-> **Definition — height between parallel bases.** For a parallelogram or trapezium with a chosen pair of parallel base lines, the height is their perpendicular separation. It is constant by the [two-parallel-line distance result](../congruence/05-why-constructions-work-and-loci.md#distance-to-line).
+> **Definition — height between parallel bases.** For a parallelogram or trapezium with a chosen pair of parallel base lines, the height is their perpendicular separation. It is constant by the [two-parallel-line distance result](../congruence/05-why-constructions-work-and-loci.md#8-distance-from-a-point-to-a-line).
 
 Turning a figure does not change its area or these perpendicular relationships. A height need not be vertical on the page. A right-angle mark or a stated perpendicular condition identifies it; appearance alone does not.
 
@@ -32,7 +32,7 @@ Turning a figure does not change its area or these perpendicular relationships. 
 
 ### Theorem T-M01-01 — a right triangle with perpendicular legs b and h has area bh/2
 
-Complete its legs to a rectangle. A diagonal divides that rectangle into two triangles with equal corresponding side lengths: the opposite rectangle sides agree and the diagonal is shared. **SSS** makes the triangles congruent, so they have equal areas by [F06's movement invariance](../foundations/06-area-and-square-units.md#area-foundations). Their interiors do not overlap and together they fill the rectangle.
+Complete its legs to a rectangle. A diagonal divides that rectangle into two triangles with equal corresponding side lengths: the opposite rectangle sides agree and the diagonal is shared. **SSS** makes the triangles congruent, so they have equal areas by [F06's movement invariance](../foundations/06-area-and-square-units.md#accepted-properties-of-elementary-area). Their interiors do not overlap and together they fill the rectangle.
 
 The rectangle has area bh. Therefore each triangle has area **bh/2**. The diagonal is not the height for either of the perpendicular leg bases.
 
@@ -74,7 +74,7 @@ A triangle has area 42 cm² and base 12 cm. From $42=12h/2=6h$, divide by 6 to g
 
 ### Theorem T-M01-03 — a parallelogram has area base × perpendicular height
 
-In parallelogram ABCD, draw diagonal AC. Triangles ABC and CDA have equal base lengths AB/CD by [T-C03-03](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-properties). Their heights are the common perpendicular separation h of those parallel base lines. Each triangle has area bh/2, so together they give
+In parallelogram ABCD, draw diagonal AC. Triangles ABC and CDA have equal base lengths AB/CD by [T-C03-03](../congruence/03-triangle-and-quadrilateral-proofs.md#theorem-t-c03-03--parallelogram-opposite-sides-and-angles-are-equal-adjacent-angles-are-supplementary). Their heights are the common perpendicular separation h of those parallel base lines. Each triangle has area bh/2, so together they give
 
 $$A_{\text{parallelogram}}=bh.$$
 

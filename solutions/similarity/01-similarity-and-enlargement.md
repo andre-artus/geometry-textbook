@@ -23,7 +23,6 @@
 17. Overall factor **2 × 3/4 = 3/2**; inverse **2/3**. Undo the mapping steps in reverse order. Zero would collapse all points and could not be undone; positive factors keep the same ray placement and have the positive reciprocal used here.
 18. **(a)** Order **O–P–P′**. OP′ = 2OP, so PP′ = OP′ − OP = OP. Hence **OP = 3 cm**. **(b)** Order **O–P′–P**. OP′ = OP/2 and PP′ = OP − OP′ = OP/2. Hence **OP = 6 cm**. In each case the order comes from the sign/range of the stated positive factor, not a guess from a sketch.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 3/2.

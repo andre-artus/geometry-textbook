@@ -25,7 +25,6 @@
 19. The dilation factor is **10/4 = 15/6 = 5/2**, so **DE = 12.5 cm** by uniform distance scaling. For an interior-cut use, the outer triangle is **ADE** and the interior points are **B on AD, C on AE**. Then BC/DE = AB/AD = 2/5, giving the same result. The labels D/E are not interior points of the original ABC.
 20. In triangle APₙB, each Pᵢ for 1 ≤ i < n lies strictly between A/Pₙ. The parallel through Pᵢ to PₙB meets AB internally by the interior-parallel geometry used in S01. Since equal auxiliary steps give **APᵢ/APₙ = i/n**, T-S02-04 gives **AXᵢ = iAB/n**. Including A as X₀ and B as Xₙ, consecutive ordered lengths differ by **AB/n**. Thus all n pieces are equal and no intended AB length was assumed from a ruler. The construction's parallel existence comes from C04, and the proof of the resulting proportions is already established.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** SSS similarity, factor 2 in the first-to-second direction.

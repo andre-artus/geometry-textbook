@@ -3,10 +3,10 @@
 [Previous: length and perimeter](05-length-and-perimeter.md) · [Home](../../README.md) · [Definitions](../../reference/definitions.md) · [Solutions](../../solutions/foundations/06-area-and-square-units.md)
 
 **Place in the book:** Part I, language, objects and reasoning.  
-**Prerequisites:** [rectangle and square definitions](03-figures-and-classification.md#rectangle), [length units](05-length-and-perimeter.md#metric-length), [perimeter](05-length-and-perimeter.md#perimeter), multiplication, division and simple fractions.  
+**Prerequisites:** [rectangle and square definitions](03-figures-and-classification.md#rectangle), [length units](05-length-and-perimeter.md#2-metric-length-units), [perimeter](05-length-and-perimeter.md#4-perimeter-follows-the-boundary), multiplication, division and simple fractions.\
 **You will learn to:** interpret square units, explain rectangle and square area formulas, convert area units, find composite areas, and distinguish area information from perimeter information.
 
-**CAPS reference:** the official notes distinguish Grade 3 tiling from Grade 4 square-grid counting and a Grade 6 investigation of the rectangle area relationship. See the [source notes](../../reference/caps-cross-reference.md#length-perimeter-area). This book develops the relationship into a usable formula here.
+**CAPS reference:** the official notes distinguish Grade 3 tiling from Grade 4 square-grid counting and a Grade 6 investigation of the rectangle area relationship. See the [source notes](../../reference/caps-cross-reference.md#length-perimeter-and-area). This book develops the relationship into a usable formula here.
 
 ## Diagnostic — choose your route
 
@@ -21,9 +21,11 @@
 
 > **Definition — area.** Area measures how much of a plane a region occupies, relative to a chosen unit of area.
 
-[Perimeter](05-length-and-perimeter.md#perimeter) measures the boundary's length. Area measures the region it encloses. A region's boundary by itself contributes no area in our elementary measurement model, although that boundary can have a positive length.
+[Perimeter](05-length-and-perimeter.md#4-perimeter-follows-the-boundary) measures the boundary's length. Area measures the region it encloses. A region's boundary by itself contributes no area in our elementary measurement model, although that boundary can have a positive length.
 
 <a id="square-unit"></a>
+### Unit square and square unit
+
 > **Definition — unit square and square unit.** After choosing a length unit, a unit square is a square with each side one length unit. Its area is one square unit. A square with side 1 cm has area **1 square centimetre**, written **1 cm²**.
 
 The raised 2 records the two length dimensions in the area unit: $\text{cm}^2=\text{cm}\times\text{cm}$. It does not mean “twice a centimetre”. Similarly, 1 m² is the area of a square with side 1 m, not the area of a square with perimeter 1 m.
@@ -52,9 +54,9 @@ For curved or irregular boundaries, counting complete squares gives a lower esti
 
 **Question.** Find the left rectangle's area.
 
-**Solution.** Each of its 3 rows contains 4 unit squares. There are $3\times4=12$ non-overlapping unit squares, covering the rectangle exactly. By the [area properties](#area-foundations), its area is **12 cm²**.
+**Solution.** Each of its 3 rows contains 4 unit squares. There are $3\times4=12$ non-overlapping unit squares, covering the rectangle exactly. By the [area properties](#accepted-properties-of-elementary-area), its area is **12 cm²**.
 
-The four sides supply the grid directions; the accepted [rectangle measurement fact](05-length-and-perimeter.md#rectangle-measurement) gives equal opposite lengths. Counting columns and rows explains multiplication: it does not mean walking around the boundary.
+The four sides supply the grid directions; the accepted [rectangle measurement fact](05-length-and-perimeter.md#an-explicit-starting-fact-about-rectangles) gives equal opposite lengths. Counting columns and rows explains multiplication: it does not mean walking around the boundary.
 
 <a id="rectangle-area-proof"></a>
 ### Result T-F06-01 — rectangle area from a finite grid

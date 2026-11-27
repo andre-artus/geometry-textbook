@@ -27,7 +27,6 @@
 23. Translation gives **(x′ − 4)² + (y′ − 1)² = 4**, centre **(4, 1)** and radius **2**. Dilation about O by 2 gives **(x′ − 2)² + (y′ + 2)² = 16**, centre **(2, −2)** and radius **4**. For the second, substitute x = x′/2, y = y′/2 and multiply by 4. Each describes a separate image of the original circle. The centres follow the point rule, and all centre-to-boundary distances scale appropriately.
 24. K03's foot is H(x − ta, y − tb). Reflecting makes H the joining midpoint. Doubling each foot coordinate and subtracting the corresponding original coordinate gives **(x − 2ta, y − 2tb)**. If P is on the mirror, its numerator is zero, so t = 0 and P′ = P. At P′ the new numerator is ax + by − d − 2t(a² + b²) = −t(a² + b²); hence its new t′ = −t. The second application adds back the subtracted pair and returns P. To identify the first rule geometrically, H lies on the mirror and is its perpendicular foot, and L-K05-01 proves bisection; for off-mirror P the image is on the opposite perpendicular ray. Those facts establish reflection by definition, including horizontal/vertical mirrors. An algebraic rule being its own inverse alone would not establish distance preservation or identify its mirror.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **(−2, −2)**.  

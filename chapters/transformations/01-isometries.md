@@ -3,10 +3,10 @@
 [Previous: length, area and volume scale](../similarity/04-length-area-and-volume-scale.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/transformations/01-isometries.md)
 
 **Place in the book:** Part VI, transformations and symmetry.  
-**Prerequisites:** [C01's rigid motions and correspondence](../congruence/01-congruence-and-correspondence.md), [C05's perpendicular feet and equal-distance loci](../congruence/05-why-constructions-work-and-loci.md), [F02's turns and directions](../foundations/02-angles-and-directions.md), and [M02](../measurement/02-pythagoras-and-its-converse.md) for one displacement-length check. The optional centroid connection uses [S03](../similarity/03-midpoints-medians-and-right-triangles.md#centroid).  
+**Prerequisites:** [C01's rigid motions and correspondence](../congruence/01-congruence-and-correspondence.md), [C05's perpendicular feet and equal-distance loci](../congruence/05-why-constructions-work-and-loci.md), [F02's turns and directions](../foundations/02-angles-and-directions.md), and [M02](../measurement/02-pythagoras-and-its-converse.md) for one displacement-length check. The optional centroid connection uses [S03](../similarity/03-midpoints-medians-and-right-triangles.md#2-why-the-medians-meet).\
 **You will learn to:** give a complete motion rule, construct image points, distinguish fixed points from moving points, and justify which geometric relationships survive a rigid motion.
 
-**CAPS reference:** Grade 7 specifies translations, reflections and rotations on squared paper. This dates that specified treatment, not first informal recognition in earlier grades. The book's pointwise proofs and motion-identification arguments are not assigned first-introduction grades. See the [source notes](../../reference/caps-cross-reference.md#transformations-treatment).
+**CAPS reference:** Grade 7 specifies translations, reflections and rotations on squared paper. This dates that specified treatment, not first informal recognition in earlier grades. The book's pointwise proofs and motion-identification arguments are not assigned first-introduction grades. See the [source notes](../../reference/caps-cross-reference.md#elementary-motions-and-their-compositions).
 
 ## Diagnostic — choose your route
 
@@ -23,17 +23,18 @@
 
 The letter f names the rule. It is not a length or a multiplier. P′ is a point, and PP′ is a length. Moving a labelled figure means applying **the same rule to every point**, not independently placing three convenient vertices.
 
-<a id="isometry"></a>
+### Isometry
+
 > **Definition — isometry.** In this book an isometry is a bijective transformation of the plane preserving all distances: if P′ = f(P) and Q′ = f(Q), then **P′Q′ = PQ** for every P and Q. Bijective means that each point is the image of exactly one point. Translations, reflections, rotations and their finite combinations are the rigid motions used in C01.
 
 The equality concerns distances **between two points and their two images**. It does not assert PP′ = QQ′: a rotation generally moves points near its centre less far than points farther away.
 
-We continue to use [accepted foundation E-R1](../congruence/01-congruence-and-correspondence.md#rigid-motion-foundation) for distance/angle preservation, existence of the elementary motions and their inverses. This chapter makes their rules systematic; it does not claim to derive E-R1 from a few measured drawings.
+We continue to use [accepted foundation E-R1](../congruence/01-congruence-and-correspondence.md#accepted-movement-foundation-e-r1) for distance/angle preservation, existence of the elementary motions and their inverses. This chapter makes their rules systematic; it does not claim to derive E-R1 from a few measured drawings.
 
 <a id="translation-rule"></a>
 ## 2. Translation: one displacement for the whole plane
 
-A **[translation](../congruence/01-congruence-and-correspondence.md#rigid-motion)** is specified by a distance and direction, or by one prescribed pair **A ↦ B**. The symbol ↦ reads “maps to”. For A ≠ B, every point P moves the distance AB in the direction from A to B. If A = B, the translation leaves every point where it is; no direction is needed.
+A **[translation](../congruence/01-congruence-and-correspondence.md#1-moving-a-figure-without-changing-its-geometry)** is specified by a distance and direction, or by one prescribed pair **A ↦ B**. The symbol ↦ reads “maps to”. For A ≠ B, every point P moves the distance AB in the direction from A to B. If A = B, the translation leaves every point where it is; no direction is needed.
 
 For P off line AB, construct P′ by completing parallelogram **A–B–P′–P**: draw through P the parallel to AB and through B the parallel to AP. Their intersection is P′. Opposite sides then give PP′ = AB in the correct direction. For P on AB, mark the same directed distance along that line. These cases cover the whole plane.
 
@@ -50,7 +51,7 @@ A translation moves every point 6 cm to the right and 2 cm up in the page's perp
 
 Write **Sℓ** for reflection in line ℓ; in typeset formulas we use $S_\ell$. The subscript identifies the mirror, not a number to multiply.
 
-For P on ℓ, set P′ = P. For P off ℓ, construct its unique perpendicular foot H on ℓ. On the opposite side of ℓ along PH, mark P′ with **HP′ = HP**. Thus ℓ is the perpendicular bisector of PP′, exactly as in [C01's reflection description](../congruence/01-congruence-and-correspondence.md#rigid-motion). C04–C05 justify the perpendicular and copied-length construction.
+For P on ℓ, set P′ = P. For P off ℓ, construct its unique perpendicular foot H on ℓ. On the opposite side of ℓ along PH, mark P′ with **HP′ = HP**. Thus ℓ is the perpendicular bisector of PP′, exactly as in [C01's reflection description](../congruence/01-congruence-and-correspondence.md#1-moving-a-figure-without-changing-its-geometry). C04–C05 justify the perpendicular and copied-length construction.
 
 ![A triangle and its mirror image lie on opposite sides of line ell; joining segments meet the mirror perpendicularly at their midpoints.](../../diagrams/transformations/01-reflection.svg)
 
@@ -58,12 +59,14 @@ For P on ℓ, set P′ = P. For P off ℓ, construct its unique perpendicular fo
 
 ### Worked example 2 — find a possible mirror, then check it
 
-If A ≠ A′, the only possible mirror carrying A to A′ is the **[perpendicular bisector](../congruence/01-congruence-and-correspondence.md#perpendicular-bisector)** of AA′. Construct it, then check that it also bisects BB′ and CC′ perpendicularly for the other supplied pairs. One successful pair alone does not validate an entire figure match. If A = A′, any mirror through A fixes A; that pair alone does not identify a unique line.
+If A ≠ A′, the only possible mirror carrying A to A′ is the **[perpendicular bisector](../congruence/01-congruence-and-correspondence.md#bisecting-a-segment-and-its-perpendicular-bisector)** of AA′. Construct it, then check that it also bisects BB′ and CC′ perpendicularly for the other supplied pairs. One successful pair alone does not validate an entire figure match. If A = A′, any mirror through A fixes A; that pair alone does not identify a unique line.
 
 <a id="handedness"></a>
+### Handedness of a labelled triangle
+
 > **Definition — handedness of a labelled triangle.** The clockwise or counterclockwise sense of traversing its three non-collinear vertices in the stated order is its handedness.
 
-Reflection reverses that traversal: it exchanges the two sides of the mirror. Translation and rotation carry the traversal without reversing it. Handedness concerns the ordered labels; an unlabelled symmetric shape can conceal the reversal. Distances, angle sizes and area remain unchanged. [X02's ray-bearing calculation](02-composing-transformations.md#intersecting-reflections) will express reflection's turn reversal algebraically.
+Reflection reverses that traversal: it exchanges the two sides of the mirror. Translation and rotation carry the traversal without reversing it. Handedness concerns the ordered labels; an unlabelled symmetric shape can conceal the reversal. Distances, angle sizes and area remain unchanged. [X02's ray-bearing calculation](02-composing-transformations.md#5-two-intersecting-mirrors-produce-a-rotation) will express reflection's turn reversal algebraically.
 
 <a id="rotation-rule"></a>
 ## 4. Rotation: centre, turn size and sense
@@ -80,7 +83,7 @@ For a practical drawing use a protractor. An exact straightedge-and-compass draw
 
 ### Worked example 3 — locate a centre without assuming it
 
-Suppose supplied pairs A ↦ A′ and B ↦ B′, with **A ≠ A′ and B ≠ B′**, are to arise from one rotation. Because OA = OA′ and OB = OB′, the centre must lie on both perpendicular bisectors, by [C05's equal-distance locus](../congruence/05-why-constructions-work-and-loci.md#equidistant-locus). If those bisectors meet, their intersection is the only candidate. Check that both pairs require the **same turn and sense** before claiming that the rotation works. Different bisectors could be parallel, and coincident bisectors would not locate a unique candidate.
+Suppose supplied pairs A ↦ A′ and B ↦ B′, with **A ≠ A′ and B ≠ B′**, are to arise from one rotation. Because OA = OA′ and OB = OB′, the centre must lie on both perpendicular bisectors, by [C05's equal-distance locus](../congruence/05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points). If those bisectors meet, their intersection is the only candidate. Check that both pairs require the **same turn and sense** before claiming that the rotation works. Different bisectors could be parallel, and coincident bisectors would not locate a unique candidate.
 
 ![For a half-turn, the perpendicular bisectors of A A prime and B B prime meet at the common midpoint O.](../../diagrams/transformations/01-rotation-centre.svg)
 
@@ -111,13 +114,13 @@ A half-turn therefore fixes its centre, not every point. A full turn may involve
 
 ### Theorem T-X01-02 — lines, betweenness, midpoints and parallels
 
-Suppose P–Q–R on a line. Then PQ + QR = PR. The isometry preserves those three lengths. If the three images were non-collinear, [C05's strict triangle inequality](../congruence/05-why-constructions-work-and-loci.md#triangle-existence) would instead give P′Q′ + Q′R′ > P′R′, a contradiction. They are collinear, and length addition forces Q′ to lie between P′ and R′. Applying the same reasoning to the inverse proves that the whole segment and line map **onto** their corresponding segment and line, not merely into them.
+Suppose P–Q–R on a line. Then PQ + QR = PR. The isometry preserves those three lengths. If the three images were non-collinear, [C05's strict triangle inequality](../congruence/05-why-constructions-work-and-loci.md#5-existence-and-uniqueness-for-triangle-constructions) would instead give P′Q′ + Q′R′ > P′R′, a contradiction. They are collinear, and length addition forces Q′ to lie between P′ and R′. Applying the same reasoning to the inverse proves that the whole segment and line map **onto** their corresponding segment and line, not merely into them.
 
 If Q is a midpoint, its equal half-lengths remain equal and it stays between the endpoints, so Q′ is the midpoint. Two distinct parallel lines have no intersection. If their image lines met, the inverse image of that intersection would belong to both originals. Thus the image lines are also distinct and parallel. These arguments use bijectivity, not just a picture of one short segment.
 
-Angle measures and perpendicularity are preserved by E-R1 for our elementary motions and their combinations. Polygon perimeter is a sum of preserved lengths; area is invariant by [F06's accepted area model](../foundations/06-area-and-square-units.md#area-foundations). A triangle's **[median](../congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-median)** therefore maps to a median, and its **[altitude](../measurement/01-area-by-rearrangement.md#base-height)** to an altitude. Absolute position is generally changed.
+Angle measures and perpendicularity are preserved by E-R1 for our elementary motions and their combinations. Polygon perimeter is a sum of preserved lengths; area is invariant by [F06's accepted area model](../foundations/06-area-and-square-units.md#accepted-properties-of-elementary-area). A triangle's **[median](../congruence/03-triangle-and-quadrilateral-proofs.md#median-of-a-triangle)** therefore maps to a median, and its **[altitude](../measurement/01-area-by-rearrangement.md#1-choose-a-base-then-find-its-perpendicular-height)** to an altitude. Absolute position is generally changed.
 
-**Optional connection to S03:** the **[centroid](../similarity/03-midpoints-medians-and-right-triangles.md#centroid)** maps to the image triangle's centroid, because the three median images meet at its image. Exercise 20 develops the uniqueness argument.
+**Optional connection to S03:** the **[centroid](../similarity/03-midpoints-medians-and-right-triangles.md#2-why-the-medians-meet)** maps to the image triangle's centroid, because the three median images meet at its image. Exercise 20 develops the uniqueness argument.
 
 ### Worked example 4 — name the relevant invariant
 
@@ -146,7 +149,7 @@ Describe a rule for every point, and distinguish a candidate motion from a verif
 17. A right triangle has legs 3 cm and 4 cm. After reflection find its hypotenuse, perimeter and area. What can change about its labelled traversal?
 18. A rule doubles every point-to-point distance. Is it an isometry? Relate your answer to the positive dilation in S01.
 19. A learner sees a triangle and its image with one matching side length and concludes “translation”. Explain two separate gaps in this argument.
-20. **Optional challenge.** Prove that a median and an altitude map to a median and an altitude of the image triangle. Deduce the centroid's image from [S03's uniqueness theorem](../similarity/03-midpoints-medians-and-right-triangles.md#centroid). State which steps use length, betweenness, line incidence or perpendicularity.
+20. **Optional challenge.** Prove that a median and an altitude map to a median and an altitude of the image triangle. Deduce the centroid's image from [S03's uniqueness theorem](../similarity/03-midpoints-medians-and-right-triangles.md#2-why-the-medians-meet). State which steps use length, betweenness, line incidence or perpendicularity.
 
 ## 8. Recap and exit check
 

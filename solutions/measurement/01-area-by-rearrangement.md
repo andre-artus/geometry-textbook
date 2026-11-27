@@ -23,7 +23,6 @@
 17. **No.** On a horizontal base AB = 8, put one opposite vertex 3 units directly above A: that triangle is right at A. Put another opposite vertex 3 units above a point 2 units beyond A, away from B: its altitude foot lies outside AB and its interior angle at A is obtuse. Each area is **12 cm²**, but the different angle types rule out congruence. Equal area supplies less information than a congruence criterion.
 18. The diagonal lies inside the convex quadrilateral and partitions it into two triangles with disjoint interiors. Both have base d, and their heights are h₁/h₂. Add **dh₁/2 + dh₂/2 = d(h₁ + h₂)/2**. The opposite vertices lie on opposite sides of the diagonal line in this convex setting, so these are the two pieces of the region. In an overlapping or differently positioned arrangement, a sum of two triangle areas would need a fresh justification.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 35 cm², from 10 × 7 / 2.

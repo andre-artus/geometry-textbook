@@ -25,7 +25,6 @@
 21. Expand (x cos φ − y sin φ)² + (x sin φ + y cos φ)². Cross terms cancel, leaving x²(cos²φ + sin²φ) + y²(sin²φ + cos²φ) = **x² + y²**. This also works at the origin.
 22. Rearranging gives **sin²θ = (1 − cos 2θ)/2**. Thus sin θ equals a positive or negative square root as required by its quadrant, or zero on the appropriate axes. The squared equation alone cannot select the sign.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **1/2.** E2. **2sin θ cos θ.** E3. **No.** E4. **Four.**

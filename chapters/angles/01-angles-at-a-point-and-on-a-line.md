@@ -6,7 +6,7 @@
 **Prerequisites:** [angle notation and turns](../foundations/02-angles-and-directions.md), [implication and direct proof](../foundations/04-mathematical-statements-and-reasoning.md). Section 2 supplies the equation refresher used here.  
 **You will learn to:** identify adjacent and vertically opposite angles, justify angle-sum equations, solve for unknown measures, and distinguish a diagram's appearance from its stated conditions.
 
-**CAPS reference:** relationships at perpendicular and intersecting lines are specified in Grade 8. See the [scoped CAPS entry](../../reference/caps-cross-reference.md#lines-and-rays); familiar turn vocabulary occurs earlier.
+**CAPS reference:** relationships at perpendicular and intersecting lines are specified in Grade 8. See the [scoped CAPS entry](../../reference/caps-cross-reference.md#lines-angle-relationships-and-triangle-criteria); familiar turn vocabulary occurs earlier.
 
 ## Diagnostic — choose your route
 
@@ -19,7 +19,7 @@
 <a id="angle-addition"></a>
 ## 1. The starting measurement rule
 
-[F02](../foundations/02-angles-and-directions.md#degree) defines a half turn as 180° and a full turn as 360°. We also use its accepted **angle-addition rule**: consecutive turns with non-overlapping interiors add to the total turn they partition.
+[F02](../foundations/02-angles-and-directions.md#3-degrees-and-types-of-angle) defines a half turn as 180° and a full turn as 360°. We also use its accepted **angle-addition rule**: consecutive turns with non-overlapping interiors add to the total turn they partition.
 
 If a ray OC lies inside the intended non-reflex angle AOB, then
 
@@ -27,10 +27,12 @@ $$m\angle AOC+m\angle COB=m\angle AOB.$$
 
 The condition “inside” matters. A ray outside that opening does not divide it into those two non-overlapping parts. Unless stated otherwise, the small sectors at line intersections here have positive measures less than 180°. A diagram's arcs or the stated order identify which sectors are intended.
 
-<a id="adjacent-angles"></a>
+### Adjacent angles
+
 > **Definition — adjacent angles.** Two angles are adjacent when they share a vertex and one arm, and their interiors do not overlap. Their other two arms are called the **outer arms** of the pair.
 
-<a id="linear-pair"></a>
+### Linear pair
+
 > **Definition — linear pair.** A linear pair consists of two adjacent angles whose outer arms are opposite rays: together they form one straight line.
 
 ![One adjacent pair has measures 35 and 40 degrees and does not form a straight turn; a linear pair has opposite outer arms and measures x and 67 degrees.](../../diagrams/angles/01-adjacent-and-linear.svg)
@@ -60,6 +62,8 @@ A variable's value is not necessarily the requested angle measure. If the label 
 In particular, a **[linear pair](#linear-pair)** is supplementary.
 
 <a id="complementary-supplementary"></a>
+### Complementary and supplementary angles
+
 > **Definitions — complementary and supplementary.** Two angles are **complementary** if their measures sum to 90°. They are **supplementary** if their measures sum to 180°.
 
 These words describe sums, not positions. Supplementary angles can be drawn at different vertices; they need not form a linear pair. Likewise, complementary angles need not be adjacent. When adjacent sectors partition a right angle, angle addition makes them complementary.
@@ -121,7 +125,7 @@ The measures are $(2\times45+15)^\circ=105^\circ$ and $(45+30)^\circ=75^\circ$.
 
 **Proof using Figure 3:** sectors $a$ and $b$ form a linear pair, so $a+b=180$. Sectors $b$ and $c$ also form a linear pair, so $b+c=180$. Both sums equal 180; subtracting the common value $b$ gives **$a=c$**.
 
-For the other pair, $a+b=180$ and $a+d=180$. Subtracting $a$ gives **$b=d$**. The argument uses only [straight-line sums](#straight-line-sum) and equality rules. It does not assume the equality it is trying to prove.
+For the other pair, $a+b=180$ and $a+d=180$. Subtracting $a$ gives **$b=d$**. The argument uses only [straight-line sums](#3-straight-line-sums) and equality rules. It does not assume the equality it is trying to prove.
 
 ### Worked example 4 — find all angles at a crossing
 
@@ -136,7 +140,7 @@ For the other pair, $a+b=180$ and $a+d=180$. Subtracting $a$ gives **$b=d$**. Th
 <a id="perpendicular-crossing"></a>
 ### Corollary T-A01-04 — a perpendicular crossing has four right angles
 
-**Proof:** perpendicular lines have one right angle by [definition](../foundations/02-angles-and-directions.md#perpendicular). Each adjacent angle is $180^\circ-90^\circ=90^\circ$ by the linear-pair result; the opposite angle is 90° by the vertical-angle theorem. Thus all four are right angles.
+**Proof:** perpendicular lines have one right angle by [definition](../foundations/02-angles-and-directions.md#perpendicular-lines). Each adjacent angle is $180^\circ-90^\circ=90^\circ$ by the linear-pair result; the opposite angle is 90° by the vertical-angle theorem. Thus all four are right angles.
 
 Conversely, if one angle at the crossing is right, the lines are perpendicular directly by definition. This converse needs no measurement of the other three angles.
 
@@ -160,7 +164,8 @@ Two equal angles are not automatically vertically opposite: two 40° angles at d
 
 **Scope:** the angles need not share a vertex. This is an argument about their measures, rather than an assertion about their positions.
 
-<a id="angle-bisector"></a>
+### Angle bisector
+
 > **Definition — angle bisector.** An angle bisector is a ray inside an angle that divides its measure into two equal parts. The optional challenge uses this definition; construction procedures and their justifications come later in C04–C05.
 
 ## 7. Exercises

@@ -7,7 +7,7 @@
 1. **(a) Yes**, assuming the stated chain is simple, closed and encloses an interior; it is a pentagon. **(b) No:** a circle has a curved boundary. **(c) No:** the chain is not closed. **(d) No:** the boundary is not simple. Other texts may discuss self-intersecting polygons separately; our convention excludes them unless explicitly introduced as an extension.
 2. **(a) Hexagon, six vertices. (b) Octagon, eight vertices. (c) Decagon, ten vertices.** In a polygon each side leads to the next vertex, so the two counts agree.
 3. **Sides:** $\overline{PQ}$, $\overline{QR}$, $\overline{RS}$ and $\overline{SP}$. **Diagonals:** $\overline{PR}$ and $\overline{QS}$. Boundary order identifies which vertices are adjacent.
-4. **Equilateral and isosceles.** Three equal lengths satisfy both “three equal” and “at least two equal”. The definitions alone do not establish the triangle's angle measures. It is in fact acute: the later proof in [C03](../../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-equivalence) establishes three 60° angles. That theorem is not yet available when using only F03's definitions; a sketch is not its proof.
+4. **Equilateral and isosceles.** Three equal lengths satisfy both “three equal” and “at least two equal”. The definitions alone do not establish the triangle's angle measures. It is in fact acute: the later proof in [C03](../../chapters/congruence/03-triangle-and-quadrilateral-proofs.md#2-isosceles-results-and-their-converses) establishes three 60° angles. That theorem is not yet available when using only F03's definitions; a sketch is not its proof.
 5. **Isosceles and obtuse.** It has at least two equal side lengths, and its supplied 106° angle is obtuse. It is not equilateral because 8 differs from 5.
 6. **Scalene and right.** The distinct lengths establish scalene; the supplied 90° angle establishes right. The other two given angles are acute.
 7. **Square, rectangle, rhombus, parallelogram, kite, trapezium and quadrilateral.** A square is a rectangle with four equal sides. Its rectangle membership gives parallelogram membership. Together with the equal sides, that gives rhombus and kite membership. Both parallel pairs give at least one parallel pair, hence trapezium membership. All are quadrilaterals. Turning the figure does not change its side lengths, angle measures or pairwise parallelism, so it does not change any defining property.
@@ -26,7 +26,6 @@
 
     For $n=5$, this gives $5\times2/2=5$, matching the list. For $n=3$, it gives zero, as expected for a triangle. The count applies to simple concave as well as convex polygons: it counts pairs of vertices, not only segments contained inside. Distinct endpoint pairs identify distinct segments, even when several segments overlap along a line.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** All side lengths equal **and** all interior angle measures equal.

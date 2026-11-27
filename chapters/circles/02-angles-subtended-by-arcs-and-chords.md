@@ -3,7 +3,7 @@
 [Previous: chords and the centre](01-chords-and-the-centre.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/circles/02-angles-subtended-by-arcs-and-chords.md)
 
 **Place in the book:** Part VIII, circle geometry.  
-**Prerequisites:** [O01's chords and specified arcs](01-chords-and-the-centre.md), [A03's triangle angle theorems](../angles/03-triangle-angle-theorems.md), [C03's isosceles theorem](../congruence/03-triangle-and-quadrilateral-proofs.md), and [S03's hypotenuse-midpoint result](../similarity/03-midpoints-medians-and-right-triangles.md#hypotenuse-median) for the semicircle converse. [K02–K03](../coordinates/03-slope-lines-and-intersections.md) support the coordinate comparison in Worked example 5 and Exercise 21.  
+**Prerequisites:** [O01's chords and specified arcs](01-chords-and-the-centre.md), [A03's triangle angle theorems](../angles/03-triangle-angle-theorems.md), [C03's isosceles theorem](../congruence/03-triangle-and-quadrilateral-proofs.md), and [S03's hypotenuse-midpoint result](../similarity/03-midpoints-medians-and-right-triangles.md#5-the-hypotenuse-midpoint) for the semicircle converse. [K02–K03](../coordinates/03-slope-lines-and-intersections.md) support the coordinate comparison in Worked example 5 and Exercise 21.\
 **You will learn to:** identify the arc intercepted by an angle, prove the centre–circumference relationship in all positions, prove the interior intersecting-chord angle formula, use same-segment and semicircle results, and distinguish a theorem from a test that needs its converse.
 
 **CAPS reference:** centre/circumference and same-side chord-angle theorems have an explicit Grade 11 proof treatment. Our intercepted-arc formulation includes reflex central readings. See the [scoped source notes](../../reference/caps-cross-reference.md#chords-and-circle-angles).
@@ -23,9 +23,9 @@ Suggested sessions: Section 1 for the language, Sections 2–3 for the proof and
 
 > **Definitions — inscribed angle and intercepted arc.** For three distinct circle points A, P, B, the ordinary interior angle ∠APB is an **inscribed angle**, also called an angle at the circumference. Its arms follow chords PA and PB. Its **intercepted arc** is the arc from A to B that does **not** contain P.
 
-The points are non-collinear, since a line meets a circle at at most two points, as established in [O01](01-chords-and-the-centre.md#chord-length-distance). Thus **0° < ∠APB < 180°**. The intercepted arc may be minor, major or semicircular.
+The points are non-collinear, since a line meets a circle at at most two points, as established in [O01](01-chords-and-the-centre.md#3-a-single-relation-connects-radius-chord-and-distance). Thus **0° < ∠APB < 180°**. The intercepted arc may be minor, major or semicircular.
 
-We say the chord or arc **subtends** this angle at P: its endpoints determine the two arms from P. Always identify the vertex. Chord AB subtends ∠APB, not ∠PAB. An angle at O is a **[central angle](../measurement/03-measuring-circles.md#central-angle-sector)**, rather than an inscribed angle.
+We say the chord or arc **subtends** this angle at P: its endpoints determine the two arms from P. Always identify the vertex. Chord AB subtends ∠APB, not ∠PAB. An angle at O is a **[central angle](../measurement/03-measuring-circles.md#4-arcs-and-sectors)**, rather than an inscribed angle.
 
 ![One chord determines a minor arc and a major arc; the inscribed angle uses the arc not containing its vertex.](../../diagrams/circles/02-intercepted-arcs.svg)
 
@@ -37,13 +37,13 @@ Write α (alpha) for the intercepted arc's degree measure and β (beta) for the 
 <a id="arc-measure-notation"></a>
 ### Central, inscribed and inside: distinguish the vertex
 
-Write $m\angle APB$ for the **measure** of the angle, and $m\widehat{AB}$ for the **degree measure of a specified arc**. Read the hat as “arc”; $m$ means “measure”. Two letters alone can be ambiguous because A and B bound two arcs. Add “minor”, “major”, “the arc not containing P”, or a third point: $\widehat{ACB}$ is the arc from A to B **through C**. Arc degree measure is an angle measure, not the arc length in centimetres. The relation to length is explained in [M03](../measurement/03-measuring-circles.md#central-angle-sector).
+Write $m\angle APB$ for the **measure** of the angle, and $m\widehat{AB}$ for the **degree measure of a specified arc**. Read the hat as “arc”; $m$ means “measure”. Two letters alone can be ambiguous because A and B bound two arcs. Add “minor”, “major”, “the arc not containing P”, or a third point: $\widehat{ACB}$ is the arc from A to B **through C**. Arc degree measure is an angle measure, not the arc length in centimetres. The relation to length is explained in [M03](../measurement/03-measuring-circles.md#4-arcs-and-sectors).
 
-A **[central angle](../measurement/03-measuring-circles.md#central-angle-sector)** has its vertex at O and arms along radii. The degree measure of its chosen arc is **defined by the central turn following that arc**. Thus a central turn along a 72° arc measures 72°; a turn following the other arc measures 288°. No halving is involved. Ordinary non-reflex $\angle AOB$ selects the reading at most 180°, so a larger specified turn must be called reflex.
+A **[central angle](../measurement/03-measuring-circles.md#4-arcs-and-sectors)** has its vertex at O and arms along radii. The degree measure of its chosen arc is **defined by the central turn following that arc**. Thus a central turn along a 72° arc measures 72°; a turn following the other arc measures 288°. No halving is involved. Ordinary non-reflex $\angle AOB$ selects the reading at most 180°, so a larger specified turn must be called reflex.
 
-An **[inscribed angle](#inscribed-angle)** has its vertex P **on the circle**, with distinct endpoints A and B. Its intercepted arc excludes P. The claim that its measure is **half** the arc measure requires proof; Section 2 supplies it. For the same 72° minor arc, a vertex on the other arc gives 36°. A vertex on that 72° arc instead intercepts 288° and gives 144°.
+An **[inscribed angle](#1-name-the-endpoints-vertex-and-arc)** has its vertex P **on the circle**, with distinct endpoints A and B. Its intercepted arc excludes P. The claim that its measure is **half** the arc measure requires proof; Section 2 supplies it. For the same 72° minor arc, a vertex on the other arc gives 36°. A vertex on that 72° arc instead intercepts 288° and gives 144°.
 
-An angle with vertex **strictly inside** the circle, away from O in general, is not an inscribed angle. When its arms are parts of intersecting chords, it uses **two opposite intercepted arcs**, as proved in [Section 6](#interior-chord-angle). A central angle is a special inside case, but it has the simpler direct arc convention above. An angle with vertex **outside** the circle uses a different formula, developed after tangents in [O04](04-tangents.md#exterior-circle-angle). These positions are hypotheses, not interchangeable labels.
+An angle with vertex **strictly inside** the circle, away from O in general, is not an inscribed angle. When its arms are parts of intersecting chords, it uses **two opposite intercepted arcs**, as proved in [Section 6](#6-two-chords-intersect-strictly-inside-the-circle). A central angle is a special inside case, but it has the simpler direct arc convention above. An angle with vertex **outside** the circle uses a different formula, developed after tangents in [O04](04-tangents.md#6-two-secants-meet-outside-the-circle). These positions are hypotheses, not interchangeable labels.
 
 <a id="centre-circumference"></a>
 ## 2. Why the angle at the circumference is half the intercepted arc
@@ -124,7 +124,7 @@ Their vertices lie on the same open arc AB, so both angles intercept the other a
 
 P and Q are on the same open arc AB of a known circle. Let ∠APB = (3x + 7)° and ∠AQB = (5x − 19)°. Same-segment equality gives **3x + 7 = 5x − 19**, so **x = 13** and each angle is **46°**. Both measures lie strictly between 0° and 180°. Their common intercepted arc measures **92°**.
 
-Without the information that all four points lie on the circle, the same-segment theorem cannot supply the equation. If instead one is trying to prove that four points are on a circle, a suitable **converse** is needed. [O03 proves that converse separately](03-cyclic-quadrilaterals.md#concyclicity-tests); using this forward theorem to establish its own circle hypothesis would assume the conclusion.
+Without the information that all four points lie on the circle, the same-segment theorem cannot supply the equation. If instead one is trying to prove that four points are on a circle, a suitable **converse** is needed. [O03 proves that converse separately](03-cyclic-quadrilaterals.md#3-prove-the-angle-tests-before-using-them); using this forward theorem to establish its own circle hypothesis would assume the conclusion.
 
 <a id="semicircle-angle"></a>
 ## 5. A diameter gives a right angle — and conversely
@@ -133,7 +133,7 @@ Without the information that all four points lie on the circle, the same-segment
 
 **Forward:** if AB is a diameter and P is any other point on its circle, then **∠APB = 90°**. The intercepted arc AB is a semicircle, so T-O02-01 gives 180°/2. It does not matter on which semicircle P lies.
 
-**Converse:** if APB is a non-degenerate triangle with **∠APB = 90°**, then P lies on the circle with diameter AB. Let M be the midpoint of AB. The [right-triangle midpoint result T-S03-05](../similarity/03-midpoints-medians-and-right-triangles.md#hypotenuse-median) gives **MP = MA = MB = AB/2**. Hence A, P, B all lie on the circle centred at M with radius AB/2, and AB is a diameter. Recall why that earlier result holds: completing a rectangle gives equal diagonals that bisect each other. Its proof did not use circle-angle theorems, so this dependency is not circular.
+**Converse:** if APB is a non-degenerate triangle with **∠APB = 90°**, then P lies on the circle with diameter AB. Let M be the midpoint of AB. The [right-triangle midpoint result T-S03-05](../similarity/03-midpoints-medians-and-right-triangles.md#5-the-hypotenuse-midpoint) gives **MP = MA = MB = AB/2**. Hence A, P, B all lie on the circle centred at M with radius AB/2, and AB is a diameter. Recall why that earlier result holds: completing a rectangle gives equal diagonals that bisect each other. Its proof did not use circle-angle theorems, so this dependency is not circular.
 
 Together these statements identify a locus: **the points P with ∠APB = 90° are exactly the circle with diameter AB, excluding A and B**. At either endpoint the angle has an undefined arm, so the endpoints must be excluded.
 
@@ -169,11 +169,11 @@ $$m\angle APC=\frac{\alpha+\beta}{2}.$$
 
 This is the **arithmetic mean of the two arc measures**. The adjacent angle uses the other two arcs, CB and DA. Do not choose the arcs AB and CD simply because those are the chord names.
 
-**Proof:** join A to D. In triangle APD, ray PC continues side DP beyond P. Thus $\angle APC$ is the [exterior angle of that triangle](../angles/03-triangle-angle-theorems.md#exterior-angle-theorem):
+**Proof:** join A to D. In triangle APD, ray PC continues side DP beyond P. Thus $\angle APC$ is the [exterior angle of that triangle](../angles/03-triangle-angle-theorems.md#theorem-t-a03-02--a-triangle-exterior-angle-equals-the-sum-of-its-remote-interior-angles):
 
 $$m\angle APC=m\angle PAD+m\angle ADP.$$
 
-Since ray AP follows ray AB, $\angle PAD=\angle BAD$. This inscribed angle intercepts arc BD not containing A, of measure $\beta$. Since ray DP follows ray DC, $\angle ADP=\angle ADC$, which intercepts arc AC not containing D, of measure $\alpha$. The proved [inscribed-angle theorem](#centre-circumference) therefore gives
+Since ray AP follows ray AB, $\angle PAD=\angle BAD$. This inscribed angle intercepts arc BD not containing A, of measure $\beta$. Since ray DP follows ray DC, $\angle ADP=\angle ADC$, which intercepts arc AC not containing D, of measure $\alpha$. The proved [inscribed-angle theorem](#2-why-the-angle-at-the-circumference-is-half-the-intercepted-arc) therefore gives
 
 $$m\angle APC=\frac{\beta}{2}+\frac{\alpha}{2}=\frac{\alpha+\beta}{2}.$$
 

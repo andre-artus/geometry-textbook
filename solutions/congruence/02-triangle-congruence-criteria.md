@@ -21,7 +21,6 @@
 15. The given angles are **not included** between AB/AC and DE/DF, so the stated SAS hypothesis is absent. The data have the general **SSA** arrangement. Renaming them AAS does not create a second known angle pair; a new fact would be required.
 16. It uses **SSS itself to obtain a fact needed to prove SSS**, creating a circular argument. Replace that step with **L-C02-01**, the isosceles base-angle lemma already proved from SAS. Apply it only to non-degenerate isosceles triangles, with the endpoint case handled as stated in the proof.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** Equal angles BAC and EDF, at the shared endpoints A and D.

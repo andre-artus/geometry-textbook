@@ -3,10 +3,10 @@
 [Previous: polygon angles](../angles/04-quadrilateral-and-polygon-angles.md) · [Home](../../README.md) · [Notation](../../reference/notation.md) · [Solutions](../../solutions/congruence/01-congruence-and-correspondence.md)
 
 **Place in the book:** Part III, congruence, constructions and geometric proof.  
-**Prerequisites:** [figure classifications](../foundations/03-figures-and-classification.md), [reasoning and implication](../foundations/04-mathematical-statements-and-reasoning.md), and [triangle angle sums](../angles/03-triangle-angle-theorems.md#triangle-angle-sum).  
+**Prerequisites:** [figure classifications](../foundations/03-figures-and-classification.md), [reasoning and implication](../foundations/04-mathematical-statements-and-reasoning.md), and [triangle angle sums](../angles/03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum).\
 **You will learn to:** distinguish congruence from equal measurements, describe elementary rigid motions, read a vertex correspondence and extract only the conclusions that a justified congruence permits.
 
-**CAPS reference:** recognition of congruent figures is specified in Grade 7, with minimum triangle conditions investigated in Grade 9. These are different treatments; see the [source notes](../../reference/caps-cross-reference.md#congruence-treatment).
+**CAPS reference:** recognition of congruent figures is specified in Grade 7, with minimum triangle conditions investigated in Grade 9. These are different treatments; see the [source notes](../../reference/caps-cross-reference.md#congruence-and-trianglequadrilateral-properties).
 
 ## Diagnostic — choose your route
 
@@ -27,18 +27,21 @@
 
 The prime in **P′**, read “P prime”, marks an image point, not a derivative or a length unit.
 
-<a id="midpoint"></a>
+### Midpoint
+
 > **Definition — midpoint.** The midpoint of a segment is the point on it dividing its length into two equal parts. If M is the midpoint of AB, then A, M, B are collinear with M between A and B, and $AM=MB=AB/2$.
 
 Thus a mirror line passes through the midpoint of the joining segment PP′. Reflection can reverse the clockwise order of vertices. That reversal does not stretch the figure and does not prevent congruence.
 
 <a id="perpendicular-bisector"></a>
+### Bisecting a segment and its perpendicular bisector
+
 > **Definitions — bisect; perpendicular bisector.** To bisect a segment is to divide it at its midpoint. A perpendicular bisector of a segment is a line through that midpoint perpendicular to the segment. Thus the mirror line is the perpendicular bisector of PP′ when P is off the mirror. An [angle bisector](../angles/01-angles-at-a-point-and-on-a-line.md#angle-bisector) instead divides an angle into equal measures.
 
 <a id="rigid-motion-foundation"></a>
 ### Accepted movement foundation E-R1
 
-For our elementary Euclidean geometry, we accept that translations, rotations and reflections preserve distances and angle measures. Each can be undone: reverse a translation, reverse a rotation, or reflect again in the same line. A finite sequence of these motions is permitted. The [area model in F06](../foundations/06-area-and-square-units.md#area-foundations) also preserves area under such movements.
+For our elementary Euclidean geometry, we accept that translations, rotations and reflections preserve distances and angle measures. Each can be undone: reverse a translation, reverse a rotation, or reflect again in the same line. A finite sequence of these motions is permitted. The [area model in F06](../foundations/06-area-and-square-units.md#accepted-properties-of-elementary-area) also preserves area under such movements.
 
 A systematic treatment is now supplied in [X01](../transformations/01-isometries.md) and [X02](../transformations/02-composing-transformations.md), after the intervening geometry. These basic movement facts are explicit starting facts here, rather than conclusions drawn from moving one paper cut-out.
 
@@ -64,12 +67,13 @@ Write **$F\cong G$**, read “F is congruent to G”. The figures have the same 
 
 *Figure 1. The original and its reflection fit under a mirror motion; the larger copy has doubled lengths. Labels state the unit lengths; the drawing is schematic and is not a physical measuring scale.*
 
-<a id="invariant"></a>
+### Invariant
+
 > **Definition — invariant.** An invariant is a property unchanged by a specified class of transformations.
 
 Under rigid motions, side lengths and angle measures are invariant. Polygon perimeter is invariant because it sums preserved side lengths; area is invariant by the stated area model. Absolute position is not invariant.
 
-Equal perimeter alone or equal area alone does not prove congruence. Those measurements give only part of the information about a figure. [F06](../foundations/06-area-and-square-units.md#area-versus-perimeter) already provides counterexamples to several such inferences.
+Equal perimeter alone or equal area alone does not prove congruence. Those measurements give only part of the information about a figure. [F06](../foundations/06-area-and-square-units.md#6-area-and-perimeter-do-not-determine-each-other) already provides counterexamples to several such inferences.
 
 ## 3. Congruence can be reversed and combined
 
@@ -141,7 +145,7 @@ This is a conclusion **after** congruence. If an equality is the result you are 
 
 **Solution.** A adjoins lengths 4 and 5, so it matches W. B adjoins 4 and 6, so it matches V. C adjoins 5 and 6, so it matches U. The candidate statement is **$\triangle ABC\cong\triangle WVU$**.
 
-The mapping is consistent with all three side pairs. [C02 proves SSS](02-triangle-congruence-criteria.md#sss), the criterion that turns those side data into a congruence conclusion. This chapter distinguishes identifying that match from establishing a sufficient criterion.
+The mapping is consistent with all three side pairs. [C02 proves SSS](02-triangle-congruence-criteria.md#4-sss-three-corresponding-side-pairs), the criterion that turns those side data into a congruence conclusion. This chapter distinguishes identifying that match from establishing a sufficient criterion.
 
 ### Worked example 4 — an invariant is not a complete test
 

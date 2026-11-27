@@ -1,6 +1,6 @@
 # Greek letters: forms, names and pronunciation
 
-[Home](../README.md) · [Notation guide](notation.md) · [Angle-label convention](notation.md#angle-label-convention)
+[Home](../README.md) · [Notation guide](notation.md) · [Angle-label convention](notation.md#angle-labels-and-degree-symbols)
 
 Use this as a lookup table when a new symbol appears. You do not need to memorise the whole alphabet before studying geometry. Start with the letters a chapter actually uses, and practise saying their names while reading its equations.
 
@@ -83,12 +83,12 @@ These forms do not add letters to the alphabet. In mathematical notation, howeve
 
 | Symbols | Example and meaning |
 | --- | --- |
-| α, β, γ, δ | [A03](../chapters/angles/03-triangle-angle-theorems.md#triangle-angle-sum) labels angle measures, such as $\alpha+\beta+\gamma=180^\circ$. The letters have no appended degree symbol; numerical values do. |
+| α, β, γ, δ | [A03](../chapters/angles/03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum) labels angle measures, such as $\alpha+\beta+\gamma=180^\circ$. The letters have no appended degree symbol; numerical values do. |
 | θ | [T01](../chapters/trigonometry/01-right-triangle-trigonometry.md) uses theta for a chosen acute angle, then defines its trigonometric ratios. |
-| π | [M03](../chapters/measurement/03-measuring-circles.md#pi-circumference) defines pi as the circumference-to-diameter ratio. |
+| π | [M03](../chapters/measurement/03-measuring-circles.md#2-circumference-and-π) defines pi as the circumference-to-diameter ratio. |
 | Δ | [K02](../chapters/coordinates/02-distance-and-midpoint.md) uses capital delta in coordinate changes such as $\Delta x=x_2-x_1$. This is different from a lower-case angle label δ. |
-| Γ | [O05](../chapters/circles/05-products-and-power-of-a-point.md#power-of-a-point) uses capital gamma to name a circle in power notation. |
-| ∑ | [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieri-principle) explains summation in the optional thin-layer argument. |
+| Γ | [O05](../chapters/circles/05-products-and-power-of-a-point.md#4-one-signed-quantity-unifies-the-products) uses capital gamma to name a circle in power notation. |
+| ∑ | [M05](../chapters/measurement/05-cylinders-pyramids-cones-and-spheres.md#cavalieris-principle) explains summation in the optional thin-layer argument. |
 
 Knowing a letter's name helps you read an expression; its **mathematical meaning still comes from the definition in that context**. Upper and lower case can denote different objects, and the same letter can have different meanings in separate chapters.
 

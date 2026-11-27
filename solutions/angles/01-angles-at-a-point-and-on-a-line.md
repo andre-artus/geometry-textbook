@@ -21,7 +21,6 @@
 15. Let the two readings be u and v, with common complement t. Then $u+t=90$ and $v+t=90$. Subtract t to get u = v. This argument concerns measures and does not require the angles to be adjacent or drawn at one vertex.
 16. Because the original angles form a linear pair, **$a+b=180$**. The internal bisectors divide them into half-measures. The angle between the bisectors within the original half-plane consists of one half of each original angle, so its numerical reading is $a/2+b/2=(a+b)/2=90$. Hence the bisectors meet at a right angle. The hypotheses that the bisectors lie inside their respective angles and that the intended turn lies within the original half-plane justify adding exactly those two halves.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 141°, since $180-39=141$.

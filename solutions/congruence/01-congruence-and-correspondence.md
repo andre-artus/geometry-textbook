@@ -21,7 +21,6 @@
 15. **No.** The first order gives PQ = AB = 4 cm and PR = AC = 5 cm. The swapped order would require PR = AB = 4 cm, contradicting PR = 5 cm. A different correspondence must itself be valid; equal repeated parts can sometimes allow several, but it is not automatic.
 16. The first statement gives A ↔ Q, B ↔ R, C ↔ P. The second gives Q ↔ X, R ↔ Y, P ↔ Z. The combined matching is **A ↔ X, B ↔ Y, C ↔ Z**, and transitivity of congruence justifies $\triangle ABC\cong\triangle XYZ$. Swapping Y and Z would require the 4 cm AB to match the 5 cm XZ, so **that swap is invalid because AB and AC have different lengths**.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** RP, because A ↔ R and C ↔ P.

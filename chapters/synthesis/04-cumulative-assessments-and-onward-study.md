@@ -103,7 +103,7 @@ For two non-zero vectors, dot product zero is therefore equivalent to perpendicu
 
 *Figure 3. A zero vector is a separate case, even though its dot product also vanishes.*
 
-**Extension checks V1–V2:** V1. For u = (3, −1), v = (−2, 4), find u + v, 2u and |u|. V2. Show (2, 1) and (−1, 2) are perpendicular. Answers are in the [extension solutions](../../solutions/synthesis/04-cumulative-assessments-and-onward-study.md#extension-checks).
+**Extension checks V1–V2:** V1. For u = (3, −1), v = (−2, 4), find u + v, 2u and |u|. V2. Show (2, 1) and (−1, 2) are perpendicular. Answers are in the [extension solutions](../../solutions/synthesis/04-cumulative-assessments-and-onward-study.md#optional-extension-checks).
 
 <a id="optional-euler"></a>
 ## 7. Optional onward study — Euler's polyhedron relation

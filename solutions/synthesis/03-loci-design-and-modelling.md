@@ -23,7 +23,6 @@
 19. A finite sample leaves unsampled values and does not establish extrema. Supply justified input bounds and an all-input argument such as T05's monotonicity on the relevant acute interval, or analyse the full constrained range by another valid method. State which physical assumptions those bounds cover.
 20. For rectangle area A = xy ≥ 35, (x + y)² = (x − y)² + 4xy ≥ 4A. Its perimeter is at least **4√A**, with equality at a square. Cost is therefore at least **12A + 120√A**, increasing with A > 0. The least rectangle cost occurs at **A = 35**, **x = y = √35 ≈ 5.92 m**, and equals **420 + 120√35 ≈ 1129.93**. Its side is below 7 and 10, so it fits, and its exact cost is below 1130. The optimised circle of equal area costs about **1049.16**, less within these two analysed shape families. No claim about every possible boundary shape has been proved.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **3.5 m.** E2. **No.** E3. **Idealised material volume.** E4. **No.**

@@ -23,7 +23,6 @@
 19. Any sine period T must have sin T = sin 0° = 0, so T is a positive multiple of 180°. An odd multiple would change sin 90° = 1 to −1, and cannot be a period. The smallest even multiple is **360°**, which does preserve every terminal point and hence every sine value.
 20. **2π/3 rad = 120°**. For the arc, θ_rad = 9/6 = **1.5 rad**, equivalent to **270/π degrees ≈ 85.94°**. Use RAD mode for 1.5 as a radian input.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **Negative.** E2. **No.** E3. **180° − α.** E4. **(cos θ, sin θ).**

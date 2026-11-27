@@ -7,7 +7,7 @@
 **You will learn to:** name angles, distinguish an angle from its measure, interpret turns, use a protractor, and describe parallel and perpendicular lines.  
 **You will need:** paper, a straightedge and, for practical measurement, a protractor.
 
-**CAPS reference:** naming the listed angle types is specified in Grade 6; protractor measurement is introduced in Grade 7. These are separate treatments; see the [source notes](../../reference/caps-cross-reference.md#angles-and-shape-vocabulary).
+**CAPS reference:** naming the listed angle types is specified in Grade 6; protractor measurement is introduced in Grade 7. These are separate treatments; see the [source notes](../../reference/caps-cross-reference.md#angle-and-shape-vocabulary).
 
 ## Diagnostic — choose your route
 
@@ -21,7 +21,8 @@
 
 A **[ray](01-points-lines-segments-rays.md#ray)** starts at a point and continues in one direction. Two rays with a common endpoint give two directions from the same position.
 
-<a id="angle"></a>
+### Angle
+
 > **Definition — angle.** An angle is formed by two rays with a common endpoint, together with the turn between them that we intend to consider. The rays are its **arms** or **sides**; their common endpoint is its **vertex**.
 
 The same two directions can bound a smaller turn and a larger turn. An arc, a stated direction or the word *reflex* identifies the intended turn when necessary. A full rotation can return to the starting direction; coincident rays can therefore represent a zero turn or a full turn when the text specifies which.
@@ -56,6 +57,8 @@ The portion of an arm drawn on the page does not determine the measure. Extendin
 > **Definition — degree.** One degree, written $1^\circ$, is one three-hundred-and-sixtieth of a full turn. A full turn is $360^\circ$; a half turn is $180^\circ$; a quarter turn is $90^\circ$.
 
 <a id="angle-types"></a>
+### Types of angle
+
 | Name | Definition in terms of the intended turn |
 | --- | --- |
 | **Zero angle** | Exactly 0°. |
@@ -118,17 +121,22 @@ A protractor gives a measurement with limited precision. A drawn opening that re
 <a id="parallel"></a>
 ## 5. Parallel and perpendicular directions
 
-<a id="plane"></a>
+### Plane
+
 We work in a **plane**: an ideal flat, two-dimensional surface extending without boundary. A page represents a portion of a plane. The qualification matters, because lines in three-dimensional space can fail to meet without being parallel. Plane, like point and line, is a primitive object, introduced here through a description.
+
+### Parallel lines
 
 > **Definition — parallel lines.** Two distinct lines in the same plane are parallel if they never meet, however far they are extended.
 
 Write $\ell\parallel k$: “line ell is parallel to line k”. The letters $\ell$ and $k$ name whole lines, rather than individual points. Matching arrow-shaped marks placed on the lines can indicate parallelism; these marks are different from continuation arrowheads at their drawn ends.
 
 <a id="perpendicular"></a>
+### Perpendicular lines
+
 > **Definition — perpendicular lines.** Two lines are perpendicular if they intersect at a right angle.
 
-Write $\ell\perp k$: “line ell is perpendicular to line k”. A small square at the intersection identifies a right angle. [A01](../angles/01-angles-at-a-point-and-on-a-line.md#perpendicular-crossing) establishes the relationships among the other angles at an intersection.
+Write $\ell\perp k$: “line ell is perpendicular to line k”. A small square at the intersection identifies a right angle. [A01](../angles/01-angles-at-a-point-and-on-a-line.md#corollary-t-a01-04--a-perpendicular-crossing-has-four-right-angles) establishes the relationships among the other angles at an intersection.
 
 ![A pair of parallel lines has matching interior arrow marks; a separate pair of perpendicular lines has a right-angle square.](../../diagrams/foundations/02-line-relations.svg)
 
@@ -137,13 +145,15 @@ Write $\ell\perp k$: “line ell is perpendicular to line k”. A small square a
 For segments or rays, “parallel” or “perpendicular” describes their containing lines. Two short segments that do not touch need not be parallel: their containing lines might meet outside the displayed portions.
 
 <a id="horizontal-vertical"></a>
+### Horizontal and vertical
+
 **Horizontal** means level relative to a chosen reference, such as the page or a physical horizon; **vertical** is perpendicular to that horizontal direction. They describe an orientation. **Parallel** and **perpendicular** describe relationships between lines, so they still make sense after the whole diagram is turned.
 
 ### Worked example 4 — distinguish a fact from an appearance
 
 **Question.** Two sloping segments do not touch on the page. Must they be parallel? If a pair of lines has a right-angle square at their crossing, what can you conclude?
 
-**Solution.** No: the containing lines of the segments could meet when extended. By contrast, the square supplies exact right-angle information, so the crossing lines are **[perpendicular](#perpendicular)** by definition.
+**Solution.** No: the containing lines of the segments could meet when extended. By contrast, the square supplies exact right-angle information, so the crossing lines are **[perpendicular](#perpendicular-lines)** by definition.
 
 **Check:** neither conclusion depends on whether a line happens to be horizontal on the screen.
 

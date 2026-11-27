@@ -23,7 +23,6 @@
 19. **No.** For an equilateral ABC the circumcentre M is equally far from A, B and C. Thus AM = BM = CM, but each vertex angle is 60°. M lies off AB. Equality of three radii alone is not the hypotenuse-midpoint condition.
 20. In ABC, EF ∥ AC and EF = AC/2. In ADC, HG ∥ AC and HG = AC/2. Similarly EH ∥ BD and FG ∥ BD by triangles ABD and BCD. Convexity places the four midpoints in the boundary order E–F–G–H, so the quadrilateral has two pairs of parallel opposite sides and is a **parallelogram**. If AC ⟂ BD, adjacent sides EF and FG are perpendicular. A parallelogram with a right angle is a **rectangle** by C03. This argument makes no area assertion.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **9 cm**, half the third side.  

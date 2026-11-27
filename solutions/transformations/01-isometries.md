@@ -23,7 +23,6 @@
 19. First, one matching side does not establish that all distances and angles fit one rigid motion. Second, even a valid congruence need not be a translation: reflection or rotation could produce it. A translation requires the same displacement **in length and direction** for every corresponding point.
 20. A median joins a vertex to a side midpoint. The image preserves the joining segment, incidence, betweenness and equal half-lengths, so it joins the image vertex to the image side's midpoint. An altitude lies on the line through a vertex perpendicular to the opposite side line; incidence and perpendicularity persist, including when its foot is exterior. Since the three median images are the image triangle's three medians and incidence is preserved, f(G) lies on all three. S03's unique centroid theorem therefore makes **f(G) the image triangle's centroid**.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **Exactly the points on ℓ.**  

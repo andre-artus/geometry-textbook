@@ -25,7 +25,6 @@
 21. If the four are concyclic and P, Q lie on opposite sides, their angles total 180. If both are β, 2β = 180 and **β = 90°**. Conversely, if both angles are 90°, each vertex lies on the diameter-AB circle by the semicircle converse, so the four points are concyclic. Both directions are proved.
 22. The first equality views common chord **BC** from A and D. In a convex quadrilateral, the two vertices not on a side lie on the same side of that side's line, so T-O03-02 applies. The second equality views chord **BA** from C and D; those two vertices likewise lie on the same side of line BA. Either equality establishes cyclicity. **AC need not be a diameter.** For example, take four circle points at central positions 0°, 70°, 150°, 240° in that order. Both equalities hold by the forward same-segment theorem, but A and C differ by 150°, not 180°, so AC is not a diameter.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **61°**.  

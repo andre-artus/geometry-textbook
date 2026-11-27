@@ -3,14 +3,14 @@
 [Previous: cyclic quadrilaterals](03-cyclic-quadrilaterals.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/circles/04-tangents.md)
 
 **Place in the book:** Part VIII, circle geometry.  
-**Prerequisites:** [O01's centre distances](01-chords-and-the-centre.md#chord-length-distance), [O02's circle angles](02-angles-subtended-by-arcs-and-chords.md), [O03's cyclic results](03-cyclic-quadrilaterals.md), [C02's RHS criterion](../congruence/02-triangle-congruence-criteria.md#rhs), [M02's Pythagoras](../measurement/02-pythagoras-and-its-converse.md), and [C04's circle-intersection foundation](../congruence/04-straightedge-and-compass-constructions.md#construction-foundations).  
+**Prerequisites:** [O01's centre distances](01-chords-and-the-centre.md#3-a-single-relation-connects-radius-chord-and-distance), [O02's circle angles](02-angles-subtended-by-arcs-and-chords.md), [O03's cyclic results](03-cyclic-quadrilaterals.md), [C02's RHS criterion](../congruence/02-triangle-congruence-criteria.md#6-rhs-a-right-angle-condition-removes-a-particular-ssa-ambiguity), [M02's Pythagoras](../measurement/02-pythagoras-and-its-converse.md), and [C04's circle-intersection foundation](../congruence/04-straightedge-and-compass-constructions.md#2-state-the-existence-facts-we-use).\
 **You will learn to:** prove and apply tangent tests, construct the two tangents from an external point, distinguish tangent lengths from radii, use the tangent–chord theorem and its converse with the intended ray and side, and prove exterior half-difference formulas for two secants, a tangent/secant pair and two tangents.
 
 **CAPS reference:** Grade 11 accepts radius–tangent perpendicularity as a starting fact for circle geometry and specifies proofs of equal tangents and the tangent–chord theorem, with applicable converses used in problems. This book proves perpendicularity too. See the [source notes](../../reference/caps-cross-reference.md#cyclic-figures-and-tangents). The added arc-angle toolkit is not separately assigned a first-introduction grade here.
 
 The geometric proof of perpendicularity repeats K04’s distance argument so this topic route does not require analytic geometry.
 
-Suggested sessions: Sections 1–3 for tangency and constructions; Sections 4–5 for tangent–chord proofs; Sections 6–9 for exterior angles and the complete [circle-angle toolkit](#circle-angle-toolkit).
+Suggested sessions: Sections 1–3 for tangency and constructions; Sections 4–5 for tangent–chord proofs; Sections 6–9 for exterior angles and the complete [circle-angle toolkit](#9-choose-the-rule-from-the-vertex-and-arms).
 
 ## Diagnostic — choose your route
 
@@ -23,7 +23,7 @@ Suggested sessions: Sections 1–3 for tangency and constructions; Sections 4–
 <a id="radius-tangent"></a>
 ## 1. Tangency is an intersection condition
 
-**Recall — [tangent and point of contact](../coordinates/04-circle-equations.md#tangent-secant).** A tangent is a complete line meeting a positive-radius circle in exactly one point, its point of contact. A secant meets it in two distinct points. A short drawn segment that appears to touch the circle does not establish this all-line condition.
+**Recall — [tangent and point of contact](../coordinates/04-circle-equations.md#5-tangency-is-one-point-contact-with-a-proved-radius-test).** A tangent is a complete line meeting a positive-radius circle in exactly one point, its point of contact. A secant meets it in two distinct points. A short drawn segment that appears to touch the circle does not establish this all-line condition.
 
 ### Theorem T-O04-01 — radius–tangent perpendicularity and converse
 
@@ -35,7 +35,7 @@ $$HX^2=r^2-d^2.$$
 
 If d < r there are two positions, one on each side of H; if d = r there is just H; if d > r there is no position. Therefore a tangent has **d = r** and its only contact is H, making OA perpendicular to ℓ. Conversely, if ℓ is perpendicular to OA at A, its foot is A and d = r, so A is its only circle point. The unique perpendicular to OA through A is the unique tangent.
 
-This proves both directions, including the centre-on-line case d = 0, which is a diameter secant rather than a tangent. [K04](../coordinates/04-circle-equations.md#tangent-secant) gave this same geometric classification before deriving tangent equations.
+This proves both directions, including the centre-on-line case d = 0, which is a diameter secant rather than a tangent. [K04](../coordinates/04-circle-equations.md#5-tangency-is-one-point-contact-with-a-proved-radius-test) gave this same geometric classification before deriving tangent equations.
 
 ![A radius meets a tangent at a right angle; all other points on the tangent are farther from the centre.](../../diagrams/circles/04-radius-tangent.svg)
 
@@ -48,13 +48,13 @@ OA = 7 cm and A is on the circle. A line through A perpendicular to OA is tangen
 <a id="external-tangent-construction"></a>
 ## 2. Construct all tangents from an external point
 
-Let P be outside the circle, so OP > r. A tangent contact A must satisfy OA ⟂ PA. Thus ∠OAP = 90°, placing A on the circle with diameter OP by the [semicircle converse](02-angles-subtended-by-arcs-and-chords.md#semicircle-angle). It must also lie on the original circle.
+Let P be outside the circle, so OP > r. A tangent contact A must satisfy OA ⟂ PA. Thus ∠OAP = 90°, placing A on the circle with diameter OP by the [semicircle converse](02-angles-subtended-by-arcs-and-chords.md#5-a-diameter-gives-a-right-angle--and-conversely). It must also lie on the original circle.
 
 ### Theorem T-O04-02 — tangent count and exact construction
 
 **From an external point there are exactly two tangents to a circle.** Construct M, the midpoint of OP, and the auxiliary circle centred at M with radius R = OP/2. Its intersections A and B with the original circle give the two tangent lines PA and PB.
 
-**Existence:** the centres O and M are R apart. Since 0 < r < OP = 2R, the strict inequalities **|R − r| < R < R + r** hold. The accepted [two-circle intersection classification E-CX1](../congruence/04-straightedge-and-compass-constructions.md#construction-foundations) therefore gives exactly two intersections A, B, on opposite sides of OP.
+**Existence:** the centres O and M are R apart. Since 0 < r < OP = 2R, the strict inequalities **|R − r| < R < R + r** hold. The accepted [two-circle intersection classification E-CX1](../congruence/04-straightedge-and-compass-constructions.md#2-state-the-existence-facts-we-use) therefore gives exactly two intersections A, B, on opposite sides of OP.
 
 **Correctness:** each intersection lies on the circle with diameter OP, so OAP and OBP have right angles at A and B. T-O04-01 makes PA and PB tangents to the original circle. Their contacts differ, hence their tangent lines differ: one line cannot be tangent at two different points.
 
@@ -118,7 +118,7 @@ If C is on the opposite side of AB from D, use the other tangent ray AV. Its ang
 
 ### Worked example 4 — use the circle point on the specified side
 
-AT is tangent at A, ∠TAB = 37°, and C is a circle point opposite T across AB, in the **[alternate segment](#tangent-chord)**. Then **∠ACB = 37°**. A circle point D on T's side of AB gives **∠ADB = 143°**, since the two intercepted-arc angles are supplementary. Reversing the tangent ray also changes its angle with AB from 37° to 143°.
+AT is tangent at A, ∠TAB = 37°, and C is a circle point opposite T across AB, in the **[alternate segment](#4-the-tangentchord-theorem-choose-the-ray)**. Then **∠ACB = 37°**. A circle point D on T's side of AB gives **∠ADB = 143°**, since the two intercepted-arc angles are supplementary. Reversing the tangent ray also changes its angle with AB from 37° to 143°.
 
 
 <a id="tangent-chord-arc"></a>
@@ -128,7 +128,7 @@ In T-O04-04 choose C in the alternate segment, opposite T across AB. The tangent
 
 $$m\angle TAB=\frac12m\bigl(\text{arc AB not containing C}\bigr).$$
 
-This proves the arc form by combining the tangent–chord and [inscribed-angle](02-angles-subtended-by-arcs-and-chords.md#centre-circumference) theorems. The chosen tangent ray matters. If the angle is 135°, its corresponding arc is the **major 270° arc**, not the minor 90° arc. The other tangent ray gives 45° and uses that other arc. A tangent–chord angle has its vertex **on** the circle, but is not an inscribed angle: one arm is tangent rather than a chord.
+This proves the arc form by combining the tangent–chord and [inscribed-angle](02-angles-subtended-by-arcs-and-chords.md#2-why-the-angle-at-the-circumference-is-half-the-intercepted-arc) theorems. The chosen tangent ray matters. If the angle is 135°, its corresponding arc is the **major 270° arc**, not the minor 90° arc. The other tangent ray gives 45° and uses that other arc. A tangent–chord angle has its vertex **on** the circle, but is not an inscribed angle: one arm is tangent rather than a chord.
 
 <a id="tangent-chord-converse"></a>
 ## 5. An angle test for tangency
@@ -137,7 +137,7 @@ This proves the arc form by combining the tangent–chord and [inscribed-angle](
 
 **Let A, B, C be distinct points on a known circle. A line through A contains a ray AT with T and C on opposite sides of line AB. If ∠TAB = ∠ACB, then the line AT is tangent to the circle at A.**
 
-Construct the unique actual tangent at A by T-O04-01. Its ray AU on the side of AB opposite C has **∠UAB = ∠ACB**, by the forward tangent–chord theorem. Thus AT and AU lie in the same specified half-plane and make the same opening with AB. The [unique-ray placement fact](../congruence/01-congruence-and-correspondence.md#placement-facts) makes them the same ray. Their complete lines coincide, proving tangency.
+Construct the unique actual tangent at A by T-O04-01. Its ray AU on the side of AB opposite C has **∠UAB = ∠ACB**, by the forward tangent–chord theorem. Thus AT and AU lie in the same specified half-plane and make the same opening with AB. The [unique-ray placement fact](../congruence/01-congruence-and-correspondence.md#elementary-placement-facts-used-in-congruence-proofs) makes them the same ray. Their complete lines coincide, proving tangency.
 
 The proof uses an existing tangent and a uniqueness argument. It does not assume that the candidate line is tangent. The side condition distinguishes the candidate ray from a second ray with the same undirected angle reading on the other side of AB.
 
@@ -159,7 +159,7 @@ A, B, C lie on a circle. Ray AT is opposite C across AB, and ∠TAB = ∠ACB = 4
 
 > **Definition — exterior circle angle.** Here an exterior circle angle has its vertex P strictly outside the circle, with both chosen rays directed **from P toward the circle**, along secants or tangents. Use the ordinary opening strictly between 0° and 180°. Reversing just one ray gives its supplement and changes the angle being discussed.
 
-This is different from an **exterior angle of a polygon**, formed by extending one side at a polygon vertex. In particular, [O03's cyclic-quadrilateral exterior angle](03-cyclic-quadrilaterals.md#cyclic-angle-theorems) has its vertex on the circle and equals its opposite interior angle. Do not apply the outside-circle half-difference rule merely because a question uses the word “exterior”.
+This is different from an **exterior angle of a polygon**, formed by extending one side at a polygon vertex. In particular, [O03's cyclic-quadrilateral exterior angle](03-cyclic-quadrilaterals.md#2-opposite-angles-and-an-exterior-angle) has its vertex on the circle and equals its opposite interior angle. Do not apply the outside-circle half-difference rule merely because a question uses the word “exterior”.
 
 <a id="two-secant-angle"></a>
 ### Theorem T-O04-07 — two-secant exterior angle
@@ -220,7 +220,7 @@ From external P let PT and PU be the two distinct tangent segments. Write $\beta
 
 $$m\angle TPU=\frac{\alpha-\beta}{2}=180^\circ-\beta.$$
 
-**Proof:** the radii OT and OU are perpendicular to their tangent lines. The ordinary central angle $\angle TOU$ has measure $\beta$. In convex quadrilateral OTPU, its two contact angles are 90°, so the quadrilateral angle sum gives $m\angle TPU+\beta=180^\circ$, as already established in [Section 3](#equal-tangents). Since the arcs complete the circle, $\alpha+\beta=360^\circ$. Substituting gives
+**Proof:** the radii OT and OU are perpendicular to their tangent lines. The ordinary central angle $\angle TOU$ has measure $\beta$. In convex quadrilateral OTPU, its two contact angles are 90°, so the quadrilateral angle sum gives $m\angle TPU+\beta=180^\circ$, as already established in [Section 3](#3-two-tangents-give-congruent-right-triangles). Since the arcs complete the circle, $\alpha+\beta=360^\circ$. Substituting gives
 
 $$180^\circ-\beta=\frac{360^\circ-2\beta}{2}=\frac{\alpha-\beta}{2}.$$
 
@@ -241,13 +241,13 @@ All arc measures in the table are **degrees**, with the arcs specified by their 
 
 | Configuration | Correct arc statement | Reason |
 | --- | --- | --- |
-| Central turn at O | Same degree measure as its chosen arc | [Central arc convention](02-angles-subtended-by-arcs-and-chords.md#arc-measure-notation); choose reflex when needed |
-| Inscribed, vertex on circle, two chord arms | Half the arc not containing the vertex | [T-O02-01](02-angles-subtended-by-arcs-and-chords.md#centre-circumference) |
-| Tangent–chord, vertex at contact | Half the corresponding arc, chosen by the tangent ray | [T-O04-06](#tangent-chord-arc) |
-| Two chords cross strictly inside | Half the **sum** of the selected angle's arc and its vertical opposite's arc | [T-O02-04](02-angles-subtended-by-arcs-and-chords.md#interior-chord-angle) |
-| Two secants, vertex outside | Half the **far minus near** arc difference | [T-O04-07](#two-secant-angle) |
-| Tangent and secant, vertex outside | Half the **far minus near** arc difference | [T-O04-08](#tangent-secant-angle) |
-| Two tangents, vertex outside | Half the major-minus-minor contact arc difference; also 180° minus the minor arc | [T-O04-09](#two-tangent-angle) |
+| Central turn at O | Same degree measure as its chosen arc | [Central arc convention](02-angles-subtended-by-arcs-and-chords.md#central-inscribed-and-inside-distinguish-the-vertex); choose reflex when needed |
+| Inscribed, vertex on circle, two chord arms | Half the arc not containing the vertex | [T-O02-01](02-angles-subtended-by-arcs-and-chords.md#2-why-the-angle-at-the-circumference-is-half-the-intercepted-arc) |
+| Tangent–chord, vertex at contact | Half the corresponding arc, chosen by the tangent ray | [T-O04-06](#theorem-t-o04-06--tangentchord-angle-as-half-an-intercepted-arc) |
+| Two chords cross strictly inside | Half the **sum** of the selected angle's arc and its vertical opposite's arc | [T-O02-04](02-angles-subtended-by-arcs-and-chords.md#6-two-chords-intersect-strictly-inside-the-circle) |
+| Two secants, vertex outside | Half the **far minus near** arc difference | [T-O04-07](#theorem-t-o04-07--two-secant-exterior-angle) |
+| Tangent and secant, vertex outside | Half the **far minus near** arc difference | [T-O04-08](#7-one-tangent-and-one-secant-meet-outside) |
+| Two tangents, vertex outside | Half the major-minus-minor contact arc difference; also 180° minus the minor arc | [T-O04-09](#8-two-tangents-the-half-difference-and-supplementary-forms) |
 
 Start by naming the vertex. Identify which rays actually form the requested angle, mark the contacts/intersections, and only then select the arc measures. A neighbouring or supplementary angle may use a different pair of arcs or a different expression.
 

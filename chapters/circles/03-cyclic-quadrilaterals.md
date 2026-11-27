@@ -3,7 +3,7 @@
 [Previous: circle angles](02-angles-subtended-by-arcs-and-chords.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/circles/03-cyclic-quadrilaterals.md)
 
 **Place in the book:** Part VIII, circle geometry.  
-**Prerequisites:** [O02's intercepted-arc and same-segment results](02-angles-subtended-by-arcs-and-chords.md), [A04's quadrilateral angles](../angles/04-quadrilateral-and-polygon-angles.md), [C02's congruence criteria](../congruence/02-triangle-congruence-criteria.md), [C05's unique circumcircle](../congruence/05-why-constructions-work-and-loci.md#circumcentre), and [F04's implication and converse](../foundations/04-mathematical-statements-and-reasoning.md#converse). Reflection preserves distances and angles by [C01's movement foundation](../congruence/01-congruence-and-correspondence.md#rigid-motion-foundation).  
+**Prerequisites:** [O02's intercepted-arc and same-segment results](02-angles-subtended-by-arcs-and-chords.md), [A04's quadrilateral angles](../angles/04-quadrilateral-and-polygon-angles.md), [C02's congruence criteria](../congruence/02-triangle-congruence-criteria.md), [C05's unique circumcircle](../congruence/05-why-constructions-work-and-loci.md#10-equal-distances-from-three-non-collinear-points), and [F04's implication and converse](../foundations/04-mathematical-statements-and-reasoning.md#converse). Reflection preserves distances and angles by [C01's movement foundation](../congruence/01-congruence-and-correspondence.md#accepted-movement-foundation-e-r1).\
 **You will learn to:** prove opposite-angle and exterior-angle relationships, establish that points lie on one circle from angle data, and apply each result in the correct direction.
 
 **CAPS reference:** the cyclic opposite-angle theorem has a Grade 11 proof treatment; applicable converses are used in problems. The proof route below is the book's presentation. See the [source notes](../../reference/caps-cross-reference.md#cyclic-figures-and-tangents).
@@ -36,9 +36,9 @@ Write ABCD for the boundary order. Its opposite angle pairs are ∠DAB with ∠B
 
 ### Theorem T-O03-01 — cyclic opposite and exterior angles
 
-**Opposite angles of a [cyclic quadrilateral](#cyclic) are supplementary.** In ABCD, ∠ABC intercepts the arc AC through D, while ∠ADC intercepts the arc AC through B. These two arcs complete 360°. By [T-O02-01](02-angles-subtended-by-arcs-and-chords.md#centre-circumference), their half-measures therefore total **180°**. The same reasoning using diagonal BD proves the other opposite pair is supplementary.
+**Opposite angles of a [cyclic quadrilateral](#1-one-circle-through-all-four-vertices) are supplementary.** In ABCD, ∠ABC intercepts the arc AC through D, while ∠ADC intercepts the arc AC through B. These two arcs complete 360°. By [T-O02-01](02-angles-subtended-by-arcs-and-chords.md#2-why-the-angle-at-the-circumference-is-half-the-intercepted-arc), their half-measures therefore total **180°**. The same reasoning using diagonal BD proves the other opposite pair is supplementary.
 
-**An exterior angle formed by extending a side equals the opposite interior angle.** Extend AB beyond B to E. The [linear-pair sum](../angles/01-angles-at-a-point-and-on-a-line.md#straight-line-sum) gives ∠EBC = 180° − ∠ABC. The opposite-angle result gives ∠ADC = 180° − ∠ABC too. Hence **∠EBC = ∠ADC**.
+**An exterior angle formed by extending a side equals the opposite interior angle.** Extend AB beyond B to E. The [linear-pair sum](../angles/01-angles-at-a-point-and-on-a-line.md#3-straight-line-sums) gives ∠EBC = 180° − ∠ABC. The opposite-angle result gives ∠ADC = 180° − ∠ABC too. Hence **∠EBC = ∠ADC**.
 
 ![An extended side of a cyclic quadrilateral gives an exterior angle equal to the opposite interior angle.](../../diagrams/circles/03-exterior-angle.svg)
 
@@ -59,7 +59,7 @@ We want to start with four points and establish a common circle. Their two trian
 
 Let APB and AQB be non-degenerate triangles sharing AB. Write β = ∠APB and γ = ∠AQB. **If β = γ or β + γ = 180°, their circumcircles have equal radii.**
 
-If either angle is 90°, the stated condition makes both 90°. [T-O02-03](02-angles-subtended-by-arcs-and-chords.md#semicircle-angle) places each triangle on the circle with diameter AB, so their circumcircles are already the same.
+If either angle is 90°, the stated condition makes both 90°. [T-O02-03](02-angles-subtended-by-arcs-and-chords.md#5-a-diameter-gives-a-right-angle--and-conversely) places each triangle on the circle with diameter AB, so their circumcircles are already the same.
 
 Otherwise, the minor central angle for chord AB is **2β when β < 90°**, or **360° − 2β when β > 90°**, by the intercepted-arc theorem. Equal or supplementary β and γ give the same minor central reading θ, strictly between 0° and 180°. If the circumcentres are O and N, triangles OAB and NAB are non-degenerate isosceles triangles. Both have base angles **(180° − θ)/2** and the same base AB. **ASA** makes them congruent, giving OA = NA: equal circumradii. This proves the lemma directly in the main route; it does not rely on an optional exercise.
 
@@ -110,7 +110,7 @@ A convex quadrilateral has boundary angles **72°, 105°, 108°, 75°**. Its opp
 
 ### Theorem T-O03-04 — a parallelogram is cyclic exactly when it is a rectangle
 
-In a cyclic parallelogram, opposite angles are equal by [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-properties) and supplementary by T-O03-01. Each is therefore 90°, making a rectangle. Conversely, a rectangle has opposite angles 90° + 90° = 180°, so T-O03-03 makes it cyclic.
+In a cyclic parallelogram, opposite angles are equal by [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#theorem-t-c03-03--parallelogram-opposite-sides-and-angles-are-equal-adjacent-angles-are-supplementary) and supplementary by T-O03-01. Each is therefore 90°, making a rectangle. Conversely, a rectangle has opposite angles 90° + 90° = 180°, so T-O03-03 makes it cyclic.
 
 A rhombus is a parallelogram too. Consequently **a rhombus is cyclic exactly when it is a square**: a cyclic rhombus must also be a rectangle, and a square is a cyclic rectangle. “All four sides are equal” alone does not establish a circle.
 

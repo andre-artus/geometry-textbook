@@ -15,7 +15,7 @@ Give a short diagnostic suited to an older reader. Supply answers, specific revi
 
 ## The new idea
 
-Motivate the idea. Introduce vocabulary with a highlighted definition or primitive description and a stable anchor. Explain its notation in words. Link an SVG diagram and provide a caption that states whether it is to scale.
+Motivate the idea. Introduce vocabulary with a highlighted definition or primitive description and a descriptive Markdown heading for a portable link target. Explain its notation in words. Link an SVG diagram and provide a caption that states whether it is to scale.
 
 ## Worked examples
 

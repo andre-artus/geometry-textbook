@@ -42,7 +42,6 @@ Try each question before reading its solution. A correct explanation can use dif
 
     **Generalisation:** there are $n$ choices for a first point and $n-1$ choices for a different second point. Multiplying gives $n(n-1)$ ordered choices. Each segment is counted twice, once in each direction, so dividing by 2 gives $n(n-1)/2$ segments. Here $n$ denotes the number of distinct points; adjacent factors mean multiplication. For four points, the formula gives $4\times3/2=6$, matching the list. This argument also explains why collinearity does not change the count.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** A line. It continues without end in both directions.

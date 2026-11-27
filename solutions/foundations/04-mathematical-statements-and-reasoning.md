@@ -22,9 +22,8 @@
 
     **Reverse:** let the quadrilateral be both a rectangle and a rhombus. Its rhombus membership supplies four equal side lengths. Together with its rectangle membership, that meets the definition of a square. Hence it is a square.
 
-    Both directions use only the stated definitions, with no particular side length, orientation or special drawing. A diagram may help organise the argument, but it is not needed as a premise. The forward direction also appears as [Theorem T-F04-01](../../chapters/foundations/04-mathematical-statements-and-reasoning.md#square-is-rhombus).
+    Both directions use only the stated definitions, with no particular side length, orientation or special drawing. A diagram may help organise the argument, but it is not needed as a premise. The forward direction also appears as [Theorem T-F04-01](../../chapters/foundations/04-mathematical-statements-and-reasoning.md#theorem-t-f04-01--every-square-is-a-rhombus).
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** $Q\Rightarrow P$: if Q, then P.

@@ -3,10 +3,10 @@
 [Previous: symmetry, patterns and tessellations](../transformations/04-symmetry-patterns-and-tessellations.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/coordinates/01-the-cartesian-plane.md)
 
 **Place in the book:** Part VII, coordinates and analytic geometry.  
-**Prerequisites:** [F01's points and lines](../foundations/01-points-lines-segments-rays.md), [F05's units and ruler positions](../foundations/05-length-and-perimeter.md), [F06's rectangle measures](../foundations/06-area-and-square-units.md), and [C05's unique perpendicular feet](../congruence/05-why-constructions-work-and-loci.md). The signed-number bridge below is self-contained; [X02](../transformations/02-composing-transformations.md#signed-displacements-turns) already used its one-dimensional idea.  
+**Prerequisites:** [F01's points and lines](../foundations/01-points-lines-segments-rays.md), [F05's units and ruler positions](../foundations/05-length-and-perimeter.md), [F06's rectangle measures](../foundations/06-area-and-square-units.md), and [C05's unique perpendicular feet](../congruence/05-why-constructions-work-and-loci.md). The signed-number bridge below is self-contained; [X02](../transformations/02-composing-transformations.md#3-a-short-bridge-signed-positions-and-turns) already used its one-dimensional idea.\
 **You will learn to:** locate points with ordered pairs, interpret signs and quadrants, connect coordinates to perpendicular distances, and check a drawing's unit scales before drawing geometric conclusions.
 
-**CAPS reference:** plotting/reading ordered pairs and quadrants is specified in the Grade 8 coordinate-transformation treatment; this is not a claim that every earlier graph or grid activity begins there. See the [scoped source notes](../../reference/caps-cross-reference.md#coordinates-distance-midpoint).
+**CAPS reference:** plotting/reading ordered pairs and quadrants is specified in the Grade 8 coordinate-transformation treatment; this is not a claim that every earlier graph or grid activity begins there. See the [scoped source notes](../../reference/caps-cross-reference.md#coordinates-distance-and-midpoint).
 
 ## Diagnostic — choose your route
 
@@ -27,7 +27,8 @@ $$-3+7=4,\qquad 2-(-5)=2+5=7,\qquad -2-3=-5.$$
 
 Here −5 can mean a signed position; the minus in 2 − (−5) is the subtraction operation. Parentheses keep those roles visible. Negating twice restores a value: −(−s) = s.
 
-<a id="absolute-value"></a>
+### Absolute value
+
 > **Definition — absolute value.** The absolute value |s| is the non-negative distance of the number s from zero. Thus |−5| = 5, |5| = 5 and |0| = 0. The vertical bars here denote absolute value, not parallel lines.
 
 Moving from position a to position b has **signed change b − a**, but the segment length is **|b − a|**. From −4 to 3 the change and distance are both 7; in reverse, the change is −7 and the distance is still 7. The distance formula on a ruler follows by length addition when the endpoints straddle zero, or subtraction when they are on one side.
@@ -46,6 +47,8 @@ For later square calculations, recall that a negative times a negative is positi
 The drawn axes continue indefinitely; the page shows only part of each. A grid supplies useful parallels, but its printed lines are not extra geometric objects required for a point to exist. We use the ideal real-length rulers from the earlier measurement and placement model: every real coordinate has a unique signed position, including values between the displayed ticks.
 
 <a id="ordered-pair"></a>
+### Ordered pairs and coordinates
+
 > **Definitions — ordered pair and coordinates.** A point P is written **P(x, y)**. Its first coordinate x is the signed horizontal position of its perpendicular projection onto the x-axis; its second coordinate y is the signed vertical position of its projection onto the y-axis. The ordered pair (x, y) records those values in that order. The names **abscissa** and **ordinate** mean the first and second coordinates, respectively.
 
 The coordinates are numerical values in the declared unit. If one unit is a metre, P(−3, 2) means 3 m left and 2 m up from O. It does not mean that OP = −3 m or OP = 2 m.
@@ -56,7 +59,7 @@ This book separates coordinates with a comma and uses a decimal point: **P(1.5, 
 
 Given real numbers a and b, mark a on the x-axis and b on the y-axis. Through the first mark draw a line parallel to the y-axis, and through the second a line parallel to the x-axis. They are perpendicular, so they meet in one point P. That point has coordinates (a, b). When a or b is zero, one of these lines is an axis itself; the construction still works.
 
-Conversely, each point has unique perpendicular feet on the two axes by [C05](../congruence/05-why-constructions-work-and-loci.md#perpendicular-proof). Its two signed ruler readings are therefore unique. If two points had the same pair, both would lie at the same intersection of the same two lines, so they would be one point. Thus the coordinate description is both an existence rule and a uniqueness rule, not just a naming convention for a finite grid.
+Conversely, each point has unique perpendicular feet on the two axes by [C05](../congruence/05-why-constructions-work-and-loci.md#4-prove-the-perpendicular-procedures-and-uniqueness-of-a-foot). Its two signed ruler readings are therefore unique. If two points had the same pair, both would lie at the same intersection of the same two lines, so they would be one point. Thus the coordinate description is both an existence rule and a uniqueness rule, not just a naming convention for a finite grid.
 
 ![A Cartesian grid marks points in all four quadrants, points on each axis and the origin, with perpendicular guides for P at three comma two.](../../diagrams/coordinates/01-cartesian-plane.svg)
 
@@ -110,9 +113,11 @@ Take A(−3, −2), B(2, −2), C(2, 1), D(−3, 1) in boundary order. AB and CD
 <a id="coordinate-conditions"></a>
 ## 5. A coordinate condition describes a whole set
 
-The condition **x = −2** allows every real y, so its points form the vertical line through (−2, 0). The condition **y = 3** allows every real x, forming the horizontal line through (0, 3). Meeting both conditions leaves exactly **(−2, 3)**. These are elementary examples of a **[locus](../congruence/05-why-constructions-work-and-loci.md#locus)**, a set specified by a condition. General line equations come in K03.
+The condition **x = −2** allows every real y, so its points form the vertical line through (−2, 0). The condition **y = 3** allows every real x, forming the horizontal line through (0, 3). Meeting both conditions leaves exactly **(−2, 3)**. These are elementary examples of a **[locus](../congruence/05-why-constructions-work-and-loci.md#7-a-locus-is-the-complete-set-of-solutions)**, a set specified by a condition. General line equations come in K03.
 
 <a id="coordinate-graph"></a>
+### Graph of a coordinate condition
+
 > **Definition — graph of a coordinate condition.** Its graph is the complete set of points whose coordinates satisfy the condition.
 
 Plotting five points with x = −2 does not reduce the full graph to those five points; the condition supplies the unplotted points too.

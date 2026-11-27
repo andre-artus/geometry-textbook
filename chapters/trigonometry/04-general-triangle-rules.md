@@ -2,10 +2,10 @@
 
 [Previous: identities](03-exact-values-and-identities.md) · [Home](../../README.md) · [Solutions](../../solutions/trigonometry/04-general-triangle-rules.md)
 
-**Place:** Part IX. **Prerequisites:** [T03 identities and exact values](03-exact-values-and-identities.md), [M01 triangle area](../measurement/01-area-by-rearrangement.md), [K02 distance](../coordinates/02-distance-and-midpoint.md), and [triangle existence conditions](../congruence/05-why-constructions-work-and-loci.md#triangle-existence).  
+**Place:** Part IX. **Prerequisites:** [T03 identities and exact values](03-exact-values-and-identities.md), [M01 triangle area](../measurement/01-area-by-rearrangement.md), [K02 distance](../coordinates/02-distance-and-midpoint.md), and [triangle existence conditions](../congruence/05-why-constructions-work-and-loci.md#5-existence-and-uniqueness-for-triangle-constructions).\
 **Goals:** prove the area, cosine and sine rules; select a rule from the actual data; count SSA solutions rather than trusting one inverse reading.
 
-**CAPS reference:** sine, cosine and area rules with proofs have a Grade 11 treatment; see the [notes](../../reference/caps-cross-reference.md#trigonometry-treatment).
+**CAPS reference:** sine, cosine and area rules with proofs have a Grade 11 treatment; see the [notes](../../reference/caps-cross-reference.md#trigonometry-separately-scoped-treatments).
 
 ## Diagnostic
 

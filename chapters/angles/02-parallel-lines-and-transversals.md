@@ -3,10 +3,10 @@
 [Previous: angles at a point and on a line](01-angles-at-a-point-and-on-a-line.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/angles/02-parallel-lines-and-transversals.md)
 
 **Place in the book:** Part II, angle relationships and deduction.  
-**Prerequisites:** [parallel and perpendicular definitions](../foundations/02-angles-and-directions.md#parallel), [implications and converses](../foundations/04-mathematical-statements-and-reasoning.md#converse), [linear pairs and vertically opposite angles](01-angles-at-a-point-and-on-a-line.md).  
+**Prerequisites:** [parallel and perpendicular definitions](../foundations/02-angles-and-directions.md#parallel-lines), [implications and converses](../foundations/04-mathematical-statements-and-reasoning.md#converse), [linear pairs and vertically opposite angles](01-angles-at-a-point-and-on-a-line.md).\
 **You will learn to:** identify angle-pair positions, use an explicit Euclidean parallel-line foundation, derive further angle relationships, and prove parallelism using suitable angle data.
 
-**CAPS reference:** angle relationships for parallel lines cut by a transversal are specified in Grade 8. See the [source note](../../reference/caps-cross-reference.md#lines-and-rays). Our selection of axioms and proof order is the textbook's own presentation.
+**CAPS reference:** angle relationships for parallel lines cut by a transversal are specified in Grade 8. See the [source note](../../reference/caps-cross-reference.md#lines-angle-relationships-and-triangle-criteria). Our selection of axioms and proof order is the textbook's own presentation.
 
 ## Diagnostic — choose your route
 
@@ -30,17 +30,25 @@ Throughout this chapter the two lines $\ell$ and $k$ are distinct and coplanar: 
 Write $m\angle1$ for “the measure of the sector labelled 1”. The numeral labels an angle, not a point or a one-degree measure. Pair names below describe **positions**, even when the lines are not parallel.
 
 <a id="interior-exterior"></a>
+### Interior and exterior angles
+
 The **interior** angles are those facing the other intersection: at P they are on the side of $\ell$ containing Q, and at Q they are on the side of $k$ containing P. In Figure 1 they are **3, 4, 5, 6**. The other four, **1, 2, 7, 8**, are **exterior** angles. This description is more reliable than the vague instruction “look between the lines”, especially when the lines are not parallel.
 
 <a id="corresponding"></a>
+### Corresponding angles
+
 > **Definition — corresponding angles.** Corresponding angles occupy matching positions at the two crossings. More precisely, they lie on the same side of the transversal and use transversal arms pointing in the same direction along it.
 
 Choose a direction along $t$ and keep it fixed when moving from one crossing to the other. Then match the side of $t$ and that directed arm. This works even after rotating the entire diagram.
 
 <a id="alternate"></a>
+### Alternate angles
+
 > **Definition — alternate angles.** Alternate interior angles are interior angles on opposite sides of the transversal at the two crossings. Alternate exterior angles are exterior angles on opposite sides of the transversal at the two crossings.
 
 <a id="co-interior"></a>
+### Co-interior angles
+
 > **Definition — co-interior angles.** Co-interior angles are interior angles on the same side of the transversal at the two crossings. They are also called **same-side interior angles**.
 
 | Pair type | Pairs in Figure 1 |
@@ -50,7 +58,7 @@ Choose a direction along $t$ and keep it fixed when moving from one crossing to 
 | Alternate exterior | 1 with 7; 2 with 8 |
 | Co-interior | 3 with 6; 4 with 5 |
 
-At either one crossing, [A01](01-angles-at-a-point-and-on-a-line.md#vertical-angle-theorem) already gives vertically opposite equality and neighbouring linear-pair sums. Those local results do **not** require $\ell$ and $k$ to be parallel.
+At either one crossing, [A01](01-angles-at-a-point-and-on-a-line.md#theorem-t-a01-03--vertically-opposite-angles-have-equal-measures) already gives vertically opposite equality and neighbouring linear-pair sums. Those local results do **not** require $\ell$ and $k$ to be parallel.
 
 ### Worked example 1 — identify before calculating
 
@@ -63,7 +71,7 @@ At either one crossing, [A01](01-angles-at-a-point-and-on-a-line.md#vertical-ang
 <a id="parallel-foundations"></a>
 ## 2. State the Euclidean starting rules
 
-The [definition of parallel lines](../foundations/02-angles-and-directions.md#parallel) says they do not meet in their plane. That definition alone is not an angle theorem. For the Euclidean geometry of this book, we accept these starting rules:
+The [definition of parallel lines](../foundations/02-angles-and-directions.md#parallel-lines) says they do not meet in their plane. That definition alone is not an angle theorem. For the Euclidean geometry of this book, we accept these starting rules:
 
 > **Accepted Euclidean foundation E-P1 — unique parallel.** Through a point not on a given line in a plane, there is exactly one line in that plane parallel to the given line.
 
@@ -74,7 +82,7 @@ Both statements are accepted foundations in this presentation. We do not claim t
 **Forward use:** known parallel lines give equal corresponding measures.  
 **Reverse use:** a known exact equality of one corresponding pair proves the lines parallel.
 
-In [A03's triangle-sum proof](03-triangle-angle-theorems.md#triangle-angle-sum), E-P1 justifies drawing a parallel through a chosen vertex. E-P2 supplies the angle relationships needed for that proof through the alternate-angle theorem. The existence of a convenient line and the equality used after drawing it should each have a stated basis.
+In [A03's triangle-sum proof](03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum), E-P1 justifies drawing a parallel through a chosen vertex. E-P2 supplies the angle relationships needed for that proof through the alternate-angle theorem. The existence of a convenient line and the equality used after drawing it should each have a stated basis.
 
 ![Two lines carry matching parallel marks and a transversal creates sectors 1 to 8. Angle 2 is given as 68 degrees.](../../diagrams/angles/02-parallel-angle-values.svg)
 
@@ -101,7 +109,7 @@ In [A03's triangle-sum proof](03-triangle-angle-theorems.md#triangle-angle-sum),
 **Hypothesis:** $\ell\parallel k$, in the configuration of Figure 1.  
 **Conclusion:** $m\angle3=m\angle5$ and $m\angle4=m\angle6$.
 
-**Proof:** angle 3 equals angle 1 by [vertical-angle equality](01-angles-at-a-point-and-on-a-line.md#vertical-angle-theorem). Angle 1 equals angle 5 by E-P2. Hence angle 3 equals angle 5. Similarly, angle 4 equals angle 2 by vertical equality, and angle 2 equals angle 6 by E-P2, giving the other pair.
+**Proof:** angle 3 equals angle 1 by [vertical-angle equality](01-angles-at-a-point-and-on-a-line.md#theorem-t-a01-03--vertically-opposite-angles-have-equal-measures). Angle 1 equals angle 5 by E-P2. Hence angle 3 equals angle 5. Similarly, angle 4 equals angle 2 by vertical equality, and angle 2 equals angle 6 by E-P2, giving the other pair.
 
 <a id="alternate-exterior-theorem"></a>
 ### Theorem T-A02-02 — alternate exterior angles are equal for parallel lines
@@ -174,7 +182,7 @@ The table supplies proofs of these tests. The corresponding-pair test itself is 
 <a id="common-perpendicular"></a>
 ### Corollary T-A02-05 — two distinct coplanar lines perpendicular to the same transversal are parallel
 
-Assume the perpendicular crossings occur at distinct points. By [T-A01-04](01-angles-at-a-point-and-on-a-line.md#perpendicular-crossing), each crossing has four right angles. Choose a corresponding pair: both are 90°. E-P2 in reverse gives parallelism.
+Assume the perpendicular crossings occur at distinct points. By [T-A01-04](01-angles-at-a-point-and-on-a-line.md#corollary-t-a01-04--a-perpendicular-crossing-has-four-right-angles), each crossing has four right angles. Choose a corresponding pair: both are 90°. E-P2 in reverse gives parallelism.
 
 ## 6. Exact conditions and measured evidence
 
@@ -182,7 +190,7 @@ Assume the perpendicular crossings occur at distinct points. By [T-A01-04](01-an
 
 **Question.** A protractor reports a corresponding pair as 73° and 73°, each rounded to the nearest degree. Have the lines been proved exactly parallel?
 
-**Solution.** No. The readings are evidence consistent with parallelism, but rounding and measurement errors can hide a difference in the true angles. E-P2's converse uses an exact equality, either given in the ideal geometry or established by an argument. [F05](../foundations/05-length-and-perimeter.md#measurement-precision) explains this distinction between data and approximations.
+**Solution.** No. The readings are evidence consistent with parallelism, but rounding and measurement errors can hide a difference in the true angles. E-P2's converse uses an exact equality, either given in the ideal geometry or established by an argument. [F05](../foundations/05-length-and-perimeter.md#exact-data-and-measured-data) explains this distinction between data and approximations.
 
 The following sequence is useful in every calculation or proof:
 

@@ -3,10 +3,10 @@
 [Previous: triangle angle theorems](03-triangle-angle-theorems.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/angles/04-quadrilateral-and-polygon-angles.md)
 
 **Place in the book:** Part II, angle relationships and deduction.  
-**Prerequisites:** [simple, convex and concave polygons](../foundations/03-figures-and-classification.md#polygon), [interior angles and diagonals](../foundations/03-figures-and-classification.md#interior-angle), [triangle angle sum](03-triangle-angle-theorems.md#triangle-angle-sum), and [linear-pair sums](01-angles-at-a-point-and-on-a-line.md#straight-line-sum).  
+**Prerequisites:** [simple, convex and concave polygons](../foundations/03-figures-and-classification.md#polygon), [interior angles and diagonals](../foundations/03-figures-and-classification.md#interior-angle), [triangle angle sum](03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum), and [linear-pair sums](01-angles-at-a-point-and-on-a-line.md#3-straight-line-sums).\
 **You will learn to:** derive polygon angle sums, handle reflex interior angles, distinguish a general polygon from a regular one, and check conditions in interior- and exterior-angle calculations.
 
-**CAPS reference:** investigation of quadrilateral angle sums is specified in Grade 8 and general polygon angle sums in Grade 9. See the [source notes](../../reference/caps-cross-reference.md#triangle-polygon-angle-sums). The concave extension and its stated supporting fact are part of this book's explanation.
+**CAPS reference:** investigation of quadrilateral angle sums is specified in Grade 8 and general polygon angle sums in Grade 9. See the [source notes](../../reference/caps-cross-reference.md#triangle-and-polygon-angle-sums). The concave extension and its stated supporting fact are part of this book's explanation.
 
 ## Diagnostic — choose your route
 
@@ -21,7 +21,7 @@
 
 An **n-gon** is a polygon with $n$ sides, where $n$ is a whole number at least 3. Its vertices are distinct and listed in boundary order. Our [simple-polygon convention](../foundations/03-figures-and-classification.md#polygon) excludes crossed boundaries, holes and redundant vertices along one straight side.
 
-For a [convex polygon](../foundations/03-figures-and-classification.md#convex-concave), draw diagonals from one vertex to every non-adjacent vertex. Each diagonal stays inside the polygon. These diagonals meet only at their common starting vertex and divide the figure into a fan of triangles.
+For a [convex polygon](../foundations/03-figures-and-classification.md#convex-and-concave-polygons), draw diagonals from one vertex to every non-adjacent vertex. Each diagonal stays inside the polygon. These diagonals meet only at their common starting vertex and divide the figure into a fan of triangles.
 
 ![A convex hexagon is divided into four triangles by three diagonals from vertex A.](../../diagrams/angles/04-convex-polygon-fan.svg)
 
@@ -32,7 +32,7 @@ The chosen vertex has $n-1$ other vertices. Two are its neighbours and already j
 <a id="convex-angle-sum"></a>
 ### Theorem T-A04-01 — a convex n-gon's interior-angle sum is (n − 2) × 180°
 
-**Proof:** the fan consists of $n-2$ triangles, each with angle sum 180° by [T-A03-01](03-triangle-angle-theorems.md#triangle-angle-sum). At polygon vertices the triangle angles exactly partition the polygon's interior angles. There are no new interior vertices contributing extra angles. Therefore
+**Proof:** the fan consists of $n-2$ triangles, each with angle sum 180° by [T-A03-01](03-triangle-angle-theorems.md#2-prove-the-triangle-angle-sum). At polygon vertices the triangle angles exactly partition the polygon's interior angles. There are no new interior vertices contributing extra angles. Therefore
 
 $$S_n=(n-2)\times180^\circ.$$
 
@@ -116,7 +116,7 @@ Thus adding positive exterior magnitudes indiscriminately in a concave polygon d
 <a id="equiangular-equilateral"></a>
 ## 4. Equal angles, equal sides and regular polygons
 
-> **Definitions — equiangular and equilateral polygons.** An equiangular polygon has all interior angle measures equal. An equilateral polygon has all side lengths equal. A [regular polygon](../foundations/03-figures-and-classification.md#regular-polygon) meets both conditions.
+> **Definitions — equiangular and equilateral polygons.** An equiangular polygon has all interior angle measures equal. An equilateral polygon has all side lengths equal. A [regular polygon](../foundations/03-figures-and-classification.md#5-regularity-requires-sides-and-angles) meets both conditions.
 
 Do not confuse *equiangular* with *regular*. A 6 cm by 4 cm rectangle has four equal interior angles but unequal adjacent side lengths, so it is equiangular and irregular.
 
@@ -166,7 +166,7 @@ For 145°, each exterior would be 35°, giving $n=360\div35=72/7$. That is not a
 
 **Solution.** The [parallelogram definition](../foundations/03-figures-and-classification.md#parallelogram) supplies $AD\parallel BC$ and $AB\parallel CD$. Using AB as a transversal, A and B are co-interior, so B is $180^\circ-68^\circ=112^\circ$. Using AD as a transversal gives D = 112° in the same way. The quadrilateral sum then gives C = $(360-68-112-112)^\circ=68^\circ$.
 
-**Check:** both the parallel-line information and the 360° sum were used. A single known angle in a completely general quadrilateral would not determine all the others. Side and diagonal theorems for parallelograms are organised and proved in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-properties).
+**Check:** both the parallel-line information and the 360° sum were used. A single known angle in a completely general quadrilateral would not determine all the others. Side and diagonal theorems for parallelograms are organised and proved in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#theorem-t-c03-03--parallelogram-opposite-sides-and-angles-are-equal-adjacent-angles-are-supplementary).
 
 ## 6. Exercises
 

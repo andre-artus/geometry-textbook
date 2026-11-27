@@ -2,10 +2,10 @@
 
 [Previous: right-triangle trigonometry](01-right-triangle-trigonometry.md) · [Home](../../README.md) · [Solutions](../../solutions/trigonometry/02-unit-circle-and-directed-angles.md)
 
-**Place:** Part IX. **Prerequisites:** [T01 ratios and inverses](01-right-triangle-trigonometry.md), [K01 signed coordinates](../coordinates/01-the-cartesian-plane.md), [K04 circle equations](../coordinates/04-circle-equations.md); [M03 arc length](../measurement/03-measuring-circles.md#central-angle-sector) for the optional radian bridge.  
+**Place:** Part IX. **Prerequisites:** [T01 ratios and inverses](01-right-triangle-trigonometry.md), [K01 signed coordinates](../coordinates/01-the-cartesian-plane.md), [K04 circle equations](../coordinates/04-circle-equations.md); [M03 arc length](../measurement/03-measuring-circles.md#4-arcs-and-sectors) for the optional radian bridge.\
 **Goals:** extend ratios to all directed angles, determine signs and axis values, use reference angles and principal inverses, and find all solutions in a stated interval.
 
-**CAPS reference:** extension to angles from 0° to 360° has a Grade 10 treatment. Broader turns and the optional radian bridge are distinguished in the [notes](../../reference/caps-cross-reference.md#trigonometry-treatment).
+**CAPS reference:** extension to angles from 0° to 360° has a Grade 10 treatment. Broader turns and the optional radian bridge are distinguished in the [notes](../../reference/caps-cross-reference.md#trigonometry-separately-scoped-treatments).
 
 ## Diagnostic
 
@@ -117,7 +117,8 @@ For m = −0.75, a calculator gives arctan(−0.75) ≈ −36.87°. That is outs
 
 *Figure 6. The parallel ray in quadrant II has x < 0, y > 0 and y/x < 0. Equal display scales; schematic.*
 
-<a id="radians"></a>
+### Radians
+
 **Optional bridge — radians.** Define a central angle's radian measure as arc length divided by radius: **θ_rad = L/r**. From M03, L = (θ_deg/360)2πr, giving **θ_rad = πθ_deg/180**. Thus π rad = 180° and a full turn is 2π rad. Radian inputs need RAD mode. No required exercise in this chapter mixes unmarked degree and radian inputs.
 
 ## 6. Exercises
@@ -147,7 +148,7 @@ Use 0° ≤ θ < 360° when an interval is specified; give approximate angles to
 
 ## 7. Recap and exit check
 
-The unit-circle point is **(cos θ, sin θ)**. Signs come from coordinates, and tangent requires a non-zero x-coordinate. **[Reference angles](#reference-angle)** find magnitudes; quadrants select signs. A principal inverse gives one restricted reading; interval solutions need all branches and endpoint checks.
+The unit-circle point is **(cos θ, sin θ)**. Signs come from coordinates, and tangent requires a non-zero x-coordinate. **[Reference angles](#2-signs-reference-angles-and-axes)** find magnitudes; quadrants select signs. A principal inverse gives one restricted reading; interval solutions need all branches and endpoint checks.
 
 E1. In quadrant II, what is the sign of tangent?  
 E2. Is tangent defined at 270°?  

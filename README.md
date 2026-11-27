@@ -2,7 +2,7 @@
 
 A connected geometry textbook for an **older student studying independently**. The scope broadly covers the geometry associated with Grades 5–12, with earlier foundations explained where necessary. The book is organised by topics and prerequisites. CAPS introduction grades appear only as supplementary information about individual concepts.
 
-**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 973 numbered exercises and assessment questions, 192 exit-check questions and 244 SVG diagrams. The chapter sequence and whole-book consistency review are complete. Updated 26 November 2026; includes expanded Cavalieri and circle-angle studies and the clarified angle-label convention.
+**First complete edition: Parts I–X, 24 November 2026.** All 48 chapters have matching solutions, with 973 numbered exercises and assessment questions, 192 exit-check questions and 244 SVG diagrams. The chapter sequence and whole-book consistency review are complete. Updated 27 November 2026; includes expanded Cavalieri and circle-angle studies and the clarified angle-label convention.
 
 ## Start here
 
@@ -78,9 +78,11 @@ The main route runs from foundations through angles, congruence and construction
 
 ## What the files need
 
-Use a Markdown reader that supports relative links, SVG images, HTML anchors and LaTeX mathematics between `$...$` and `$$...$$`. New notation also receives a plain-language explanation. Some basic previews show mathematical source instead of typesetting it.
+Use a Markdown reader that supports relative links, SVG images, heading links and LaTeX mathematics between `$...$` and `$$...$$`. New notation also receives a plain-language explanation. Some basic previews show mathematical source instead of typesetting it.
 
 All 244 diagrams include light and dark palettes. Compatible readers switch them through `prefers-color-scheme`; printing and simpler SVG viewers retain light colours. A reader’s own theme switch needs to expose its colour scheme to embedded images. [Compare the two palettes](DIAGRAM-THEMES.html) in a browser.
+
+Internal definition and section links use Markdown headings rather than depending on custom HTML anchors.
 
 Keep the folder together when copying it. Chapters, solutions and diagrams use matching topic folders and relative links. SVGs are separate editable files with accessible titles and descriptions. The [editorial conventions](AUTHORING.md) explain the format.
 

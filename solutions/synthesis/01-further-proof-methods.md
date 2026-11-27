@@ -23,7 +23,6 @@
 19. A, B, C are distinct points on one known circle. Candidate ray AT passes through A, T and C are on opposite sides of chord line AB, and ∠TAB = ∠ACB. Those premises permit the actual-tangent comparison and ray-uniqueness proof. Equal-looking angles or an apparently touching segment do not supply them.
 20. An odd integer is 2k + 1; its square is 4k² + 4k + 1, odd. Thus an even square has an even integer root. Suppose √2 = m/n in lowest terms with positive integers m, n. Squaring gives m² = 2n², so m is even, say m = 2k. Then 4k² = 2n² gives n² = 2k², so n is even too. Both divisible by 2 contradict lowest terms. Therefore √2 is irrational. The fraction-reduction and integer parity facts were supplied in the argument.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **Some allowed P does not satisfy Q.** E2. **No.** E3. **Determine whether other allowed solutions exist.** E4. **No; it is a stated starting fact.**

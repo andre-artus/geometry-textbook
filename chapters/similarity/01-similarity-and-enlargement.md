@@ -3,10 +3,10 @@
 [Previous: solid measurement](../measurement/05-cylinders-pyramids-cones-and-spheres.md) · [Home](../../README.md) · [Solutions](../../solutions/similarity/01-similarity-and-enlargement.md)
 
 **Place in the book:** Part V, similarity and proportional geometry.  
-**Prerequisites:** [correspondence and rigid motions](../congruence/01-congruence-and-correspondence.md), [triangle congruence criteria](../congruence/02-triangle-congruence-criteria.md), [triangle angle sums](../angles/03-triangle-angle-theorems.md), [parallel-line rules](../angles/02-parallel-lines-and-transversals.md), and [M01's triangle areas](../measurement/01-area-by-rearrangement.md#triangle-area). The proportion refresher is included below.  
+**Prerequisites:** [correspondence and rigid motions](../congruence/01-congruence-and-correspondence.md), [triangle congruence criteria](../congruence/02-triangle-congruence-criteria.md), [triangle angle sums](../angles/03-triangle-angle-theorems.md), [parallel-line rules](../angles/02-parallel-lines-and-transversals.md), and [M01's triangle areas](../measurement/01-area-by-rearrangement.md#3-every-triangle-has-area-bh2). The proportion refresher is included below.\
 **You will learn to:** keep the direction of a scale factor consistent, define positive dilations, prove their length/angle effects, and justify AA similarity without circular reasoning.
 
-**CAPS reference:** recognition of similar figures, investigation of triangle conditions and formal proportionality/similarity proofs enter at different stages. See the [scoped notes](../../reference/caps-cross-reference.md#similarity-treatment). The proof order here is the book's own connected route.
+**CAPS reference:** recognition of similar figures, investigation of triangle conditions and formal proportionality/similarity proofs enter at different stages. See the [scoped notes](../../reference/caps-cross-reference.md#similarity-enlargement-and-proportional-division-proofs). The proof order here is the book's own connected route.
 
 ## Diagnostic — choose your route
 
@@ -19,7 +19,7 @@
 <a id="proportion-bridge"></a>
 ## 1. Ratios, proportional lengths and a chosen direction
 
-The [ratio refresher in M03](../measurement/03-measuring-circles.md#fractions-ratios) compares quantities by division. Convert lengths to the same unit first: **6 cm / 2 m = 6/200 = 3/100**, not 3.
+The [ratio refresher in M03](../measurement/03-measuring-circles.md#1-refresher-ratios-and-a-fraction-of-a-whole) compares quantities by division. Convert lengths to the same unit first: **6 cm / 2 m = 6/200 = 3/100**, not 3.
 
 > **Definitions — proportion and proportional corresponding lengths.** A proportion is an equality of ratios. Corresponding positive length lists are proportional when every image/original ratio has the same positive value k. That common dimensionless value is the linear scale factor in the specified direction.
 

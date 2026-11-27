@@ -23,7 +23,6 @@
 19. PA = √(2² + (−3)²) = **√13**, and PB = **√13**. But P has y = 3 while segment AB lies on y = 0, so P is not on the segment. The actual midpoint is **(0, 0)**. Equal distances alone describe the whole perpendicular-bisector locus, as C05 explains.
 20. In a parallelogram the diagonals share a midpoint. Let D(u, v). Equating midpoint coordinates of AC and BD gives (a + e)/2 = (c + u)/2 and (b + f)/2 = (d + v)/2. Multiply by 2 and rearrange: **u = a + e − c**, **v = b + f − d**. Thus **D(a + e − c, b + f − d)**. If proving a proposed figure is a parallelogram by the converse, establish that it is a **simple non-degenerate quadrilateral in the specified boundary order**, and that the shared point is the midpoint of both actual diagonals. Arbitrary crossed labels or coincident vertices do not automatically meet that hypothesis.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **13 units**, since 5² + 12² = 169.  

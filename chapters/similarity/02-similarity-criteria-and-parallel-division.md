@@ -3,10 +3,10 @@
 [Previous: similarity and enlargement](01-similarity-and-enlargement.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/similarity/02-similarity-criteria-and-parallel-division.md)
 
 **Place in the book:** Part V, similarity and proportional geometry.  
-**Prerequisites:** [S01's ratios, dilation properties and AA proof](01-similarity-and-enlargement.md), [parallel-line rules and converse tests](../angles/02-parallel-lines-and-transversals.md), [C02's congruence criteria](../congruence/02-triangle-congruence-criteria.md), and [C04's parallel construction](../congruence/04-straightedge-and-compass-constructions.md#perpendicular-constructions).  
+**Prerequisites:** [S01's ratios, dilation properties and AA proof](01-similarity-and-enlargement.md), [parallel-line rules and converse tests](../angles/02-parallel-lines-and-transversals.md), [C02's congruence criteria](../congruence/02-triangle-congruence-criteria.md), and [C04's parallel construction](../congruence/04-straightedge-and-compass-constructions.md#5-perpendiculars-and-a-parallel-through-a-point).\
 **You will learn to:** justify SAS/SSS similarity, use and prove proportional side division and its converse, divide a segment exactly, and audit correspondence in indirect and crossed-triangle problems.
 
-**CAPS reference:** investigated triangle conditions and later formal proportionality/similarity proofs are separately mapped in the [source notes](../../reference/caps-cross-reference.md#similarity-treatment). No single school grade is assigned to this whole proof sequence.
+**CAPS reference:** investigated triangle conditions and later formal proportionality/similarity proofs are separately mapped in the [source notes](../../reference/caps-cross-reference.md#similarity-enlargement-and-proportional-division-proofs). No single school grade is assigned to this whole proof sequence.
 
 ## Diagnostic — choose your route
 
@@ -48,7 +48,7 @@ Suppose both triangles are right and the corresponding hypotenuse/leg pairs have
 
 Side lists **4, 5, 6** and **6, 7.5, 9**, matched in that order, have common factor **3/2**. Existing triangles with those data are similar by SSS. Replacing 7.5 with 8 makes the middle ratio 8/5 rather than 3/2, so the proposed correspondence is not a similarity.
 
-For SAS, the angle must lie between the two proportional sides. C02's [SSA counterexample](../congruence/02-triangle-congruence-criteria.md#insufficient-data) has two equal side pairs and one equal non-included angle, yet angle triples 30°, 10°, 140° and 30°, 110°, 40°. These triangles are not similar either. Calling that data “proportional” does not remove the same ambiguity.
+For SAS, the angle must lie between the two proportional sides. C02's [SSA counterexample](../congruence/02-triangle-congruence-criteria.md#7-why-aaa-and-general-ssa-fail) has two equal side pairs and one equal non-included angle, yet angle triples 30°, 10°, 140° and 30°, 110°, 40°. These triangles are not similar either. Calling that data “proportional” does not remove the same ambiguity.
 
 These criteria are specific to triangles. A square of side 4 and a rhombus of side 6 with angles 60°/120° have all corresponding side ratios 3/2, but their angles disagree, so the quadrilaterals are not similar. A polygonal extension needs its own hypotheses and proof.
 
@@ -84,7 +84,7 @@ For the same strict point orders A–D–B and A–E–C, suppose **AD/DB = AE/E
 
 $$\frac{AD}{AB}=\frac{q}{1+q}=\frac{AE}{AC}.$$
 
-For example AD = qDB and AB = (q + 1)DB, explaining the conversion. The common included angle at A and these two proportional pairs give **SAS similarity: ABC ∼ ADE**. Corresponding angles ABC/ADE agree. Their rays and point order make them a corresponding pair at the AB transversal, so [A02's converse test](../angles/02-parallel-lines-and-transversals.md#parallel-tests) proves **DE ∥ BC**.
+For example AD = qDB and AB = (q + 1)DB, explaining the conversion. The common included angle at A and these two proportional pairs give **SAS similarity: ABC ∼ ADE**. Corresponding angles ABC/ADE agree. Their rays and point order make them a corresponding pair at the AB transversal, so [A02's converse test](../angles/02-parallel-lines-and-transversals.md#5-prove-parallelism-using-converses) proves **DE ∥ BC**.
 
 Equivalently, equal whole-side fractions AD/AB = AE/AC suffice directly. A mixed equality such as **AD/AB = AE/EC** is not the stated hypothesis.
 

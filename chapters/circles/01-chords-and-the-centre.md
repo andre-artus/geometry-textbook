@@ -3,7 +3,7 @@
 [Previous: coordinate proofs](../coordinates/05-coordinate-proofs-and-transformation-rules.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/circles/01-chords-and-the-centre.md)
 
 **Place in the book:** Part VIII, circle geometry.  
-**Prerequisites:** [F03's circle vocabulary](../foundations/03-figures-and-classification.md#circle-parts), [C02's congruence criteria](../congruence/02-triangle-congruence-criteria.md), [C03's isosceles results](../congruence/03-triangle-and-quadrilateral-proofs.md), [C05's perpendicular-bisector locus](../congruence/05-why-constructions-work-and-loci.md#equidistant-locus), and [M02's Pythagoras and roots](../measurement/02-pythagoras-and-its-converse.md).  
+**Prerequisites:** [F03's circle vocabulary](../foundations/03-figures-and-classification.md#parts-of-a-circle), [C02's congruence criteria](../congruence/02-triangle-congruence-criteria.md), [C03's isosceles results](../congruence/03-triangle-and-quadrilateral-proofs.md), [C05's perpendicular-bisector locus](../congruence/05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points), and [M02's Pythagoras and roots](../measurement/02-pythagoras-and-its-converse.md).\
 **You will learn to:** prove chord-bisector relationships, compare chords by distance from the centre, distinguish arc measure from length, and check converse statements and exceptional cases.
 
 **CAPS reference:** perpendicular-to-chord and perpendicular-bisector circle theorems have an explicit Grade 11 proof treatment. This does not date the first recognition of a chord. See the [scoped source notes](../../reference/caps-cross-reference.md#chords-and-circle-angles).
@@ -21,7 +21,7 @@ Suggested sessions: Sections 1–2 for congruence proofs, Sections 3–4 for len
 <a id="chord-distance"></a>
 ## 1. What does distance to a chord mean?
 
-A **[chord](../foundations/03-figures-and-classification.md#circle-parts)** joins two distinct circle points. It includes its endpoints. A **[diameter](../foundations/03-figures-and-classification.md#circle-parts)** is also a chord; it is a special case that many general arguments must retain.
+A **[chord](../foundations/03-figures-and-classification.md#parts-of-a-circle)** joins two distinct circle points. It includes its endpoints. A **[diameter](../foundations/03-figures-and-classification.md#parts-of-a-circle)** is also a chord; it is a special case that many general arguments must retain.
 
 > **Definition — distance from the centre to a chord.** This is the perpendicular distance from the centre to the line containing the chord. It is zero for a diameter. The theorem below shows that the perpendicular foot is on the chord, at its midpoint, so this is also the shortest distance to the chord segment.
 
@@ -32,7 +32,7 @@ Let O be the centre and A, B distinct circle points. If O is off line AB, draw i
 
 **If O is off line AB and OM ⟂ AB, then AM = BM and M lies between A and B.**
 
-First, M cannot be A or B. For example, if M = A, right triangle OAB would have equal hypotenuse OB and leg OA, contrary to Pythagoras with AB > 0. The other endpoint is similar. Thus OMA and OMB are non-degenerate right triangles. Their hypotenuses OA and OB are equal radii, and OM is common. **[RHS](../congruence/02-triangle-congruence-criteria.md#rhs)** gives OMA ≅ OMB, hence AM = BM. On a line there are exactly two points at a given positive distance from M, one on each side. Since A and B are distinct, they are those two points. Therefore M is the midpoint.
+First, M cannot be A or B. For example, if M = A, right triangle OAB would have equal hypotenuse OB and leg OA, contrary to Pythagoras with AB > 0. The other endpoint is similar. Thus OMA and OMB are non-degenerate right triangles. Their hypotenuses OA and OB are equal radii, and OM is common. **[RHS](../congruence/02-triangle-congruence-criteria.md#6-rhs-a-right-angle-condition-removes-a-particular-ssa-ambiguity)** gives OMA ≅ OMB, hence AM = BM. On a line there are exactly two points at a given positive distance from M, one on each side. Since A and B are distinct, they are those two points. Therefore M is the midpoint.
 
 If O lies on AB, AB is a diameter. OA = OB already makes **O itself** the midpoint. Any line through O perpendicular to AB meets the chord there. There is no non-zero segment from O to its own foot, and no triangle OMA to use in this case.
 
@@ -51,7 +51,7 @@ The theorem makes M its midpoint. In right triangle OMA, **AM² = OA² − OM² 
 
 ### Theorem T-O01-02 — midpoint and perpendicular-bisector forms
 
-**(a) The perpendicular bisector of every chord passes through the centre.** Since OA = OB, the [equal-distance locus theorem](../congruence/05-why-constructions-work-and-loci.md#equidistant-locus) puts O on AB's perpendicular bisector. This includes diameters.
+**(a) The perpendicular bisector of every chord passes through the centre.** Since OA = OB, the [equal-distance locus theorem](../congruence/05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points) puts O on AB's perpendicular bisector. This includes diameters.
 
 **(b) If M is a chord midpoint and M ≠ O, line OM is perpendicular to the chord.** The perpendicular bisector contains both O and M. Two distinct points determine its line, so that line is OM. Alternatively, SSS gives OMA ≅ OMB; their equal adjacent angles at M total 180°, making each 90°.
 
@@ -67,7 +67,7 @@ The words **non-diameter** matter in (c). Every line through O meets a diameter 
 
 Only a circular rim is visible. Mark three distinct points A, B, C on it and construct perpendicular bisectors of AB and AC. Their intersection is O.
 
-Each bisector contains the actual centre by T-O01-02(a). Three distinct points on a circle are non-collinear: a line meets the circle at at most two points, as follows from the chord-midpoint/Pythagoras argument in Section 3. Their bisectors therefore have the unique intersection already established in [C05's circumcentre theorem](../congruence/05-why-constructions-work-and-loci.md#circumcentre). With radius OA, this recovers the circle. You do not need chords that look like diameters.
+Each bisector contains the actual centre by T-O01-02(a). Three distinct points on a circle are non-collinear: a line meets the circle at at most two points, as follows from the chord-midpoint/Pythagoras argument in Section 3. Their bisectors therefore have the unique intersection already established in [C05's circumcentre theorem](../congruence/05-why-constructions-work-and-loci.md#10-equal-distances-from-three-non-collinear-points). With radius OA, this recovers the circle. You do not need chords that look like diameters.
 
 ![Two chord perpendicular bisectors meet at the centre of a circle; the original chords need not be parallel or equal.](../../diagrams/circles/01-locate-centre.svg)
 
@@ -122,7 +122,7 @@ In circles of radii 5 cm and 13 cm, place chords 3 cm from their respective cent
 
 > **Definitions — minor arc, major arc and arc degree measure.** For non-diametrical endpoints A and B, the shorter connecting arc is the **minor arc** and the longer is the **major arc**. The degree measure of a specified arc is the measure of the central turn sweeping along that arc. Minor arcs have measure less than 180°; major arcs greater than 180°. Diametrically opposite endpoints give two semicircular arcs, each of measure 180°, with neither called minor or major here.
 
-Arc degree measure is an **angle**, not an arc length. Radius 3 cm and radius 30 cm circles can both have a 60° arc, with different lengths. The relation to length was derived in [M03](../measurement/03-measuring-circles.md#central-angle-sector).
+Arc degree measure is an **angle**, not an arc length. Radius 3 cm and radius 30 cm circles can both have a 60° arc, with different lengths. The relation to length was derived in [M03](../measurement/03-measuring-circles.md#4-arcs-and-sectors).
 
 Use $\widehat{AXB}$, read “arc A through X to B”, when X is a third circle point selecting the route. A two-letter arc name needs an explicit minor/major or other route convention. The ordinary non-reflex angle ∠AOB gives the minor-arc measure, except that diametrical endpoints give 180°. For the major arc, use the **reflex** central reading instead.
 
@@ -178,4 +178,4 @@ E4. Minor arc AB measures 140°. What does its major arc measure?
 
 Check the [exit answers](../../solutions/circles/01-chords-and-the-centre.md#exit-check) before continuing.
 
-[Next: angles subtended by arcs and chords](02-angles-subtended-by-arcs-and-chords.md) · [Revise perpendicular-bisector loci](../congruence/05-why-constructions-work-and-loci.md#equidistant-locus)
+[Next: angles subtended by arcs and chords](02-angles-subtended-by-arcs-and-chords.md) · [Revise perpendicular-bisector loci](../congruence/05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points)

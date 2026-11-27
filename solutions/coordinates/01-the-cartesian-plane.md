@@ -23,7 +23,6 @@
 19. Mark a on the x-axis and b on the y-axis. Through the former draw the line parallel to the y-axis, through the latter the line parallel to the x-axis. These perpendicular lines meet uniquely at P(a, b). If either entry is zero, its corresponding construction line is an axis; if both are zero, their intersection is O. Conversely C05 supplies unique perpendicular feet for any P, giving unique signed readings. Two points with the same pair would belong to the same unique line intersection, so **they must coincide**.
 20. Suppose first a ≤ c. If 0 ≤ a ≤ c, subtract the lengths from zero: distance is c − a. If a ≤ c ≤ 0, distances to zero are −a and −c, so the joining distance is (−a) − (−c) = c − a. If a ≤ 0 ≤ c, length addition gives (−a) + c = c − a. Each equals |c − a|. If c < a, exchange their roles: distance becomes a − c = |c − a|. Coincident positions give zero. Reversing endpoints negates the signed difference, while **|s| = |−s|** keeps the length unchanged.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **II**.  

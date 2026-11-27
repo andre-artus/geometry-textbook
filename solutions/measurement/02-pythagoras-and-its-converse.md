@@ -25,7 +25,6 @@
 19. **√72 = 6√2 ≈ 8.49.** The square factor is 36: (6√2)² = 72. Rounding discards digits; indeed 8.49² = 72.0801, not 72, so the rounded decimal cannot be an exact equality.
 20. Assume √2 = m/n in lowest terms, where m and n are positive whole numbers with no common divisor greater than 1. Squaring gives **m² = 2n²**, so m² is even and hence m is even. To justify that implication: an odd integer 2k + 1 has square 4k² + 4k + 1, which is odd; an even integer has an even square. Write m = 2k. Substitution gives 4k² = 2n², hence **n² = 2k²**, so n is even too. Both m and n would then be divisible by 2, contradicting lowest terms. The assumption that such a rational expression exists therefore fails: **√2 is irrational**. This is a proof by contradiction, not evidence from an unfinished decimal display.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 15 cm, since 9² + 12² = 225 = 15².

@@ -3,10 +3,10 @@
 [Previous: triangle and quadrilateral proofs](03-triangle-and-quadrilateral-proofs.md) · [Home](../../README.md) · [Solutions](../../solutions/congruence/04-straightedge-and-compass-constructions.md)
 
 **Place in the book:** Part III, congruence, constructions and geometric proof.  
-**Prerequisites:** [C03's triangle and quadrilateral results](03-triangle-and-quadrilateral-proofs.md), [circle vocabulary](../foundations/03-figures-and-classification.md#circle-parts), and [length and measurement](../foundations/05-length-and-perimeter.md).  
+**Prerequisites:** [C03's triangle and quadrilateral results](03-triangle-and-quadrilateral-proofs.md), [circle vocabulary](../foundations/03-figures-and-classification.md#parts-of-a-circle), and [length and measurement](../foundations/05-length-and-perimeter.md).\
 **You will learn to:** carry out exact geometric procedures, retain the marks that explain them, check admissible data, and distinguish a construction from a measurement sketch.
 
-**CAPS reference:** Grade 8 includes bisectors, perpendiculars and constructing 30°, 45°, 60° and their multiples without a protractor. This dates the specified treatment, not first experience with drawing instruments. See the [construction notes](../../reference/caps-cross-reference.md#construction-treatment). The book's exact tool model and proofs are stated separately.
+**CAPS reference:** Grade 8 includes bisectors, perpendiculars and constructing 30°, 45°, 60° and their multiples without a protractor. This dates the specified treatment, not first experience with drawing instruments. See the [construction notes](../../reference/caps-cross-reference.md#construction-procedures-and-their-justification). The book's exact tool model and proofs are stated separately.
 
 ## Diagnostic — choose your route
 
@@ -30,7 +30,7 @@ Keep light construction arcs, label centres and intersections, and distinguish g
 <a id="construction-foundations"></a>
 ## 2. State the existence facts we use
 
-The congruence criteria establish sufficient matching data for existing triangles. They do not, on their own, prove that circles or forward rays meet. In addition to [C01's placement facts](01-congruence-and-correspondence.md#placement-facts) and the Euclidean parallel-line foundations, we explicitly accept these elementary existence facts here.
+The congruence criteria establish sufficient matching data for existing triangles. They do not, on their own, prove that circles or forward rays meet. In addition to [C01's placement facts](01-congruence-and-correspondence.md#elementary-placement-facts-used-in-congruence-proofs) and the Euclidean parallel-line foundations, we explicitly accept these elementary existence facts here.
 
 > **Accepted foundation E-CX1 — two circles with distinct centres.** Let their positive radii be r and s and the positive centre separation be d. There are two intersection points, one on each side of the centre line, precisely when the difference between the radii is less than d and d is less than their sum. There is one intersection on the centre line when d equals their sum or their positive difference. Otherwise there are no intersections.
 
@@ -54,7 +54,7 @@ These are accepted parts of our elementary Euclidean model, not theorems claimed
 3. Set the compass to AB and draw an arc centred at D, meeting the circle centred at O at E on the chosen side of line OD.
 4. Draw ray OE. The copied angle is DOE.
 
-The two circles in step 3 have two intersections because the source triangle VAB is non-degenerate and the same three lengths are being reproduced. This uses E-CX1; [C05's SSS argument](05-why-constructions-work-and-loci.md#copy-angle-proof) proves the angle equality. Choose the half-plane before selecting E, or you may copy the angle on the unintended side.
+The two circles in step 3 have two intersections because the source triangle VAB is non-degenerate and the same three lengths are being reproduced. This uses E-CX1; [C05's SSS argument](05-why-constructions-work-and-loci.md#3-prove-the-copied-angle-and-angle-bisector) proves the angle equality. Choose the half-plane before selecting E, or you may copy the angle on the unintended side.
 
 ![An angle is copied by preserving the two equal radii from its vertex and the chord joining their intersections with the arms.](../../diagrams/congruence/04-copy-angle.svg)
 
@@ -69,7 +69,7 @@ Given distinct A and B:
 2. Draw the two circles or sufficient arcs. Name their intersections X and Y, on opposite sides of AB.
 3. Draw line XY. Name its intersection with AB as M.
 
-Line XY is the **[perpendicular bisector](01-congruence-and-correspondence.md#perpendicular-bisector)**, and M is the midpoint. The equal compass openings give XA = XB and YA = YB; [C05 proves why those equalities force the required line](05-why-constructions-work-and-loci.md#equidistant-locus).
+Line XY is the **[perpendicular bisector](01-congruence-and-correspondence.md#bisecting-a-segment-and-its-perpendicular-bisector)**, and M is the midpoint. The equal compass openings give XA = XB and YA = YB; [C05 proves why those equalities force the required line](05-why-constructions-work-and-loci.md#2-equal-distances-from-two-points).
 
 ![Equal-radius circles centred at A and B meet above and below AB at X and Y; their join crosses AB at midpoint M.](../../diagrams/congruence/04-perpendicular-bisector.svg)
 
@@ -84,14 +84,15 @@ Line XY is the **[perpendicular bisector](01-congruence-and-correspondence.md#pe
 
 **Perpendicular from P off a line.** Draw a circle centred at P large enough to meet the line at distinct A/B. Draw circles centred at A and B with radius AP = BP. They meet at P and a second point Q. Draw PQ. It is the perpendicular bisector of AB, hence perpendicular to the given line. Its intersection H with the line is the perpendicular foot.
 
-<a id="perpendicular-foot"></a>
+### Perpendicular foot
+
 > **Definition — perpendicular foot.** The foot from a point to a line is the point where the perpendicular through that point meets the line. For a point already on the line, the foot is the point itself.
 
 ![One construction makes a perpendicular at a point on a line; another joins two equidistant points to make a perpendicular from an external point.](../../diagrams/congruence/04-perpendiculars.svg)
 
 *Figure 3. In the left panel P is the known midpoint of AB. In the right, PA = PB and QA = QB come from circle radii; P/Q lie on opposite sides of AB. Right angles show completed results. Schematic.*
 
-**Parallel through an external point P.** Construct a perpendicular from P to the given line. At P construct a perpendicular to that new line. The original line and the final line are distinct and perpendicular to one transversal, so they are parallel by [T-A02-05](../angles/02-parallel-lines-and-transversals.md#common-perpendicular). The external-point condition keeps the final line distinct from the original.
+**Parallel through an external point P.** Construct a perpendicular from P to the given line. At P construct a perpendicular to that new line. The original line and the final line are distinct and perpendicular to one transversal, so they are parallel by [T-A02-05](../angles/02-parallel-lines-and-transversals.md#corollary-t-a02-05--two-distinct-coplanar-lines-perpendicular-to-the-same-transversal-are-parallel). The external-point condition keeps the final line distinct from the original.
 
 <a id="angle-bisector-construction"></a>
 ## 6. Bisect an angle; obtain special angles
@@ -102,13 +103,13 @@ For an angle with vertex V and opening strictly between 0° and 180°:
 2. Draw circles centred at A and B, **both with radius VA**. One intersection is V; name the other X.
 3. Draw ray VX. It is the internal **[angle bisector](../angles/01-angles-at-a-point-and-on-a-line.md#angle-bisector)**.
 
-Using exactly this radius makes the instruction “the other intersection” unambiguous. [C05 proves](05-why-constructions-work-and-loci.md#angle-bisector-proof) both the equal-angle result and why VX is the internal ray.
+Using exactly this radius makes the instruction “the other intersection” unambiguous. [C05 proves](05-why-constructions-work-and-loci.md#theorem-t-c05-03--c04s-ray-vx-is-the-internal-angle-bisector) both the equal-angle result and why VX is the internal ray.
 
 ![Equal radii VA and VB locate A and B on an angle's arms. Equal circles centred at A and B meet at V and X, and ray VX bisects the angle.](../../diagrams/congruence/04-angle-bisector.svg)
 
 *Figure 4. VA = VB = AX = BX. X is the intersection distinct from V. The ray from V through X divides the intended interior angle. Schematic.*
 
-**60°:** construct an equilateral triangle on AB using circles centred at A/B with radius AB. Its angles are 60° by [T-C03-01](03-triangle-and-quadrilateral-proofs.md#isosceles-equivalence).  
+**60°:** construct an equilateral triangle on AB using circles centred at A/B with radius AB. Its angles are 60° by [T-C03-01](03-triangle-and-quadrilateral-proofs.md#2-isosceles-results-and-their-converses).\
 **30°:** bisect that 60° angle.  
 **90°:** use a perpendicular construction.  
 **45°:** bisect a right angle.
@@ -128,7 +129,7 @@ The two choices are reflected copies and therefore congruent. Specifying the sid
 
 *Figure 5. Exact input lengths in centimetres. The off-base intersections give two congruent triangles. A flat intersection would not give a non-degenerate triangle. Schematic.*
 
-> **Triangle existence check.** Three positive lengths form a non-degenerate triangle precisely when each is less than the sum of the other two. Equivalently, the largest must be **strictly less** than the sum of the remaining two. This is the strict triangle inequality; [C05 states exactly how it follows from E-CX1](05-why-constructions-work-and-loci.md#triangle-existence).
+> **Triangle existence check.** Three positive lengths form a non-degenerate triangle precisely when each is less than the sum of the other two. Equivalently, the largest must be **strictly less** than the sum of the remaining two. This is the strict triangle inequality; [C05 states exactly how it follows from E-CX1](05-why-constructions-work-and-loci.md#5-existence-and-uniqueness-for-triangle-constructions).
 
 Thus 2, 3, 5 gives a flat boundary case; 2, 3, 6 gives no triangle. Congruence criteria cannot repair inadmissible input data.
 
@@ -142,7 +143,7 @@ Thus 2, 3, 5 gives a flat boundary case; 2, 3, 6 gives no triangle. Congruence c
 
 Given hypotenuse AC = 5 cm and leg AB = 3 cm, draw AB and construct the perpendicular at B. A circle centred at A with radius 5 cm meets that line at two points, one on each side of AB; select C on the requested side. The resulting right triangle has the prescribed hypotenuse and leg. One can ensure these intersections exist by first constructing the SSS isosceles triangle with sides 5, 5 and base 6: its apex-to-base-midpoint perpendicular has exactly this arrangement after placement. No missing leg needs to be calculated.
 
-A non-degenerate right triangle requires the proposed hypotenuse to be **longer than** the given positive leg. Equality would put C at B; a shorter proposed hypotenuse cannot reach the perpendicular line. [C05 justifies the condition using the same doubled-base construction](05-why-constructions-work-and-loci.md#triangle-existence).
+A non-degenerate right triangle requires the proposed hypotenuse to be **longer than** the given positive leg. Equality would put C at B; a shorter proposed hypotenuse cannot reach the perpendicular line. [C05 justifies the condition using the same doubled-base construction](05-why-constructions-work-and-loci.md#5-existence-and-uniqueness-for-triangle-constructions).
 
 <a id="rectangle-construction"></a>
 ## 8. Construct a rectangle with prescribed adjacent sides
@@ -154,7 +155,7 @@ For a 6 cm by 4 cm rectangle:
 3. At D construct the perpendicular to AD; let it meet B's perpendicular at C.
 4. Join the boundary A–B–C–D–A.
 
-The line through D is parallel to AB by the common-perpendicular result. The two initial perpendiculars are parallel to each other; the line through D meets B's perpendicular. [C05 proves rectangle membership and the resulting side lengths](05-why-constructions-work-and-loci.md#rectangle-proof). Equal inputs 6 cm and 6 cm would give a square.
+The line through D is parallel to AB by the common-perpendicular result. The two initial perpendiculars are parallel to each other; the line through D meets B's perpendicular. [C05 proves rectangle membership and the resulting side lengths](05-why-constructions-work-and-loci.md#6-prove-the-rectangle-procedure). Equal inputs 6 cm and 6 cm would give a square.
 
 ![A rectangle is built from a base AB, perpendiculars at A and B, and a perpendicular through D meeting the second line at C.](../../diagrams/congruence/04-rectangle-construction.svg)
 

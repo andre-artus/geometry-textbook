@@ -25,7 +25,6 @@
 
     Convexity and O's strictly interior position ensure the joins stay inside and the triangles cover the polygon without overlap in their interiors. The count differs from a boundary fan because this construction adds an **interior vertex**, whose 360° contribution must be subtracted. A boundary fan has no such extra vertex and directly gives n − 2 triangles.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 1080°, since $(8-2)\times180^\circ=1080^\circ$.

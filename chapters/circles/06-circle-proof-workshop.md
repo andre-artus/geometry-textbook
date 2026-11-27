@@ -3,10 +3,10 @@
 [Previous: products and power](05-products-and-power-of-a-point.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/circles/06-circle-proof-workshop.md)
 
 **Place in the book:** Part VIII, circle geometry; a consolidation workshop.  
-**Prerequisites:** [O01–O05's proved circle results](05-products-and-power-of-a-point.md), [C05's existence, uniqueness and loci](../congruence/05-why-constructions-work-and-loci.md), [S03's right-triangle altitude results](../similarity/03-midpoints-medians-and-right-triangles.md), and [A02's parallel-line converse tests](../angles/02-parallel-lines-and-transversals.md#parallel-tests).  
+**Prerequisites:** [O01–O05's proved circle results](05-products-and-power-of-a-point.md), [C05's existence, uniqueness and loci](../congruence/05-why-constructions-work-and-loci.md), [S03's right-triangle altitude results](../similarity/03-midpoints-medians-and-right-triangles.md), and [A02's parallel-line converse tests](../angles/02-parallel-lines-and-transversals.md#5-prove-parallelism-using-converses).\
 **You will learn to:** plan a multi-step proof, establish an auxiliary circle, combine products with perpendicularity and similarity, and audit hypotheses before accepting a numerical answer.
 
-**CAPS reference:** reasoned circle problems and later similarity proofs have separately verified treatments. The workshop's power applications, contact-chord formula and tangential-quadrilateral extension have no separately assigned first-introduction grade. See the [scope notes](../../reference/caps-cross-reference.md#circle-products-and-workshop).
+**CAPS reference:** reasoned circle problems and later similarity proofs have separately verified treatments. The workshop's power applications, contact-chord formula and tangential-quadrilateral extension have no separately assigned first-introduction grade. See the [scope notes](../../reference/caps-cross-reference.md#circle-products-and-the-proof-workshop).
 
 Suggested sessions: Section 1 and Worked proofs 1–2; Worked proofs 3–4; then Worked proofs 5–6 and mixed exercises. Try each proof before reading it. The point is to choose and connect results, rather than memorise one long diagram.
 
@@ -42,7 +42,7 @@ Let PA and PB be tangents from external P to a circle of centre O and radius r. 
 
 **Proof:** OA = OB are radii and PA = PB are equal tangent lengths. Thus O and P both lie on AB's perpendicular bisector by C05. They are distinct, so line OP is exactly that bisector. Its intersection M with AB is the midpoint, and AM ⟂ OP.
 
-Triangle OAP is right at A. The altitude from its right-angle vertex meets the hypotenuse OP strictly inside it, as proved in [S03](../similarity/03-midpoints-medians-and-right-triangles.md#right-altitude-relations). Therefore O–M–P. Right triangles **OMA and OAP** share their angle at O, so AA gives O ↔ O, M ↔ A, A ↔ P. Corresponding ratios yield
+Triangle OAP is right at A. The altitude from its right-angle vertex meets the hypotenuse OP strictly inside it, as proved in [S03](../similarity/03-midpoints-medians-and-right-triangles.md#4-the-altitude-to-a-right-triangles-hypotenuse). Therefore O–M–P. Right triangles **OMA and OAP** share their angle at O, so AA gives O ↔ O, M ↔ A, A ↔ P. Corresponding ratios yield
 
 $$\frac{OM}{OA}=\frac{OA}{OP},\qquad OM\cdot OP=OA^2=r^2.$$
 
@@ -89,7 +89,7 @@ Point A is external to this circle: line AB meets it in order A–F–B, so A is
 
 Let A, B, C lie on a circle, and let ℓ be its tangent at A. **We claim that BC ∥ ℓ if and only if AB = AC.**
 
-Choose tangent ray AT on the opposite side of AB from C. If BC ∥ AT, alternate angles give **∠TAB = ∠ABC**. The tangent–chord theorem gives **∠TAB = ∠ACB**. Therefore ∠ABC = ∠ACB, and the [isosceles converse](../congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-equivalence) gives **AB = AC**.
+Choose tangent ray AT on the opposite side of AB from C. If BC ∥ AT, alternate angles give **∠TAB = ∠ABC**. The tangent–chord theorem gives **∠TAB = ∠ACB**. Therefore ∠ABC = ∠ACB, and the [isosceles converse](../congruence/03-triangle-and-quadrilateral-proofs.md#2-isosceles-results-and-their-converses) gives **AB = AC**.
 
 Conversely, if AB = AC, the isosceles theorem gives ∠ABC = ∠ACB. Combine this with ∠TAB = ∠ACB from tangency. Now **∠TAB = ∠ABC**, and the alternate-angle converse establishes **AT ∥ BC**. Both directions retain the same selected tangent ray and chord endpoints.
 
@@ -101,7 +101,7 @@ Conversely, if AB = AC, the isosceles theorem gives ∠ABC = ∠ACB. Combine thi
 
 Distinct perpendicular lines have orders A–P–B and C–P–D, with PA = 3, PB = 8, PC = 4, PD = 6 in one length unit. Show the endpoints lie on a circle, then compare triangles APC and DPB.
 
-The products **3 × 8 = 4 × 6 = 24** satisfy the [inside product converse](05-products-and-power-of-a-point.md#product-converses), so A, B, C, D are concyclic. Now the forward chord-angle proof gives **APC ∼ DPB**, with A ↔ D, P ↔ P, C ↔ B. The factor from the first triangle to the second is **6/3 = 8/4 = 2**. Thus **DB = 2AC**, and **∠PCA = ∠PBD**.
+The products **3 × 8 = 4 × 6 = 24** satisfy the [inside product converse](05-products-and-power-of-a-point.md#5-what-can-a-product-equality-establish), so A, B, C, D are concyclic. Now the forward chord-angle proof gives **APC ∼ DPB**, with A ↔ D, P ↔ P, C ↔ B. The factor from the first triangle to the second is **6/3 = 8/4 = 2**. Thus **DB = 2AC**, and **∠PCA = ∠PBD**.
 
 Since the supplied lines are perpendicular, Pythagoras also gives **AC = 5** and **DB = 10**, checking the scale factor. The circle is established by a converse before any forward circle-angle theorem is used.
 

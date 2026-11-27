@@ -3,10 +3,10 @@
 [Previous: circle proof workshop](../circles/06-circle-proof-workshop.md) · [Home](../../README.md) · [Solutions](../../solutions/trigonometry/01-right-triangle-trigonometry.md)
 
 **Place:** Part IX, trigonometry and applications.  
-**Prerequisites:** [AA similarity and ratios](../similarity/01-similarity-and-enlargement.md#aa-similarity), [Pythagoras](../measurement/02-pythagoras-and-its-converse.md), and [equivalent equations](../angles/01-angles-at-a-point-and-on-a-line.md#equation-refresher).  
+**Prerequisites:** [AA similarity and ratios](../similarity/01-similarity-and-enlargement.md#5-why-aa-is-sufficient-for-triangles), [Pythagoras](../measurement/02-pythagoras-and-its-converse.md), and [equivalent equations](../angles/01-angles-at-a-point-and-on-a-line.md#2-a-short-equation-refresher).\
 **Goals:** define sine, cosine and tangent from similarity; choose a ratio; find sides and acute angles; interpret calculator output and measurement assumptions.
 
-**CAPS reference:** right-triangle ratios have a Grade 10 treatment; see the [scoped notes](../../reference/caps-cross-reference.md#trigonometry-treatment). The topic sequence follows prerequisites.
+**CAPS reference:** right-triangle ratios have a Grade 10 treatment; see the [scoped notes](../../reference/caps-cross-reference.md#trigonometry-separately-scoped-treatments). The topic sequence follows prerequisites.
 
 Study Sections 1–3 together, then Sections 4–5. If the diagnostic is secure, concentrate on the definitions and inverse notation before attempting the mixed exercises.
 
@@ -121,7 +121,7 @@ Use degree mode; round requested lengths to two decimals and angles to two decim
 
 ## 6. Recap and exit check
 
-Ratios come from AA similarity; opposite/adjacent depend on the selected angle. Choose a ratio with the available sides, rearrange first, then calculate. **[Inverse readings](#inverse-trig)** recover angles and require a stated range. A physical application also needs a right-triangle model and explicit height references.
+Ratios come from AA similarity; opposite/adjacent depend on the selected angle. Choose a ratio with the available sides, rearrange first, then calculate. **[Inverse readings](#3-recover-an-acute-angle)** recover angles and require a stated range. A physical application also needs a right-triangle model and explicit height references.
 
 E1. Opposite/adjacent = 3/4: which function gives the ratio?  
 E2. Hypotenuse 10, θ = 30°: find the opposite leg.  

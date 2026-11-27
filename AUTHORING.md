@@ -16,15 +16,16 @@ An exercise labelled **Explain** requires a reason. An exercise labelled **Prove
 
 ## Definitions and links
 
-Assign a stable, lower-case anchor at the first full explanation:
+Give the first full explanation a descriptive Markdown heading and link to its generated heading ID:
 
 ```markdown
-<a id="segment"></a>
+### Line segment
+
 > **Definition — line segment.** The part of a line between two endpoints,
 > including both endpoints, is a line segment.
 ```
 
-Highlight an important later occurrence as `**[line segment](relative-path.md#segment)**`. Link the first substantial occurrence in a section, then avoid making every sentence visually busy. Add the term to the definitions index with a link to its home. Do not move its home without updating incoming links.
+Highlight an important later occurrence as `**[line segment](relative-path.md#line-segment)**`. Link the first substantial occurrence in a section, then avoid making every sentence visually busy. Add the term to the definitions index with a link to its heading. Use the same heading-based targets for local links and links from other files. Custom HTML IDs may be retained as legacy aliases, but active book links must not depend on them: some readers strip or do not recognise those IDs. The book checker requires a real Markdown heading, ignores fenced examples, and disambiguates repeated headings. Changing a heading also changes its target and requires updating incoming links. Do not move its home without updating incoming links.
 
 Points, lines and planes are primitive objects in the eventual axiomatic treatment. Describe them intuitively at first and mark that distinction honestly. A glossary must not pretend that all mathematical objects can be defined using earlier ones.
 
@@ -36,7 +37,7 @@ Use `$...$` for inline mathematics and `$$...$$` for displayed mathematics. Read
 
 Introduce point labels before angle notation; state the vertex of $\angle ABC$. Explain the distinction between an angle and its measure before relying on abbreviated angle equations. Define congruence, similarity and implication symbols at first use rather than assuming the learner knows them. Update the notation guide only for symbols already taught.
 
-For symbolic angle measures, prefer Greek labels such as $\alpha,\beta,\gamma,\delta$ without an appended degree symbol; write $\alpha=60^\circ$ and $\alpha+\beta+\gamma=180^\circ$. Keep upper-case Latin point labels distinct. A Latin letter explicitly defined as a numerical parameter retains degree expressions such as $x^\circ$ or $(2x+10)^\circ$. State local meanings, apply them consistently in diagrams, equations and solutions, and follow the [angle-label convention](reference/notation.md#angle-label-convention). Reusing Greek letters in separate figures is allowed when their meanings are local. At first substantial use, give the letter’s name and link the [Greek-letter reference](reference/greek-letters.md) when useful. Distinguish a Latin transliteration from the English pronunciation of a letter name; neither fixes the symbol’s mathematical meaning.
+For symbolic angle measures, prefer Greek labels such as $\alpha,\beta,\gamma,\delta$ without an appended degree symbol; write $\alpha=60^\circ$ and $\alpha+\beta+\gamma=180^\circ$. Keep upper-case Latin point labels distinct. A Latin letter explicitly defined as a numerical parameter retains degree expressions such as $x^\circ$ or $(2x+10)^\circ$. State local meanings, apply them consistently in diagrams, equations and solutions, and follow the [angle-label convention](reference/notation.md#angle-labels-and-degree-symbols). Reusing Greek letters in separate figures is allowed when their meanings are local. At first substantial use, give the letter’s name and link the [Greek-letter reference](reference/greek-letters.md) when useful. Distinguish a Latin transliteration from the English pronunciation of a letter name; neither fixes the symbol’s mathematical meaning.
 
 ## Reasoning and proof
 
@@ -71,3 +72,7 @@ Check the mathematics, prerequisites, solution coverage, links, anchors and diag
 The chapter images remain ordinary external SVG images. Browsers can pass the embedding element’s `color-scheme` into the SVG’s `prefers-color-scheme` query; a reader that uses its own theme switch should set `color-scheme: light` or `dark` on the relevant page/image container. A dark background by itself does not communicate that choice. Standalone SVGs can follow the browser/system preference. This behaviour is specified in [CSS Color Adjustment](https://drafts.csswg.org/css-color-adjust/#color-scheme-prop) and illustrated in [MDN’s embedded SVG example](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme#embedded_elements).
 
 The implementation uses a media query rather than requiring `light-dark()` or CSS custom properties. Literal light colours remain available to simpler SVG renderers. Raster exports capture whichever palette the exporting tool renders; they cannot switch themes afterwards. No scripts, remote stylesheets or external fonts are added to the diagrams.
+
+## Checking internal navigation
+
+Run `python tools/check_book.py` and `python tools/test_markdown_links.py` after changing headings or links. Heading targets follow common [GitHub-style section links](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links): lower case, punctuation removed, spaces replaced by hyphens, and numbered suffixes for duplicate IDs. The checker deliberately rejects a destination provided only by an HTML anchor. Rendered navigation should also work with custom HTML anchors removed.

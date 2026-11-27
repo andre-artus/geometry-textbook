@@ -3,10 +3,10 @@
 [Previous: parallel lines and transversals](02-parallel-lines-and-transversals.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/angles/03-triangle-angle-theorems.md)
 
 **Place in the book:** Part II, angle relationships and deduction.  
-**Prerequisites:** [triangle and angle classifications](../foundations/03-figures-and-classification.md#triangle-types), [straight-line sums](01-angles-at-a-point-and-on-a-line.md#straight-line-sum), and [A02's parallel foundations and angle rules](02-parallel-lines-and-transversals.md#parallel-foundations).  
+**Prerequisites:** [triangle and angle classifications](../foundations/03-figures-and-classification.md#3-classifying-triangles-in-two-ways), [straight-line sums](01-angles-at-a-point-and-on-a-line.md#3-straight-line-sums), and [A02's parallel foundations and angle rules](02-parallel-lines-and-transversals.md#2-state-the-euclidean-starting-rules).\
 **You will learn to:** prove the triangle angle sum, derive an exterior-angle rule, solve connected angle problems and identify what an angle calculation does not establish.
 
-**CAPS reference:** investigation of triangle interior-angle sums is specified in Grade 8, and the exterior-angle relationship in Grade 9. See the [source notes](../../reference/caps-cross-reference.md#triangle-polygon-angle-sums). The proof order here follows the book's prerequisites.
+**CAPS reference:** investigation of triangle interior-angle sums is specified in Grade 8, and the exterior-angle relationship in Grade 9. See the [source notes](../../reference/caps-cross-reference.md#triangle-and-polygon-angle-sums). The proof order here follows the book's prerequisites.
 
 ## Diagnostic — choose your route
 
@@ -23,7 +23,7 @@ All triangles here are **Euclidean, straight-sided and non-degenerate**. Their t
 
 The [interior angle](../foundations/03-figures-and-classification.md#interior-angle) is measured inside the triangular region. Do not replace it with a reflex turn around the outside.
 
-We use the **[Greek letters](../../reference/greek-letters.md#alphabet-table)** $\alpha$ (**alpha**), $\beta$ (**beta**), $\gamma$ (**gamma**) and $\delta$ (**delta**) for **angle measures**. Label a sector $\alpha$ and write, for example, $\alpha=60^\circ$: the symbol already denotes an angle quantity, so do not append another degree symbol to its name. Upper-case Latin letters name points. A Latin letter defined as a numerical parameter still appears in a degree expression such as $x^\circ$ or $(2x+10)^\circ$. Follow the [angle-label convention](../../reference/notation.md#angle-label-convention). Greek labels are local to each figure unless a connection is stated.
+We use the **[Greek letters](../../reference/greek-letters.md#the-alphabet)** $\alpha$ (**alpha**), $\beta$ (**beta**), $\gamma$ (**gamma**) and $\delta$ (**delta**) for **angle measures**. Label a sector $\alpha$ and write, for example, $\alpha=60^\circ$: the symbol already denotes an angle quantity, so do not append another degree symbol to its name. Upper-case Latin letters name points. A Latin letter defined as a numerical parameter still appears in a degree expression such as $x^\circ$ or $(2x+10)^\circ$. Follow the [angle-label convention](../../reference/notation.md#angle-labels-and-degree-symbols). Greek labels are local to each figure unless a connection is stated.
 
 <a id="triangle-angle-sum"></a>
 ## 2. Prove the triangle angle sum
@@ -34,7 +34,8 @@ We use the **[Greek letters](../../reference/greek-letters.md#alphabet-table)** 
 
 $$m\angle BAC+m\angle ABC+m\angle ACB=180^\circ.$$
 
-<a id="auxiliary-line"></a>
+### Auxiliary line
+
 An **auxiliary line** is an extra line added to help an argument. Its existence and any claimed properties need justification. The parallel through A below is our first such construction in a triangle proof.
 
 ![Through vertex A a line DE is drawn parallel to side BC. The two base angles are transferred to the straight turn at A using alternate interior angles.](../../diagrams/angles/03-triangle-angle-sum.svg)
@@ -45,11 +46,11 @@ An **auxiliary line** is an extra line added to help an argument. Its existence 
 
 | Step | Reason |
 | --- | --- |
-| Draw a line through A parallel to BC, and choose D and E on its opposite sides as shown. | A is not on BC; accepted [E-P1](02-parallel-lines-and-transversals.md#parallel-foundations) supplies the parallel. |
-| $m\angle DAB=m\angle ABC=\beta$. | AB cuts the parallel lines; these are alternate interior angles by [T-A02-01](02-parallel-lines-and-transversals.md#alternate-interior-theorem). |
+| Draw a line through A parallel to BC, and choose D and E on its opposite sides as shown. | A is not on BC; accepted [E-P1](02-parallel-lines-and-transversals.md#2-state-the-euclidean-starting-rules) supplies the parallel. |
+| $m\angle DAB=m\angle ABC=\beta$. | AB cuts the parallel lines; these are alternate interior angles by [T-A02-01](02-parallel-lines-and-transversals.md#3-derive-alternate-angle-equality). |
 | $m\angle CAE=m\angle ACB=\gamma$. | AC cuts the same parallel lines; again use alternate interior angles. |
 | $m\angle BAC=\alpha$. | The label $\alpha$ names the interior-angle measure at A. |
-| $\beta+\alpha+\gamma=180^\circ$. | DAB, BAC and CAE exactly partition a straight turn at A, so apply [T-A01-01](01-angles-at-a-point-and-on-a-line.md#straight-line-sum). |
+| $\beta+\alpha+\gamma=180^\circ$. | DAB, BAC and CAE exactly partition a straight turn at A, so apply [T-A01-01](01-angles-at-a-point-and-on-a-line.md#3-straight-line-sums). |
 
 The angles transferred to A are the original base angles, so this proves the stated sum. No special side lengths or angle values were chosen. The argument applies to acute, right and obtuse triangles alike.
 
@@ -121,7 +122,7 @@ This argument does not claim that every triangle has a non-acute angle. Acute tr
 
 **Proof:** if two triangles have corresponding first and second angle measures $\alpha$ and $\beta$, each third measure is $180^\circ-\alpha-\beta$. Hence the third measures are equal.
 
-“Corresponding” here means the pairs have been explicitly matched; it is not an assertion of congruence. Equal angle data alone do not establish equal side lengths. Congruence criteria are studied in [C01](../congruence/01-congruence-and-correspondence.md)–[C02](../congruence/02-triangle-congruence-criteria.md), and similarity later in [S01](../similarity/01-similarity-and-enlargement.md#aa-similarity).
+“Corresponding” here means the pairs have been explicitly matched; it is not an assertion of congruence. Equal angle data alone do not establish equal side lengths. Congruence criteria are studied in [C01](../congruence/01-congruence-and-correspondence.md)–[C02](../congruence/02-triangle-congruence-criteria.md), and similarity later in [S01](../similarity/01-similarity-and-enlargement.md#5-why-aa-is-sufficient-for-triangles).
 
 ### Worked example 5 — compare two triangles
 
@@ -140,7 +141,7 @@ This argument does not claim that every triangle has a non-acute angle. Acute tr
 
 **Question.** Find $\alpha,\beta,\gamma$ in Figure 3.
 
-**Solution.** In triangle AOB, $\alpha=180^\circ-52^\circ-64^\circ=64^\circ$. The crossing gives $\beta=\alpha=64^\circ$ by [vertical-angle equality](01-angles-at-a-point-and-on-a-line.md#vertical-angle-theorem). In triangle COD, $\gamma=180^\circ-71^\circ-64^\circ=45^\circ$.
+**Solution.** In triangle AOB, $\alpha=180^\circ-52^\circ-64^\circ=64^\circ$. The crossing gives $\beta=\alpha=64^\circ$ by [vertical-angle equality](01-angles-at-a-point-and-on-a-line.md#theorem-t-a01-03--vertically-opposite-angles-have-equal-measures). In triangle COD, $\gamma=180^\circ-71^\circ-64^\circ=45^\circ$.
 
 **Answer:** **$\alpha=64^\circ$, $\beta=64^\circ$, $\gamma=45^\circ$**.
 
@@ -148,7 +149,7 @@ This argument does not claim that every triangle has a non-acute angle. Acute tr
 
 ## 6. What has not yet been proved
 
-The [side definition of isosceles](../foundations/03-figures-and-classification.md#triangle-types) says at least two side lengths are equal. It does not itself prove equal base angles. If $AB=AC$ and the angle at A is 40°, the triangle sum gives only that B and C total 140°; the additional step establishing their equality needs an isosceles angle theorem. The proof from congruence appears in [C02's supporting lemma](../congruence/02-triangle-congruence-criteria.md#isosceles-supporting-lemma), with its converse and applications in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-equivalence). Those results become available after that later work, not from the triangle sum alone.
+The [side definition of isosceles](../foundations/03-figures-and-classification.md#3-classifying-triangles-in-two-ways) says at least two side lengths are equal. It does not itself prove equal base angles. If $AB=AC$ and the angle at A is 40°, the triangle sum gives only that B and C total 140°; the additional step establishing their equality needs an isosceles angle theorem. The proof from congruence appears in [C02's supporting lemma](../congruence/02-triangle-congruence-criteria.md#3-a-supporting-lemma-needed-before-sss), with its converse and applications in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#2-isosceles-results-and-their-converses). Those results become available after that later work, not from the triangle sum alone.
 
 Likewise, tearing or folding the corners of paper triangles can suggest the 180° result, but approximate physical fits do not replace the general proof in Section 2. The result is a theorem of the Euclidean setting used here, not a conclusion from testing a finite collection of paper shapes.
 

@@ -23,7 +23,6 @@
 19. For every rectangle of perimeter p > 0, sides x and p/2 − x satisfy 0 < x < p/2. Completing the square gives **K = p²/16 − (x − p/4)² ≤ p²/16**, with equality exactly at x = p/4. This all-input argument replaces the finite sampling claim.
 20. K = bc sin A/2 and a = 2R sin A imply **abc = 4RK**, hence R = abc/(4K). Splitting the triangle into three inradius-height triangles gives **K = rs**, so r = K/s. For 13–14–15 with K = 84 and s = 21, **R = 65/8** and **r = 4**. One circle goes through vertices; the other touches sides, so different radii are expected.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **One half.** E2. **K = rs.** E3. **The square.** E4. **No.**

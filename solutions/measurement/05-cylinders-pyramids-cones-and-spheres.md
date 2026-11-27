@@ -37,7 +37,6 @@
 29. Compare each with a right prism: volumes are **$6(4)=24\text{ cm}^3$** and **$6(8)=48\text{ cm}^3$**. Their heights differ. Equal fractions refer to different physical heights and different layer thicknesses, so the required common-height comparison is missing.
 30. Each slab has volume $10(0.2)=2\text{ cm}^3$; the finite stack has **200 cm³** before and after sliding. Rigid translations preserve each slab's volume and the slab interiors remain disjoint; finite volume additivity proves the equality. At a join, the union can contain two offset footprints in that plane, with area greater than 10 cm². Such boundary faces have zero three-dimensional volume, so they do not change the finite sum. This exact finite argument avoids asserting a false all-level section equality for the stepped stack.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** 12π cm³.

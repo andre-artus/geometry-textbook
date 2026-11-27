@@ -3,10 +3,10 @@
 [Previous: composing transformations](02-composing-transformations.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/transformations/03-similarity-transformations.md)
 
 **Place in the book:** Part VI, transformations and symmetry.  
-**Prerequisites:** [S01's positive dilation and similarity proofs](../similarity/01-similarity-and-enlargement.md), [S03's midpoint theorem](../similarity/03-midpoints-medians-and-right-triangles.md#midpoint-theorem), [S04's measure factors](../similarity/04-length-area-and-volume-scale.md), and [X01–X02's point rules, inverses and composition](02-composing-transformations.md).  
+**Prerequisites:** [S01's positive dilation and similarity proofs](../similarity/01-similarity-and-enlargement.md), [S03's midpoint theorem](../similarity/03-midpoints-medians-and-right-triangles.md#1-a-line-joining-two-midpoints), [S04's measure factors](../similarity/04-length-area-and-volume-scale.md), and [X01–X02's point rules, inverses and composition](02-composing-transformations.md).\
 **You will learn to:** compose similarities, distinguish an overall factor from a dilation centre, move a centre when changing order, and verify a proposed whole-figure match.
 
-**CAPS reference:** recognition, investigated criteria and proportional enlargement effects have separate [source notes](../../reference/caps-cross-reference.md#similarity-treatment). The particular composition, centre-change and determination proofs below have no verified first-introduction grade assigned.
+**CAPS reference:** recognition, investigated criteria and proportional enlargement effects have separate [source notes](../../reference/caps-cross-reference.md#similarity-enlargement-and-proportional-division-proofs). The particular composition, centre-change and determination proofs below have no verified first-introduction grade assigned.
 
 ## Diagnostic — choose your route
 
@@ -21,7 +21,7 @@
 
 > **Definition — similarity transformation.** A finite composition of the rigid motions and positive dilations already defined in S01 is a similarity transformation. It maps the whole plane bijectively, preserves angle sizes and multiplies every point-to-point distance by one positive length factor k.
 
-The last properties follow from [S01](../similarity/01-similarity-and-enlargement.md#dilation-properties); they are not new axioms. Two figures are **[similar](../similarity/01-similarity-and-enlargement.md#similarity)** when one such rule maps one exactly onto the other, with the declared correspondence. A similarity can reverse handedness if its sequence contains a reflection.
+The last properties follow from [S01](../similarity/01-similarity-and-enlargement.md#theorem-t-s01-01--a-positive-dilation-scales-every-distance-by-k-and-preserves-angles); they are not new axioms. Two figures are **[similar](../similarity/01-similarity-and-enlargement.md#4-similarity-is-a-whole-figure-relationship)** when one such rule maps one exactly onto the other, with the declared correspondence. A similarity can reverse handedness if its sequence contains a reflection.
 
 For P′ = f(P), Q′ = f(Q), write **P′Q′ = kPQ**. Any distinct P and Q determine k from their distance ratio. That same k must work for every other pair. It is a length factor: areas have factor k², and corresponding similar elementary solids have volume factor k³ by S04.
 
@@ -47,7 +47,7 @@ A point sent to the opposite ray can still arise from a similarity: apply a posi
 
 ### Theorem T-X03-01 — composition and inverse factors
 
-If f has factor a > 0 and g has factor b > 0, then **g ∘ f has factor ba**: a distance L becomes aL and then baL. Angles remain preserved, and the inverse sequence is permitted. Reversing the sequence and inverting its steps gives factor **1/(ba)**, by [X02's inverse-order argument](02-composing-transformations.md#inverse). The factors multiply in either order, although the full point rules need not commute.
+If f has factor a > 0 and g has factor b > 0, then **g ∘ f has factor ba**: a distance L becomes aL and then baL. Angles remain preserved, and the inverse sequence is permitted. Reversing the sequence and inverting its steps gives factor **1/(ba)**, by [X02's inverse-order argument](02-composing-transformations.md#2-undoing-a-sequence). The factors multiply in either order, although the full point rules need not commute.
 
 Parentheses may regroup a sequence without reordering it: h ∘ (g ∘ f) and (h ∘ g) ∘ f both send P to h(g(f(P))). This is the associative property of composition, and allows the adjacent inverse steps below to cancel.
 
@@ -97,7 +97,7 @@ For an elementary rigid motion or its finite composition F,
 
 $$F\circ D_{O,k}=D_{F(O),k}\circ F.$$
 
-For P = O, both sides give F(O). For P ≠ O, let P₁ = D(O, k)(P). F maps ray OP onto ray F(O)F(P), by [X01](01-isometries.md#isometry-invariants), and preserves distances. Thus F(P₁) lies on that ray with distance k × F(O)F(P) from F(O). Ray-distance uniqueness makes it exactly the right-hand dilation image. The identity holds at every point.
+For P = O, both sides give F(O). For P ≠ O, let P₁ = D(O, k)(P). F maps ray OP onto ray F(O)F(P), by [X01](01-isometries.md#6-what-an-isometry-carries-with-it), and preserves distances. Thus F(P₁) lies on that ray with distance k × F(O)F(P) from F(O). Ray-distance uniqueness makes it exactly the right-hand dilation image. The identity holds at every point.
 
 In words: to perform F first instead, move the dilation centre **with F**. If F fixes O, the two original rules commute. This applies to a rotation about O or a reflection in a line through O. If k ≠ 1 and F moves O, they do not commute: evaluate both orders at O and use the dilation's unique fixed point.
 
@@ -118,13 +118,13 @@ For a proposed pure positive dilation with A ≠ A′ and B ≠ B′, its centre
 
 *Figure 5. Here OA = 3, OB = 4 and AB = 5 units. The factor-3 image has OA′ = 9, OB′ = 12 and A′B′ = 15. These data form a consistent right triangle. Schematic.*
 
-For a general triangle match, establish **[AA, SAS or SSS similarity](../similarity/02-similarity-criteria-and-parallel-division.md#similarity-criteria)** with a consistent correspondence. Scale about one vertex to match a side, then use the existing congruence criterion to justify an isometric fit. Equal polygon angle lists alone remain insufficient, as [S01's two rectangles](../similarity/01-similarity-and-enlargement.md#aa-similarity) demonstrate.
+For a general triangle match, establish **[AA, SAS or SSS similarity](../similarity/02-similarity-criteria-and-parallel-division.md#1-scale-then-apply-an-existing-congruence-criterion)** with a consistent correspondence. Scale about one vertex to match a side, then use the existing congruence criterion to justify an isometric fit. Equal polygon angle lists alone remain insufficient, as [S01's two rectangles](../similarity/01-similarity-and-enlargement.md#5-why-aa-is-sufficient-for-triangles) demonstrate.
 
 ### Theorem T-X03-05 — fixed points and three-point agreement
 
 **A similarity of factor k ≠ 1 has at most one fixed point.** Two distinct fixed points P, Q would give PQ = kPQ with PQ > 0, forcing k = 1. This argument is a uniqueness restriction, not an existence proof for every rule.
 
-**Two known similarities agreeing on three non-collinear points agree everywhere.** Their common images A′ and B′ first force the same factor: A′B′/AB is the factor for each. For any X their candidate images U, V are then equally far from each of the common anchors A′, B′, C′. If U ≠ V, C05's perpendicular-bisector locus would put all three anchors on one line. Similarities preserve non-collinearity, by scaling and X01, so this is impossible. The argument extends [X02's three-point theorem](02-composing-transformations.md#three-point-determination); it still compares rules **already known to be similarities**.
+**Two known similarities agreeing on three non-collinear points agree everywhere.** Their common images A′ and B′ first force the same factor: A′B′/AB is the factor for each. For any X their candidate images U, V are then equally far from each of the common anchors A′, B′, C′. If U ≠ V, C05's perpendicular-bisector locus would put all three anchors on one line. Similarities preserve non-collinearity, by scaling and X01, so this is impossible. The argument extends [X02's three-point theorem](02-composing-transformations.md#8-when-three-point-pairs-determine-the-whole-isometry); it still compares rules **already known to be similarities**.
 
 ## 7. Exercises
 

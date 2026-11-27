@@ -16,14 +16,13 @@
 10. **No.** Parallel lines would force the alternate interior pair 4 and 6 to have equal measures by T-A02-01. The supplied exact measures 70° and 75° are unequal, so that necessary condition fails. Approximate measured values would require their uncertainty to be considered instead of this exact-data argument.
 11. Angles 1 and 3 are vertically opposite at a single crossing. Their equality is already guaranteed by A01, whether line k is parallel to ell or not. It imposes no angle relationship between the crossings P and Q, so it cannot serve as one of the converse tests.
 12. **No.** Their co-interior sum is 120°, not 180°, so the exact data exclude parallelism. If both readings are the same value u, the supplementary test requires $u+u=180$, so **each must be 90°**. Equality alone is not the co-interior test.
-13. By [T-A01-04](../../chapters/angles/01-angles-at-a-point-and-on-a-line.md#perpendicular-crossing), both perpendicular crossings have four 90° angles. In particular, an identified corresponding pair is equal. Under the stated coplanarity and distinct-intersection conditions, the reverse direction of E-P2 proves the two lines parallel.
+13. By [T-A01-04](../../chapters/angles/01-angles-at-a-point-and-on-a-line.md#corollary-t-a01-04--a-perpendicular-crossing-has-four-right-angles), both perpendicular crossings have four 90° angles. In particular, an identified corresponding pair is equal. Under the stated coplanarity and distinct-intersection conditions, the reverse direction of E-P2 proves the two lines parallel.
 14. Start with the given $m\angle3=m\angle5$. Vertically opposite equality at P gives $m\angle1=m\angle3$. Thus $m\angle1=m\angle5$, a corresponding equality. E-P2 in reverse supplies parallelism. Using “alternate angles are equal because the lines are parallel” here would reverse the required logical order.
 15. **No.** The rays' incidences, the sectors' positions relative to the transversal and the chosen direction along it are preserved by rotating the whole diagram. Match the same side of the transversal and the same directed transversal arm for corresponding pairs. “Top right on this screen” is only a convenient description in a particular drawing orientation.
 16. Angles 2 and 3 form a local linear pair regardless of parallelism, so $x+(2x-15)=180$. This gives $3x=195$ and **$x=65$**. Thus angles 2 and 6 are 65°, and angle 3 is 115°. Their supplied corresponding equality, **2 = 6**, proves parallelism by E-P2 in reverse.
 
     Another valid order is to prove parallelism immediately from 2 = 6, then apply the co-interior theorem to 3 and 6 to obtain the same equation. What is invalid is to cite parallelism as a premise before supplying its justification. Once parallelism is established, the derived co-interior sum is a valid check: $115+65=180$.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** Angle 6.

@@ -3,10 +3,10 @@
 [Previous: Pythagoras and its converse](02-pythagoras-and-its-converse.md) · [Home](../../README.md) · [Solutions](../../solutions/measurement/03-measuring-circles.md)
 
 **Place in the book:** Part IV, measurement in the plane and in space.  
-**Prerequisites:** [circle and disk vocabulary](../foundations/03-figures-and-classification.md#circle-parts), [M01's triangle and composite areas](01-area-by-rearrangement.md), and [exact roots and approximations](02-pythagoras-and-its-converse.md#squares-roots). A fractions-and-ratios refresher is supplied here.  
+**Prerequisites:** [circle and disk vocabulary](../foundations/03-figures-and-classification.md#parts-of-a-circle), [M01's triangle and composite areas](01-area-by-rearrangement.md), and [exact roots and approximations](02-pythagoras-and-its-converse.md#1-refresher-squares-roots-and-exact-lengths). A fractions-and-ratios refresher is supplied here.\
 **You will learn to:** interpret π, calculate circumference and disk area, use degree fractions for arcs and sectors, and distinguish curved length from the complete boundary of a region.
 
-**CAPS reference:** the Grade 8 clarification identifies circumference and area of circles as new relative to Grade 7. See the [source notes](../../reference/caps-cross-reference.md#plane-measurement). No single grade is assigned here to the additional sector, annulus and limiting arguments.
+**CAPS reference:** the Grade 8 clarification identifies circumference and area of circles as new relative to Grade 7. See the [source notes](../../reference/caps-cross-reference.md#plane-formulas-pythagoras-and-circles). No single grade is assigned here to the additional sector, annulus and limiting arguments.
 
 ## Diagnostic — choose your route
 
@@ -28,7 +28,7 @@ For an angle whose **numerical degree reading** is θ, its fraction of a full tu
 <a id="pi-circumference"></a>
 ## 2. Circumference and π
 
-Recall that a **[circle](../foundations/03-figures-and-classification.md#circle)** is the positive-radius boundary, a **disk** includes its interior, and **circumference** is the boundary's length. Write r for the radius length, d = 2r for the diameter length, and C for circumference. Here C is a measurement variable, not a point label.
+Recall that a **[circle](../foundations/03-figures-and-classification.md#6-circles-and-their-parts)** is the positive-radius boundary, a **disk** includes its interior, and **circumference** is the boundary's length. Write r for the radius length, d = 2r for the diameter length, and C for circumference. Here C is a measurement variable, not a point label.
 
 > **Accepted circle-measurement fact E-MC1.** In Euclidean geometry the circumference-to-diameter ratio is the same positive number for every circle. We denote that number by π, pronounced “pie”. The existence and universality of this curved-length ratio are accepted here, not proved by measuring a few circles. Similarity later gives further context for the common ratio.
 

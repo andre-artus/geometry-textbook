@@ -23,7 +23,6 @@
 19. For x = 1 cm, **L = 2 + √2 cm**. Each old-edge remainder is L − 2 = **√2 cm**. Each cut edge is the hypotenuse of a 1 cm by 1 cm right triangle, hence also **√2 cm**. The removed-corner regions around each grid vertex form squares of that same side. Thus both new tile types have side **√2 cm**, and the octagon has all edges equal with 135° corners.
 20. Let the common interior angle be α = (n − 2)180°/n. Interior bisectors at consecutive A and B meet at O by E-CX3, since their positive base angles α/2 total less than 180°. Triangle ABO is isosceles. For the next C, SAS on ABO and CBO uses equal sides AB/BC, common BO and the equal half-angles at B. It gives OC = OA and the interior half-angle ray at C. Convexity and the chosen inner half-planes fix the correct ray. Repeat around the polygon: O lies inside all edge half-planes, all radii agree, and every central triangle has angle 180° − α = **360°/n**. Three vertices give a unique circumcentre. Reflection preserving the polygon must preserve that centre, so its axis passes through O. For each of the n possible images of one vertex, equal central spacing supplies one reflection axis; a fixed vertex uses its own radial axis, while distinct image vertices determine their chord's perpendicular bisector. There are at least and at most n such axes, hence **exactly n**.
 
-<a id="exit-check"></a>
 ## Exit check
 
 E1. **45° and order 8**.  

@@ -25,7 +25,6 @@
 19. First check **every branch**: two circle intersections ordinarily give a second solution below AB, unless a half-plane restriction removes it. Second check **all prescribed conditions and boundary/existence data**: a point must satisfy every radius condition and the problem's domain, and tangent or disjoint circles give different counts. A drawing of one meeting point neither establishes uniqueness nor audits the full specification.
 20. Take **AB = 6 units** and require **PA = PB = r**. Choose **r = 2** for no points (6 > 4), **r = 3** for the single midpoint (6 = 6), and **r = 5** for two off-line points (0 < 6 < 10). E-CX1 justifies each count. These are existence counts for fixed A/B, not counts of different congruence classes.
 
-<a id="exit-check"></a>
 ## Exit check
 
 - **E1:** The entire perpendicular bisector of AB, including its midpoint.

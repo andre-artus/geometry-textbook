@@ -3,10 +3,10 @@
 [Previous: straightedge-and-compass constructions](04-straightedge-and-compass-constructions.md) · [Home](../../README.md) · [Theorems](../../reference/theorems.md) · [Solutions](../../solutions/congruence/05-why-constructions-work-and-loci.md)
 
 **Place in the book:** Part III, congruence, constructions and geometric proof.  
-**Prerequisites:** [C04's procedures and existence foundations](04-straightedge-and-compass-constructions.md#construction-foundations), [C02's congruence criteria](02-triangle-congruence-criteria.md), [C03's geometric proofs](03-triangle-and-quadrilateral-proofs.md), and [F04's two-way reasoning](../foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if).  
+**Prerequisites:** [C04's procedures and existence foundations](04-straightedge-and-compass-constructions.md#2-state-the-existence-facts-we-use), [C02's congruence criteria](02-triangle-congruence-criteria.md), [C03's geometric proofs](03-triangle-and-quadrilateral-proofs.md), and [F04's two-way reasoning](../foundations/04-mathematical-statements-and-reasoning.md#if-and-only-if).\
 **You will learn to:** prove construction claims, describe complete sets of points satisfying a condition, combine conditions, and distinguish existence from uniqueness of position or congruence class.
 
-**CAPS reference:** the construction investigations linked in C04 provide context. The locus language and connected proof sequence here have **no verified single CAPS first-introduction grade**; see the [scoped notes](../../reference/caps-cross-reference.md#construction-treatment).
+**CAPS reference:** the construction investigations linked in C04 provide context. The locus language and connected proof sequence here have **no verified single CAPS first-introduction grade**; see the [scoped notes](../../reference/caps-cross-reference.md#construction-procedures-and-their-justification).
 
 ## Diagnostic — choose your route
 
@@ -22,7 +22,7 @@
 **Correctness:** does the resulting object have every required property?  
 **Uniqueness:** is there one position, several positions, or one class up to congruence?
 
-These questions are related but different. [E-CX1–E-CX3](04-straightedge-and-compass-constructions.md#construction-foundations) explicitly accept particular Euclidean intersection facts. Congruence can then establish a construction's correctness or uniqueness without pretending to prove those starting existence facts.
+These questions are related but different. [E-CX1–E-CX3](04-straightedge-and-compass-constructions.md#2-state-the-existence-facts-we-use) explicitly accept particular Euclidean intersection facts. Congruence can then establish a construction's correctness or uniqueness without pretending to prove those starting existence facts.
 
 <a id="equidistant-locus"></a>
 ## 2. Equal distances from two points
@@ -66,9 +66,9 @@ Now **SSS gives VAX ≅ VBX** from VA = VB, AX = BX and shared VX. Corresponding
 
 **From P off the line:** the initial circle gives PA = PB. The circles centred at A/B with radius AP contain P and a second intersection Q on the other side of AB. Both satisfy the equal-distance condition, so PQ is the perpendicular bisector by T-C05-01. It meets the given line at a right angle at H. The radius condition for the second circles is valid: P is already an off-line intersection of circles with those centres and radii, so E-CX1 requires two intersections, not a tangent boundary case.
 
-**Uniqueness:** suppose distinct H/K on the line were both feet from external P. Triangle PHK would have right angles at H and K, contradicting [T-A03-03](../angles/03-triangle-angle-theorems.md#right-obtuse-consequences). Thus the foot is unique. At a point on a line, the specified 90° ray in each half-plane is unique by C01's ray-placement fact; the two opposite rays form one perpendicular line.
+**Uniqueness:** suppose distinct H/K on the line were both feet from external P. Triangle PHK would have right angles at H and K, contradicting [T-A03-03](../angles/03-triangle-angle-theorems.md#4-consequences-of-positivity). Thus the foot is unique. At a point on a line, the specified 90° ray in each half-plane is unique by C01's ray-placement fact; the two opposite rays form one perpendicular line.
 
-The double-perpendicular parallel construction follows directly from [T-A02-05](../angles/02-parallel-lines-and-transversals.md#common-perpendicular). Existence and uniqueness of the parallel through an external point are already part of the accepted Euclidean foundation E-P1.
+The double-perpendicular parallel construction follows directly from [T-A02-05](../angles/02-parallel-lines-and-transversals.md#corollary-t-a02-05--two-distinct-coplanar-lines-perpendicular-to-the-same-transversal-are-parallel). Existence and uniqueness of the parallel through an external point are already part of the accepted Euclidean foundation E-P1.
 
 <a id="triangle-existence"></a>
 ## 5. Existence and uniqueness for triangle constructions
@@ -97,7 +97,7 @@ Conversely, if such a right triangle exists, reflect A in line BC to A′. Then 
 
 The perpendiculars at A/B are parallel by the common-perpendicular theorem. The perpendicular at D to AD is parallel to AB. It meets B's perpendicular because those lines are not parallel; they have the same right-angle relationship as AB and BC. Choose D in the intended half-plane, so the boundary is the simple rectangle A–B–C–D.
 
-Angles A, B and D are right by construction; the quadrilateral sum gives C = 90°. The four-right-angle test [T-C03-06](03-triangle-and-quadrilateral-proofs.md#standard-definitions) establishes rectangle membership. [T-C03-03](03-triangle-and-quadrilateral-proofs.md#parallelogram-properties) now gives **CD = AB and BC = AD**. The construction did not assume those opposite lengths by reading the picture.
+Angles A, B and D are right by construction; the quadrilateral sum gives C = 90°. The four-right-angle test [T-C03-06](03-triangle-and-quadrilateral-proofs.md#5-justify-the-common-alternative-definitions) establishes rectangle membership. [T-C03-03](03-triangle-and-quadrilateral-proofs.md#theorem-t-c03-03--parallelogram-opposite-sides-and-angles-are-equal-adjacent-angles-are-supplementary) now gives **CD = AB and BC = AD**. The construction did not assume those opposite lengths by reading the picture.
 
 <a id="locus"></a>
 ## 7. A locus is the complete set of solutions
@@ -108,7 +108,7 @@ To prove “the locus is this line”, show both that **every point on the line 
 
 | Condition | Complete locus |
 | --- | --- |
-| PA = r, with fixed A and r > 0 | The [circle](../foundations/03-figures-and-classification.md#circle) of centre A and radius r, by definition. |
+| PA = r, with fixed A and r > 0 | The [circle](../foundations/03-figures-and-classification.md#6-circles-and-their-parts) of centre A and radius r, by definition. |
 | PA = PB, with distinct fixed A/B | The complete perpendicular bisector of AB, including its midpoint, by T-C05-01. |
 | PA < r | The interior of the circle; its boundary is excluded. |
 | PA ≤ r | The disk including its boundary. The symbol ≤ means “less than or equal to”. |
@@ -124,7 +124,7 @@ The equality PA = r specifies the circle boundary, not the whole filled disk. It
 
 > **Definition — distance from a point to a line.** If H is the perpendicular foot from P to line ℓ, the distance from P to ℓ is PH. A point on ℓ has distance zero. The foot is unique by T-C05-04.
 
-This definition uses the entire line. H may lie outside a particular segment shown on it. At this point we have not yet proved that the perpendicular is the shortest joining segment; [M02 supplies that comparison from Pythagoras](../measurement/02-pythagoras-and-its-converse.md#shortest-distance). Do not substitute an arbitrary slant distance for PH.
+This definition uses the entire line. H may lie outside a particular segment shown on it. At this point we have not yet proved that the perpendicular is the shortest joining segment; [M02 supplies that comparison from Pythagoras](../measurement/02-pythagoras-and-its-converse.md#theorem-t-m02-03--the-perpendicular-gives-the-shortest-distance-to-a-line). Do not substitute an arbitrary slant distance for PH.
 
 ### Theorem T-C05-07 — the points at fixed positive distance d from a line form two parallel lines
 

@@ -3,10 +3,10 @@
 [Previous: area by rearrangement](01-area-by-rearrangement.md) · [Home](../../README.md) · [Solutions](../../solutions/measurement/02-pythagoras-and-its-converse.md)
 
 **Place in the book:** Part IV, measurement in the plane and in space.  
-**Prerequisites:** [M01's area formulas](01-area-by-rearrangement.md), [right-triangle angle complements](../angles/03-triangle-angle-theorems.md#right-obtuse-consequences), [triangle congruence](../congruence/02-triangle-congruence-criteria.md), and [perpendicular constructions](../congruence/04-straightedge-and-compass-constructions.md#perpendicular-constructions). The squares-and-roots refresher is supplied below.  
+**Prerequisites:** [M01's area formulas](01-area-by-rearrangement.md), [right-triangle angle complements](../angles/03-triangle-angle-theorems.md#4-consequences-of-positivity), [triangle congruence](../congruence/02-triangle-congruence-criteria.md), and [perpendicular constructions](../congruence/04-straightedge-and-compass-constructions.md#5-perpendiculars-and-a-parallel-through-a-point). The squares-and-roots refresher is supplied below.\
 **You will learn to:** prove the right-triangle side relationship, select addition or subtraction, distinguish exact roots from rounded lengths, and prove the converse without assuming the desired right angle.
 
-**CAPS reference:** Pythagoras is introduced and applied in Grade 8; the official Grade 9 notes explicitly identify that earlier introduction. See the [source notes](../../reference/caps-cross-reference.md#plane-measurement). The dissection proof and dependency order are this book's presentation.
+**CAPS reference:** Pythagoras is introduced and applied in Grade 8; the official Grade 9 notes explicitly identify that earlier introduction. See the [source notes](../../reference/caps-cross-reference.md#plane-formulas-pythagoras-and-circles). The dissection proof and dependency order are this book's presentation.
 
 ## Diagnostic — choose your route
 
@@ -36,7 +36,7 @@ For a simple exact-root simplification, **√52 = 2√13**, because the non-nega
 
 ### Theorem T-M02-01 — Pythagoras
 
-For a non-degenerate right triangle with **[legs](../congruence/02-triangle-congruence-criteria.md#rhs)** a/b and hypotenuse c,
+For a non-degenerate right triangle with **[legs](../congruence/02-triangle-congruence-criteria.md#6-rhs-a-right-angle-condition-removes-a-particular-ssa-ambiguity)** a/b and hypotenuse c,
 
 $$a^2+b^2=c^2.$$
 
@@ -117,7 +117,7 @@ For lengths 5, 6, 8, **25 + 36 = 61 ≠ 64**. This triangle is not right: a righ
 
 **Ladder:** a straight 5 m ladder rests against a vertical wall, its foot 1.4 m from the wall on horizontal ground. Wall and ground are perpendicular, so the height reached is **√(5² − 1.4²) = √23.04 = 4.8 m**. The model assumes straight surfaces and the stated right angle; a picture alone would not supply those conditions.
 
-**Isosceles area:** a triangle has sides 13 cm, 13 cm and base 10 cm. Its apex-to-midpoint segment is perpendicular to the base by [T-C03-02](../congruence/03-triangle-and-quadrilateral-proofs.md#isosceles-median), so each half-base is 5 cm. The height is **√(13² − 5²) = 12 cm**, giving area **10 × 12 / 2 = 60 cm²**. The midpoint and perpendicular steps need that isosceles hypothesis.
+**Isosceles area:** a triangle has sides 13 cm, 13 cm and base 10 cm. Its apex-to-midpoint segment is perpendicular to the base by [T-C03-02](../congruence/03-triangle-and-quadrilateral-proofs.md#median-of-a-triangle), so each half-base is 5 cm. The height is **√(13² − 5²) = 12 cm**, giving area **10 × 12 / 2 = 60 cm²**. The midpoint and perpendicular steps need that isosceles hypothesis.
 
 <a id="shortest-distance"></a>
 ### Theorem T-M02-03 — the perpendicular gives the shortest distance to a line
@@ -128,7 +128,7 @@ Let P be off line ℓ and H its unique perpendicular foot. For any other Q on �
 
 *Figure 4. The right-angle condition identifies PH as the perpendicular distance. The general proof applies to every Q ≠ H, rather than just the one drawn example. Schematic.*
 
-This supplies the comparison deliberately deferred when [C05 defined point-to-line distance](../congruence/05-why-constructions-work-and-loci.md#distance-to-line).
+This supplies the comparison deliberately deferred when [C05 defined point-to-line distance](../congruence/05-why-constructions-work-and-loci.md#8-distance-from-a-point-to-a-line).
 
 ## 6. Exercises
 

@@ -5,7 +5,7 @@
 **Place:** Part IX. **Prerequisites:** [T01–T04 trigonometry](04-general-triangle-rules.md), [M04 spatial planes and views](../measurement/04-solids-nets-and-prisms.md), [M05 solids](../measurement/05-cylinders-pyramids-cones-and-spheres.md), and [K03 coordinates](../coordinates/03-slope-lines-and-intersections.md).  
 **Goals:** interpret bearings and vertical angles, choose useful plane sections in space, and calculate bounds under stated measurement assumptions.
 
-**CAPS reference:** spatial trigonometric applications have a Grade 12 treatment; the book's particular models and bounds are not separately graded. See the [notes](../../reference/caps-cross-reference.md#trigonometry-treatment).
+**CAPS reference:** spatial trigonometric applications have a Grade 12 treatment; the book's particular models and bounds are not separately graded. See the [notes](../../reference/caps-cross-reference.md#trigonometry-separately-scoped-treatments).
 
 ## Diagnostic
 

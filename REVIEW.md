@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Topic roadmap](CURRICULUM.md) · [Editorial standards](AUTHORING.md)
 
-**First edition: 24 November 2026; revised 26 November 2026.** All 48 chapters and their matching solution files are complete. The book follows a topic sequence for an older independent learner, with arithmetic and algebra bridges at first use. Grade information is supplementary.
+**First edition: 24 November 2026; revised 27 November 2026.** All 48 chapters and their matching solution files are complete. The book follows a topic sequence for an older independent learner, with arithmetic and algebra bridges at first use. Grade information is supplementary.
 
 ## Coverage
 
@@ -38,7 +38,7 @@ The book distinguishes definitions, accepted foundations and proved results. The
 
 The [CAPS cross-reference](reference/caps-cross-reference.md) is selective. Verified entries name the particular treatment and official source location. Unverified first-introduction grades and enrichment topics remain unassigned. Completion of the textbook does not assert a comprehensive CAPS alignment.
 
-The delivered format is Markdown with separate editable SVGs. Use a reader supporting relative links, SVG, HTML anchors and LaTeX mathematics. A paginated print edition or interactive website would require its own layout work.
+The delivered format is Markdown with separate editable SVGs. Use a reader supporting relative links, SVG, heading links and LaTeX mathematics. A paginated print edition or interactive website would require its own layout work.
 
 ## Revision: 25 November 2026 — Cavalieri
 
@@ -60,8 +60,16 @@ Run `python tools/check_diagram_themes.py` for palette coverage and text-colour 
 
 ## Revision: 26 November 2026 — triangle-angle labels
 
-A03 now uses Greek symbols for angle quantities, with degree symbols on explicit numerical measures. The exterior-angle label is delta; connected-triangle unknowns are alpha, beta and gamma. The [notation guide](reference/notation.md#angle-label-convention) and authoring conventions distinguish these from numerical parameters such as x in x°. Chapter equations, captions, exercises, solutions and accessible SVG descriptions were updated together. The three SVGs retain their geometric/style attributes and both colour themes. All three were rendered and inspected in light and dark modes; book, theme and triangle/polygon mathematical checks passed.
+A03 now uses Greek symbols for angle quantities, with degree symbols on explicit numerical measures. The exterior-angle label is delta; connected-triangle unknowns are alpha, beta and gamma. The [notation guide](reference/notation.md#angle-labels-and-degree-symbols) and authoring conventions distinguish these from numerical parameters such as x in x°. Chapter equations, captions, exercises, solutions and accessible SVG descriptions were updated together. The three SVGs retain their geometric/style attributes and both colour themes. All three were rendered and inspected in light and dark modes; book, theme and triangle/polygon mathematical checks passed.
 
 ## Revision: 26 November 2026 — Greek-letter reference
 
 The [Greek-letter table](reference/greek-letters.md) lists all 24 letters in order, with genuine Greek upper/lower-case characters, Latin transliterations and friendly English pronunciation guides. It explains selected pronunciation variants, mathematical glyph variants, final sigma, lookalikes and the distinction between a letter’s name and its locally defined meaning. University and Unicode sources support the linguistic reference. Navigation from the home page, notation guide, definitions index and A03 makes it available at first use. The alphabet order, character identities, table structure and local links were checked.
+
+## Revision: 27 November 2026 — portable internal links
+
+The reported links to earlier transformation entries, similarity notes and perpendicular lines targeted custom HTML IDs. The earlier source checker accepted those IDs, which did not establish compatibility with readers that ignore them. Internal links now target actual Markdown headings. The migration added 64 definition/term headings and updated 906 fragment links throughout the book, including incoming links from the definitions and theorem indexes. Legacy HTML aliases are retained where they do not duplicate heading IDs; no active book link needs them.
+
+The checker now requires heading-based destinations, ignores fenced examples and accounts for repeated headings. Regression checks cover all three reported links with HTML anchors removed. Chapter, solution and reference body text/equations were checked against the previous revision: the migration changed headings, aliases and link targets rather than the mathematical content. The diagram files and their themes were untouched.
+
+A separate Markdown render with every custom HTML anchor removed resolved all 1,802 local document/resource links, including 1,058 heading fragments and all 203 links in the definitions index. Browser click-and-scroll checks passed for the three reported examples and cross-file links to the point and perpendicular-line definitions. The whole-book, focused mathematical and diagram-theme checks also passed.

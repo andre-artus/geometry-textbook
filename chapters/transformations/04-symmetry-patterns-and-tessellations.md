@@ -6,7 +6,7 @@
 **Prerequisites:** [X02's composition, invariant sets and reflection pairs](02-composing-transformations.md), [A04's polygon angles](../angles/04-quadrilateral-and-polygon-angles.md), [C03's triangle/quadrilateral results](../congruence/03-triangle-and-quadrilateral-proofs.md), and [C05's centre and locus arguments](../congruence/05-why-constructions-work-and-loci.md).  
 **You will learn to:** state exactly what a symmetry preserves, count polygon symmetries with reasons, distinguish finite figures from infinite patterns, and prove elementary tiling results.
 
-**CAPS reference:** informal pattern description and tiling activities precede the Senior Phase motion work. The [source notes](../../reference/caps-cross-reference.md#symmetry-and-tiling) separate those activities from the regular-polygon and tessellation proofs developed here; unverified earliest introduction grades remain unassigned.
+**CAPS reference:** informal pattern description and tiling activities precede the Senior Phase motion work. The [source notes](../../reference/caps-cross-reference.md#symmetry-patterns-and-tessellation) separate those activities from the regular-polygon and tessellation proofs developed here; unverified earliest introduction grades remain unassigned.
 
 Suggested sessions: Sections 1–3 for exact symmetry, Sections 4–6 for patterns and tessellations. A finite drawing illustrates an infinite tiling; the continuation rule must explain what happens beyond its border.
 
@@ -23,14 +23,16 @@ Suggested sessions: Sections 1–3 for exact symmetry, Sections 4–6 for patter
 
 > **Definition — symmetry.** A symmetry of a figure S is an isometry f with **f(S) = S**. Individual points may move; the whole figure returns as a set. A mirror axis or rotational symmetry must also preserve any colours, labels or decorations that are specified as part of S.
 
-Use [X02's invariant-set distinction](02-composing-transformations.md#invariant-set): “maps onto itself” does not mean “fixes each point”. The square outline has four mirror axes, but writing a different permanent letter at each vertex can remove them. In diagrams below, vertex letters are reference names unless explicitly declared decorations.
+Use [X02's invariant-set distinction](02-composing-transformations.md#6-a-fixed-point-is-different-from-an-invariant-set): “maps onto itself” does not mean “fixes each point”. The square outline has four mirror axes, but writing a different permanent letter at each vertex can remove them. In diagrams below, vertex letters are reference names unless explicitly declared decorations.
 
 <a id="line-rotational-symmetry"></a>
+### Line and rotational symmetry
+
 > **Definitions — line and rotational symmetry.** A line ℓ is a mirror axis, or line of symmetry, when reflection in ℓ maps the figure onto itself. A rotational symmetry is a rotation mapping it onto itself. A non-trivial rotational symmetry turns by more than 0° and less than 360° in one chosen sense.
 
 ### Theorem T-X04-01 — combine and reverse symmetries
 
-Identity is a symmetry of every figure. If f(S) = S and g(S) = S, then g(f(S)) = g(S) = S, so g ∘ f is a symmetry too. Applying f⁻¹ to f(S) = S gives f⁻¹(S) = S, so the inverse is a symmetry. In particular, two mirror symmetries through intersecting axes give the double-angle rotational symmetry proved in [X02](02-composing-transformations.md#intersecting-reflections).
+Identity is a symmetry of every figure. If f(S) = S and g(S) = S, then g(f(S)) = g(S) = S, so g ∘ f is a symmetry too. Applying f⁻¹ to f(S) = S gives f⁻¹(S) = S, so the inverse is a symmetry. In particular, two mirror symmetries through intersecting axes give the double-angle rotational symmetry proved in [X02](02-composing-transformations.md#5-two-intersecting-mirrors-produce-a-rotation).
 
 <a id="rotational-order"></a>
 ## 2. Counting finite rotational symmetries
@@ -66,9 +68,9 @@ For rectangles and rhombi, [C03's diagonal and midpoint properties](../congruenc
 
 ### Lemma L-X04-01 — equal central triangles
 
-Take a convex **[regular polygon](../foundations/03-figures-and-classification.md#regular-polygon)** with n ≥ 3 sides, each of length s. Its interior angles all equal **α = (n − 2)180°/n**, by A04. We first justify the central picture instead of assuming that “regular” already means equal circle spacing.
+Take a convex **[regular polygon](../foundations/03-figures-and-classification.md#5-regularity-requires-sides-and-angles)** with n ≥ 3 sides, each of length s. Its interior angles all equal **α = (n − 2)180°/n**, by A04. We first justify the central picture instead of assuming that “regular” already means equal circle spacing.
 
-At consecutive vertices A and B, the interior-angle bisectors meet at O on the inner side of AB: their base angles α/2 are positive and total α < 180°, so [C04's accepted ray-intersection foundation E-CX3](../congruence/04-straightedge-and-compass-constructions.md#construction-foundations) applies. Triangle ABO is isosceles. For the next vertex C, triangles ABO and CBO have AB = BC, common BO and equal included half-angles at B. SAS makes them congruent. Thus OA = OC, and CO is the interior-angle bisector at C. The correct half-plane is fixed by convex boundary order and the unique interior half-angle ray. Repeat around the boundary.
+At consecutive vertices A and B, the interior-angle bisectors meet at O on the inner side of AB: their base angles α/2 are positive and total α < 180°, so [C04's accepted ray-intersection foundation E-CX3](../congruence/04-straightedge-and-compass-constructions.md#2-state-the-existence-facts-we-use) applies. Triangle ABO is isosceles. For the next vertex C, triangles ABO and CBO have AB = BC, common BO and equal included half-angles at B. SAS makes them congruent. Thus OA = OC, and CO is the interior-angle bisector at C. The correct half-plane is fixed by convex boundary order and the unique interior half-angle ray. Repeat around the boundary.
 
 Consequently O lies on the inner side of every edge, hence inside the convex polygon, and all vertex radii agree. The n central triangles are congruent, fill the polygon, and each has apex angle **180° − α = 360°/n**. The centre is unique, since three non-collinear vertices already determine a unique circumcentre by C05.
 
@@ -96,7 +98,7 @@ An unmarked regular decagon has **10 axes**, order **10**, and least positive tu
 
 ### Theorem T-X04-03 — a bounded nonempty figure has no translation or glide symmetry
 
-If a non-zero translation were a symmetry, starting at any point of the figure and repeatedly applying it would produce points advancing by the same positive step along a line. Those points eventually leave every finite circle, contradicting boundedness. A glide symmetry would have its square as a symmetry by T-X04-01, but [X02](02-composing-transformations.md#glide-reflection) makes that square a non-zero translation. Thus it is impossible too.
+If a non-zero translation were a symmetry, starting at any point of the figure and repeatedly applying it would produce points advancing by the same positive step along a line. Those points eventually leave every finite circle, contradicting boundedness. A glide symmetry would have its square as a symmetry by T-X04-01, but [X02](02-composing-transformations.md#7-a-reflection-combined-with-a-slide-along-its-mirror) makes that square a non-zero translation. Thus it is impossible too.
 
 An infinite pattern can have translations and glides. Its visible rectangular crop need not have the same symmetries: boundaries of the crop are not boundaries of the infinite pattern. Conversely, a symmetric tile outline does not guarantee that an arrangement of marked tiles has every symmetry of that outline.
 

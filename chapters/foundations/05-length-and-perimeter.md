@@ -3,11 +3,11 @@
 [Previous: mathematical reasoning](04-mathematical-statements-and-reasoning.md) · [Home](../../README.md) · [Notation](../../reference/notation.md) · [Solutions](../../solutions/foundations/05-length-and-perimeter.md)
 
 **Place in the book:** Part I, language, objects and reasoning.  
-**Prerequisites:** [segments and length notation](01-points-lines-segments-rays.md#segment), [polygon boundaries](03-figures-and-classification.md#polygon), the [reasoning distinctions in F04](04-mathematical-statements-and-reasoning.md), ordinary arithmetic and decimals. The brief decimal refresher below supplies the notation used here.  
+**Prerequisites:** [segments and length notation](01-points-lines-segments-rays.md#line-segment), [polygon boundaries](03-figures-and-classification.md#polygon), the [reasoning distinctions in F04](04-mathematical-statements-and-reasoning.md), ordinary arithmetic and decimals. The brief decimal refresher below supplies the notation used here.\
 **You will learn to:** read a ruler, convert length units, distinguish exact data from measurements, and calculate and justify perimeters, including composite boundaries.  
 **You will need:** paper, a ruler marked in millimetres and, optionally, a measuring tape.
 
-**CAPS reference:** informal perimeter comparison is identified with Grade 3; measurement and recording in standard units with Grade 4. See the [scoped source notes](../../reference/caps-cross-reference.md#length-perimeter-area). The book develops formulas according to its own topic sequence.
+**CAPS reference:** informal perimeter comparison is identified with Grade 3; measurement and recording in standard units with Grade 4. See the [scoped source notes](../../reference/caps-cross-reference.md#length-perimeter-and-area). The book develops formulas according to its own topic sequence.
 
 ## Diagnostic — choose your route
 
@@ -24,7 +24,8 @@
 
 The segment $\overline{AB}$ is an object. Its length $AB$ might be 6.4 cm. The number alone is incomplete unless the unit has already been fixed: 6.4 mm and 6.4 m are very different distances.
 
-<a id="length-addition"></a>
+### Length addition
+
 **Accepted measurement rule — length addition.** If B lies between A and C on one straight segment, then $AC=AB+BC$. Adjacent pieces add without overlap or a gap. Consequently $BC=AC-AB$ when the other two lengths are known. This is part of the elementary length model, not a conclusion obtained by measuring one picture.
 
 Length is unchanged when an object is moved or turned without distortion. A drawing can be resized independently of the stated mathematical length; numerical data and a usable scale, rather than screen size, determine the problem's measurements.
@@ -97,14 +98,14 @@ We use $\approx$ for “approximately equals”: for example, a measured $AB\app
 
 For a [polygon](03-figures-and-classification.md#polygon), add every boundary side exactly once. A diagonal lies between vertices but is not a boundary side, so it is not included. Perimeter is a **length**, with units such as cm, m or km.
 
-For a region with a hole, distinguish the **outer perimeter** from the **total boundary length**, which includes the hole's boundary. [F06](06-area-and-square-units.md#frame) gives an example. State which boundary a practical task requires.
+For a region with a hole, distinguish the **outer perimeter** from the **total boundary length**, which includes the hole's boundary. [F06](06-area-and-square-units.md#5-a-region-can-have-a-hole) gives an example. State which boundary a practical task requires.
 
 <a id="rectangle-measurement"></a>
 ### An explicit starting fact about rectangles
 
 For the measurement chapters, we accept the elementary Euclidean fact that **opposite sides of a rectangle have equal lengths**. Thus a rectangle with adjacent side lengths $l$ and $w$ has boundary lengths $l,w,l,w$. Here $l$ is lower-case L, standing for length, and $w$ stands for width; both are positive lengths. The longer side need not be named first.
 
-This equal-opposite-side fact is not part of the [nested rectangle definition](03-figures-and-classification.md#rectangle). Its independent geometric proof is supplied using congruence in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#parallelogram-properties). Stating it as accepted at this earlier point keeps the dependency visible; the following arithmetic derivation does not pretend to prove that geometric fact.
+This equal-opposite-side fact is not part of the [nested rectangle definition](03-figures-and-classification.md#rectangle). Its independent geometric proof is supplied using congruence in [C03](../congruence/03-triangle-and-quadrilateral-proofs.md#theorem-t-c03-03--parallelogram-opposite-sides-and-angles-are-equal-adjacent-angles-are-supplementary). Stating it as accepted at this earlier point keeps the dependency visible; the following arithmetic derivation does not pretend to prove that geometric fact.
 
 <a id="rectangle-perimeter"></a>
 ### Result T-F05-01 — perimeter of a rectangle
@@ -156,7 +157,7 @@ $$P=AB+BC+CD+DE+EF+FA=(5+2+3+4+8+6)\text{ cm}=28\text{ cm}.$$
 
 ## 6. Reasoning: perimeter does not determine the sides
 
-An 8 cm by 2 cm rectangle and a 6 cm by 4 cm rectangle both have perimeter 20 cm. They have different side lengths. This is a [counterexample](../../reference/reasoning-and-proof.md#counterexample) to the claim that a rectangle's perimeter determines its dimensions uniquely.
+An 8 cm by 2 cm rectangle and a 6 cm by 4 cm rectangle both have perimeter 20 cm. They have different side lengths. This is a [counterexample](../../reference/reasoning-and-proof.md#counterexamples) to the claim that a rectangle's perimeter determines its dimensions uniquely.
 
 Similarly, a longer longest side does not guarantee a greater perimeter: an 8 cm by 1 cm rectangle has perimeter 18 cm, while a 5 cm square has perimeter 20 cm. Compare the entire boundary rather than one selected side.
 

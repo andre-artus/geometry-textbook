@@ -1,0 +1,19 @@
+% LaTeX math macros for solutions/** — loaded automatically by rubrikator.
+% Distinguishes boxed final answers in emerald green (vs. textbook blue in chapters).
+\usepackage{amsmath}
+
+% Final answer highlight (emerald green; readable on both #f4f9f5 and #0f1a17).
+% Uses xcolor `[HTML]{RRGGBB}` syntax so `#1`-`#9` is never lexed as a macro parameter.
+\let\origboxed\boxed
+\renewcommand{\boxed}[1]{\textcolor[HTML]{1F8A62}{\origboxed{#1}}}
+\newcommand{\ans}[1]{\boxed{#1}}
+
+% Shared geometry notation helpers (kept in sync with ../macros.tex)
+\newcommand{\seg}[1]{\overline{#1}}
+\newcommand{\ray}[1]{\overrightarrow{#1}}
+\newcommand{\lineab}[1]{\overleftrightarrow{#1}}
+\newcommand{\mang}[1]{m\angle #1}
+\newcommand{\tri}[1]{\triangle #1}
+\newcommand{\degval}[1]{#1^\circ}
+\newcommand{\unit}[1]{\,\text{#1}}
+\newcommand{\reason}[1]{\quad\textcolor[HTML]{45665A}{{\small\text{(#1)}}}}

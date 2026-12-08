@@ -84,6 +84,8 @@ All 244 diagrams include light and dark palettes. Compatible readers switch them
 
 Internal definition and section links use Markdown headings rather than depending on custom HTML anchors.
 
+When opened as a folder in `rubrikator`, [rubrikator.css](rubrikator.css) and [macros.tex](macros.tex) apply the textbook's typography and palette to chapters and reference guides, while [solutions/rubrikator.css](solutions/rubrikator.css) and [solutions/macros.tex](solutions/macros.tex) automatically switch every page under `solutions/` to a distinct sage/emerald answer-key theme.
+
 Keep the folder together when copying it. Chapters, solutions and diagrams use matching topic folders and relative links. SVGs are separate editable files with accessible titles and descriptions. The [editorial conventions](AUTHORING.md) explain the format.
 
 ## Further study

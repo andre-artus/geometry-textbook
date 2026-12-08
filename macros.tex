@@ -1,0 +1,19 @@
+% Project-wide LaTeX math macros for Geometry: from first ideas to proof
+% Loaded automatically by rubrikator for chapters and reference guides.
+\usepackage{amsmath}
+
+% Key formula highlight (textbook blue; readable on both #ffffff and #111827).
+% Uses xcolor `[HTML]{RRGGBB}` syntax so `#1`-`#9` is never lexed as a macro parameter.
+\let\origboxed\boxed
+\renewcommand{\boxed}[1]{\textcolor[HTML]{2B7BC8}{\origboxed{#1}}}
+\newcommand{\ans}[1]{\boxed{#1}}
+
+% Geometry notation helpers (matching reference/notation.md)
+\newcommand{\seg}[1]{\overline{#1}}
+\newcommand{\ray}[1]{\overrightarrow{#1}}
+\newcommand{\lineab}[1]{\overleftrightarrow{#1}}
+\newcommand{\mang}[1]{m\angle #1}
+\newcommand{\tri}[1]{\triangle #1}
+\newcommand{\degval}[1]{#1^\circ}
+\newcommand{\unit}[1]{\,\text{#1}}
+\newcommand{\reason}[1]{\quad{\small\text{(#1)}}}

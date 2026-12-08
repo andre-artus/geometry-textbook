@@ -76,3 +76,11 @@ The implementation uses a media query rather than requiring `light-dark()` or CS
 ## Checking internal navigation
 
 Run `python tools/check_book.py` and `python tools/test_markdown_links.py` after changing headings or links. Heading targets follow common [GitHub-style section links](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#section-links): lower case, punctuation removed, spaces replaced by hyphens, and numbered suffixes for duplicate IDs. The checker deliberately rejects a destination provided only by an HTML anchor. Rendered navigation should also work with custom HTML anchors removed.
+
+## Project styling and LaTeX macros (`rubrikator`)
+
+When the textbook folder is opened in `rubrikator`, each Markdown document automatically loads the nearest `rubrikator.css` and `macros.tex` walking up to the project root (no YAML front matter is required, keeping every chapter and solution compatible with `tools/check_book.py`):
+
+- [rubrikator.css](rubrikator.css) and [macros.tex](macros.tex) style chapters, reference guides and root pages with the textbook's light/dark navy-blue palette (matching [tools/theme_diagrams.py](tools/theme_diagrams.py)) and blue `\boxed{...}` highlights.
+- [solutions/rubrikator.css](solutions/rubrikator.css) and [solutions/macros.tex](solutions/macros.tex) style all files under `solutions/` with a distinct sage/emerald answer-key theme (including emerald math ink and emerald `\boxed{...}` highlights) so solutions are immediately distinguishable from chapters in both light and dark mode.
+- Both macro files share geometry helpers (`\seg`, `\ray`, `\lineab`, `\mang`, `\tri`, `\degval`, `\unit`, `\ans`, `\reason`) alongside `\boxed{...}`. Prefer standard LaTeX (`\boxed{...}`) in prose that should also render cleanly on GitHub.

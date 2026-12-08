@@ -1,0 +1,64 @@
+/* Project stylesheet for Geometry: from first ideas to proof
+ * Loaded automatically by rubrikator for chapters, reference guides, and root docs.
+ * Palette matches tools/theme_diagrams.py (light #ffffff / dark #111827).
+ */
+
+:root {
+    color-scheme: light dark;
+    --paper: light-dark(#ffffff, #111827);
+    --ink: light-dark(#172b4d, #e5edf8);
+    --accent: light-dark(#145da0, #8ac6ff);
+    --accent-soft: light-dark(#e2edf7, #21364d);
+    --muted: light-dark(#5b677a, #a4b2c5);
+    --rule: light-dark(#dce4ed, #26364b);
+    --code-bg: light-dark(#f5f8fb, #1b2738);
+}
+
+body {
+    font-family: Cambria, Georgia, serif;
+    font-size: 16.5px;
+    line-height: 1.62;
+    max-width: 800px;
+    color: var(--ink);
+    background-color: var(--paper);
+}
+
+h1, h2, h3, h4 {
+    font-family: "Segoe UI", sans-serif;
+    color: var(--accent);
+    font-weight: 600;
+}
+
+a {
+    color: var(--accent);
+}
+
+blockquote {
+    color: var(--muted);
+    border-color: var(--accent);
+}
+
+code {
+    background-color: var(--code-bg);
+}
+
+pre {
+    background-color: var(--code-bg);
+}
+
+table, th, td {
+    border-color: var(--rule);
+}
+
+th {
+    background-color: var(--accent-soft);
+}
+
+hr {
+    border-color: var(--rule);
+}
+
+math {
+    font-family: "Cambria Math";
+    font-size: 18px;
+}

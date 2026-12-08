@@ -1,0 +1,67 @@
+/* Solutions stylesheet for solutions/** — loaded automatically by rubrikator.
+ * Uses a distinct sage/emerald answer-key palette (including adaptive emerald
+ * math ink) so solution pages are immediately distinguishable from chapters
+ * in both light and dark themes.
+ */
+
+:root {
+    color-scheme: light dark;
+    --sol-paper: light-dark(#f4f9f5, #06110e);
+    --sol-ink: light-dark(#172c24, #e2f1ea);
+    --sol-accent: light-dark(#166549, #66d4a5);
+    --sol-math: light-dark(#145c43, #7ce0b6);
+    --sol-accent-soft: light-dark(#e1f0e6, #193028);
+    --sol-muted: light-dark(#45665a, #8fb3a4);
+    --sol-rule: light-dark(#c5dfd0, #223a32);
+    --sol-code-bg: light-dark(#e9f4ec, #162621);
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    max-width: 800px;
+    color: var(--sol-ink);
+    background-color: var(--sol-paper);
+}
+
+h1, h2, h3, h4 {
+    font-family: "Segoe UI", sans-serif;
+    color: var(--sol-accent);
+    font-weight: 600;
+}
+
+a {
+    color: var(--sol-accent);
+}
+
+blockquote {
+    color: var(--sol-muted);
+    border-color: var(--sol-accent);
+}
+
+code {
+    background-color: var(--sol-code-bg);
+}
+
+pre {
+    background-color: var(--sol-code-bg);
+}
+
+table, th, td {
+    border-color: var(--sol-rule);
+}
+
+th {
+    background-color: var(--sol-accent-soft);
+}
+
+hr {
+    border-color: var(--sol-rule);
+}
+
+math {
+    color: var(--sol-math);
+    font-family: "Cambria Math";
+    font-size: 17.5px;
+}
